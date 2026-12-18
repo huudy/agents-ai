@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Cache
+.cache/
+.turbo/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Bun
+bun.lockb
+
+# Misc
+*.local
+
+# Credentials / secrets
+credentials.json
+token.json
+
+# Images (optimized assets)
+*.png
+optimized/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+

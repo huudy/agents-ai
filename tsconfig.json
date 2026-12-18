@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "paths": {
+      "@agents/core": ["./packages/core/src/index.ts"],
+      "@agents/core/*": ["./packages/core/src/*"],
+      "@agents/providers": ["./packages/providers/src/index.ts"],
+      "@agents/providers/*": ["./packages/providers/src/*"],
+      "@agents/tools": ["./packages/tools/src/index.ts"],
+      "@agents/tools/*": ["./packages/tools/src/*"],
+      "@agents/agents": ["./packages/agents/src/index.ts"],
+      "@agents/agents/*": ["./packages/agents/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "**/dist/**"]
+}

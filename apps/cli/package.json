@@ -1,0 +1,24 @@
+{
+  "name": "@agents/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "agents": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target node",
+    "dev": "bun run ./src/index.ts",
+    "start": "bun run ./dist/index.js"
+  },
+  "dependencies": {
+    "@agents/agents": "workspace:*",
+    "@agents/core": "workspace:*",
+    "@agents/providers": "workspace:*",
+    "@agents/tools": "workspace:*",
+    "@clack/prompts": "^0.9.1",
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

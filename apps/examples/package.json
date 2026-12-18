@@ -1,0 +1,20 @@
+{
+  "name": "@agents/examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "basic": "bun run ./src/basic-agent.ts",
+    "react": "bun run ./src/react-agent.ts",
+    "research": "bun run ./src/research-agent.ts"
+  },
+  "dependencies": {
+    "@agents/agents": "workspace:*",
+    "@agents/core": "workspace:*",
+    "@agents/providers": "workspace:*",
+    "@agents/tools": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
