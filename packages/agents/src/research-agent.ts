@@ -1,7 +1,13 @@
-import { Agent, createToolExecutor, type AgentConfig, type RunOptions, type AgentResult } from '@agents/core'
-import type { Provider } from '@agents/providers'
+import {
+  Agent,
+  type AgentConfig,
+  type AgentResult,
+  type RunOptions,
+  createToolExecutor,
+} from '@agents/core'
 import type { ToolRegistration } from '@agents/core'
-import { createWebSearchTool, createHttpFetchTool, type WebSearchConfig } from '@agents/tools'
+import type { Provider } from '@agents/providers'
+import { type WebSearchConfig, createHttpFetchTool, createWebSearchTool } from '@agents/tools'
 
 /**
  * Research Agent configuration
@@ -71,7 +77,7 @@ export class ResearchAgent {
     ]
 
     const agentConfig: AgentConfig = {
-      name: this.config.name!,
+      name: this.config.name ?? 'research-agent',
       systemPrompt,
       tools: tools.map((t) => t.definition),
       maxIterations: this.config.maxIterations,
@@ -131,7 +137,7 @@ export class ResearchAgent {
  */
 export function createResearchAgent(
   provider: Provider,
-  config?: ResearchAgentConfig
+  config?: ResearchAgentConfig,
 ): ResearchAgent {
   return new ResearchAgent(provider, config)
 }

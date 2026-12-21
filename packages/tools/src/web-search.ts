@@ -1,6 +1,6 @@
-import { z } from 'zod'
 import type { ToolRegistration } from '@agents/core'
-import type { WebSearchConfig, ToolResultWrapper } from './types.js'
+import { z } from 'zod'
+import type { ToolResultWrapper, WebSearchConfig } from './types.js'
 
 /**
  * Web search input schema
@@ -28,7 +28,7 @@ export interface SearchResult {
 async function searchWithTavily(
   query: string,
   apiKey: string,
-  maxResults: number
+  maxResults: number,
 ): Promise<SearchResult[]> {
   const response = await fetch('https://api.tavily.com/search', {
     method: 'POST',
@@ -48,12 +48,14 @@ async function searchWithTavily(
     throw new Error(`Tavily API error: ${response.status}`)
   }
 
-  const data = await response.json()
-  return (data.results || []).map((r: { title: string; url: string; content: string; score?: number }) => ({
+  const data = (await response.json()) as {
+    results?: { title: string; url: string; content: string; score?: number }[]
+  }
+  return (data.results ?? []).map((r) => ({
     title: r.title,
     url: r.url,
     snippet: r.content,
-    score: r.score,
+    ...(r.score !== undefined && { score: r.score }),
   }))
 }
 
@@ -63,7 +65,7 @@ async function searchWithTavily(
 async function searchWithSerper(
   query: string,
   apiKey: string,
-  maxResults: number
+  maxResults: number,
 ): Promise<SearchResult[]> {
   const response = await fetch('https://google.serper.dev/search', {
     method: 'POST',
@@ -81,8 +83,10 @@ async function searchWithSerper(
     throw new Error(`Serper API error: ${response.status}`)
   }
 
-  const data = await response.json()
-  return (data.organic || []).map((r: { title: string; link: string; snippet: string }) => ({
+  const data = (await response.json()) as {
+    organic?: { title: string; link: string; snippet: string }[]
+  }
+  return (data.organic ?? []).map((r) => ({
     title: r.title,
     url: r.link,
     snippet: r.snippet,
@@ -95,7 +99,7 @@ async function searchWithSerper(
 async function searchWithBrave(
   query: string,
   apiKey: string,
-  maxResults: number
+  maxResults: number,
 ): Promise<SearchResult[]> {
   const params = new URLSearchParams({
     q: query,
@@ -104,7 +108,7 @@ async function searchWithBrave(
 
   const response = await fetch(`https://api.search.brave.com/res/v1/web/search?${params}`, {
     headers: {
-      'Accept': 'application/json',
+      Accept: 'application/json',
       'X-Subscription-Token': apiKey,
     },
   })
@@ -113,8 +117,10 @@ async function searchWithBrave(
     throw new Error(`Brave API error: ${response.status}`)
   }
 
-  const data = await response.json()
-  return (data.web?.results || []).map((r: { title: string; url: string; description: string }) => ({
+  const data = (await response.json()) as {
+    web?: { results?: { title: string; url: string; description: string }[] }
+  }
+  return (data.web?.results ?? []).map((r) => ({
     title: r.title,
     url: r.url,
     snippet: r.description,
@@ -125,11 +131,7 @@ async function searchWithBrave(
  * Create a web search tool
  */
 export function createWebSearchTool(config: WebSearchConfig = {}): ToolRegistration {
-  const {
-    engine = 'tavily',
-    maxResults: defaultMaxResults = 5,
-    verbose = false,
-  } = config
+  const { engine = 'tavily', maxResults: defaultMaxResults = 5, verbose = false } = config
 
   // Get API key from config or environment
   const getApiKey = (): string => {
@@ -141,7 +143,9 @@ export function createWebSearchTool(config: WebSearchConfig = {}): ToolRegistrat
     }[engine]
     const key = process.env[envKey]
     if (!key) {
-      throw new Error(`Missing API key: set ${envKey} environment variable or provide apiKey in config`)
+      throw new Error(
+        `Missing API key: set ${envKey} environment variable or provide apiKey in config`,
+      )
     }
     return key
   }
@@ -168,9 +172,7 @@ export function createWebSearchTool(config: WebSearchConfig = {}): ToolRegistrat
         required: ['query'],
       },
     },
-    execute: async (
-      args: Record<string, unknown>
-    ): Promise<ToolResultWrapper<SearchResult[]>> => {
+    execute: async (args: Record<string, unknown>): Promise<ToolResultWrapper<SearchResult[]>> => {
       try {
         const { query, maxResults = defaultMaxResults } = WebSearchInputSchema.parse(args)
         const apiKey = getApiKey()

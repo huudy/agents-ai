@@ -1,12 +1,7 @@
-import { ChatOpenAI } from '@langchain/openai'
+import type { ToolCall, ToolDefinition } from '@agents/core'
 import { AIMessage, type BaseMessage } from '@langchain/core/messages'
-import type { ToolDefinition, ToolCall } from '@agents/core'
-import type {
-  OpenAIConfig,
-  Provider,
-  ProviderCapabilities,
-  GenerationResult,
-} from './types.js'
+import { ChatOpenAI } from '@langchain/openai'
+import type { GenerationResult, OpenAIConfig, Provider, ProviderCapabilities } from './types.js'
 
 /**
  * OpenAI provider implementation
@@ -17,16 +12,17 @@ export class OpenAIProvider implements Provider {
   private client: ChatOpenAI
 
   constructor(config: OpenAIConfig) {
+    const apiKey = config.apiKey ?? process.env['OPENAI_API_KEY']
     this.client = new ChatOpenAI({
-      openAIApiKey: config.apiKey ?? process.env['OPENAI_API_KEY'],
+      ...(apiKey !== undefined && { openAIApiKey: apiKey }),
       modelName: config.model,
       temperature: config.temperature ?? 0.7,
-      maxTokens: config.maxTokens,
+      ...(config.maxTokens !== undefined && { maxTokens: config.maxTokens }),
       configuration: {
-        baseURL: config.baseUrl,
-        organization: config.organization,
+        ...(config.baseUrl !== undefined && { baseURL: config.baseUrl }),
+        ...(config.organization !== undefined && { organization: config.organization }),
       },
-      timeout: config.timeout,
+      ...(config.timeout !== undefined && { timeout: config.timeout }),
     })
 
     // Set capabilities based on model
@@ -46,7 +42,7 @@ export class OpenAIProvider implements Provider {
 
   async generateWithTools(
     messages: BaseMessage[],
-    tools: ToolDefinition[]
+    tools: ToolDefinition[],
   ): Promise<GenerationResult> {
     // Convert tool definitions to OpenAI format
     const openAITools = tools.map((tool) => ({

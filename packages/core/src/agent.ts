@@ -1,12 +1,14 @@
 import { HumanMessage, SystemMessage } from '@langchain/core/messages'
-import { createAgentGraph, createSystemMessage } from './graph.js'
-import { createInitialState } from './state.js'
+import { createAgentGraph } from './graph.js'
+import { type AgentStateType, createInitialState } from './state.js'
 import type {
   AgentConfig,
   AgentResult,
   LLMProvider,
   RunOptions,
+  ToolCall,
   ToolExecutor,
+  ToolResult,
 } from './types.js'
 
 /**
@@ -40,61 +42,49 @@ export class Agent {
   async run(options: RunOptions): Promise<AgentResult> {
     const { input, history = [], maxIterations, onToolCall, onToolResult } = options
 
-    // Build initial messages
+    // Tools are passed natively to the provider, so the system prompt is sent once.
     const systemMessage = new SystemMessage({ content: this.config.systemPrompt })
-    const toolsMessage = createSystemMessage(this.config)
     const userMessage = new HumanMessage({ content: input })
 
     const initialState = createInitialState(maxIterations ?? this.config.maxIterations)
-    initialState.messages = [systemMessage, toolsMessage, ...history, userMessage]
+    initialState.messages = [systemMessage, ...history, userMessage]
 
-    // Track all tool interactions
-    const allToolCalls: typeof initialState.pendingToolCalls = []
-    const allToolResults: typeof initialState.toolResults = []
+    const allToolCalls: ToolCall[] = []
+    const allToolResults: ToolResult[] = []
 
     try {
-      // Stream the graph execution
-      const stream = await this.graph.stream(initialState)
+      // "values" mode yields the full state after every step; the last one is the final state.
+      // (The graph has no checkpointer, so graph.getState() is not available.)
+      const stream = await this.graph.stream(initialState, { streamMode: 'values' })
+      let finalState: AgentStateType | undefined
 
-      for await (const update of stream) {
-        // Extract the node name and state update
-        for (const [nodeName, nodeState] of Object.entries(update)) {
-          const state = nodeState as Partial<typeof initialState>
-
-          // Track tool calls
-          if (state.pendingToolCalls && state.pendingToolCalls.length > 0) {
-            for (const call of state.pendingToolCalls) {
-              allToolCalls.push(call)
-              onToolCall?.(call)
-            }
-          }
-
-          // Track tool results
-          if (state.toolResults && state.toolResults.length > 0) {
-            for (const result of state.toolResults) {
-              allToolResults.push(result)
-              onToolResult?.(result)
-            }
-          }
-
-          if (this.config.verbose) {
-            console.log(`[${this.config.name}] Node: ${nodeName}`)
+      for await (const state of stream) {
+        if (state.currentStep === 'act') {
+          for (const call of state.pendingToolCalls) {
+            allToolCalls.push(call)
+            onToolCall?.(call)
           }
         }
+        for (const result of state.toolResults.slice(allToolResults.length)) {
+          allToolResults.push(result)
+          onToolResult?.(result)
+        }
+        if (this.config.verbose) {
+          console.log(`[${this.config.name}] step: ${state.currentStep}`)
+        }
+        finalState = state
       }
 
-      // Get final state
-      const finalState = await this.graph.getState({ configurable: {} })
-      const values = finalState.values as typeof initialState
+      if (!finalState) throw new Error('Agent graph produced no state')
 
       return {
-        answer: values.finalAnswer ?? 'No answer generated',
-        messages: values.messages ?? [],
+        answer: finalState.finalAnswer ?? 'No answer generated',
+        messages: finalState.messages,
         toolCalls: allToolCalls,
         toolResults: allToolResults,
-        iterations: values.iterations ?? 0,
-        success: !values.error,
-        error: values.error,
+        iterations: finalState.iterations,
+        success: !finalState.error,
+        ...(finalState.error !== undefined && { error: finalState.error }),
       }
     } catch (error) {
       const errorMessage = error instanceof Error ? error.message : 'Unknown error'

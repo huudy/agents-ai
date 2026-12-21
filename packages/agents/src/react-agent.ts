@@ -1,6 +1,12 @@
-import { Agent, createToolExecutor, type AgentConfig, type RunOptions, type AgentResult } from '@agents/core'
-import type { Provider } from '@agents/providers'
+import {
+  Agent,
+  type AgentConfig,
+  type AgentResult,
+  type RunOptions,
+  createToolExecutor,
+} from '@agents/core'
 import type { ToolRegistration } from '@agents/core'
+import type { Provider } from '@agents/providers'
 
 /**
  * ReAct Agent configuration
@@ -53,7 +59,7 @@ export class ReActAgent {
       : REACT_SYSTEM_PROMPT
 
     const agentConfig: AgentConfig = {
-      name: this.config.name!,
+      name: this.config.name ?? 'react-agent',
       systemPrompt,
       tools: tools.map((t) => t.definition),
       maxIterations: this.config.maxIterations,
@@ -76,27 +82,14 @@ export class ReActAgent {
   }
 
   /**
-   * Run with streaming output
+   * Run and yield tool calls followed by the final result.
+   * Events are emitted after the run completes; token-level streaming is not supported.
    */
-  async *stream(input: string): AsyncIterable<{ type: 'token' | 'tool' | 'result'; data: unknown }> {
-    let result: AgentResult | undefined
-
-    const runPromise = this.agent.run({
-      input,
-      onToken: (token) => {
-        // This would be called if streaming was implemented in the agent
-      },
-      onToolCall: (call) => {
-        // Tool calls will be yielded
-      },
-      onToolResult: (toolResult) => {
-        // Tool results will be yielded
-      },
-    })
-
-    result = await runPromise
-
-    // Yield the final result
+  async *stream(input: string): AsyncIterable<{ type: 'tool' | 'result'; data: unknown }> {
+    const result: AgentResult = await this.agent.run({ input })
+    for (const call of result.toolCalls) {
+      yield { type: 'tool', data: call }
+    }
     yield { type: 'result', data: result }
   }
 
@@ -114,7 +107,7 @@ export class ReActAgent {
 export function createReActAgent(
   provider: Provider,
   tools: ToolRegistration[],
-  config?: ReActAgentConfig
+  config?: ReActAgentConfig,
 ): ReActAgent {
   return new ReActAgent(provider, tools, config)
 }

@@ -1,5 +1,5 @@
-import { z } from 'zod'
 import type { BaseMessage } from '@langchain/core/messages'
+import { z } from 'zod'
 
 /**
  * Tool definition schema
@@ -64,11 +64,11 @@ export interface AgentConfig {
   /** Available tools for the agent */
   tools: ToolDefinition[]
   /** Maximum iterations before stopping */
-  maxIterations?: number
+  maxIterations?: number | undefined
   /** Whether to stream responses */
-  streaming?: boolean
+  streaming?: boolean | undefined
   /** Verbose logging */
-  verbose?: boolean
+  verbose?: boolean | undefined
 }
 
 /**
@@ -118,7 +118,7 @@ export interface LLMProvider {
   /** Generate with tool calling */
   generateWithTools(
     messages: BaseMessage[],
-    tools: ToolDefinition[]
+    tools: ToolDefinition[],
   ): Promise<{ message: BaseMessage; toolCalls: ToolCall[] }>
   /** Stream a response */
   stream(messages: BaseMessage[]): AsyncIterable<string>

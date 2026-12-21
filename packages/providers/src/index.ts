@@ -11,20 +11,27 @@ export type {
 
 // Providers
 export { OpenAIProvider, createOpenAI } from './openai.js'
-export { AnthropicProvider, createAnthropic } from './anthropic.js'
+export {
+  AnthropicProvider,
+  createAnthropic,
+  DEFAULT_ANTHROPIC_MODEL,
+  fromAnthropicResponse,
+  toAnthropicMessages,
+} from './anthropic.js'
+export type { AnthropicMessagesClient } from './anthropic.js'
 export { OllamaProvider, createOllama } from './ollama.js'
 
+import { createAnthropic } from './anthropic.js'
+import { createOllama } from './ollama.js'
+import { createOpenAI } from './openai.js'
 // Re-export a unified create function
-import type { ProviderConfig } from './types.js'
-import { createOpenAI, type OpenAIConfig } from './openai.js'
-import { createAnthropic, type AnthropicConfig } from './anthropic.js'
-import { createOllama, type OllamaConfig } from './ollama.js'
+import type { AnthropicConfig, OllamaConfig, OpenAIConfig, ProviderConfig } from './types.js'
 
 export type ProviderType = 'openai' | 'anthropic' | 'ollama'
 
 export interface CreateProviderOptions {
   type: ProviderType
-  config?: Partial<ProviderConfig>
+  config?: Partial<ProviderConfig> | undefined
 }
 
 /**
