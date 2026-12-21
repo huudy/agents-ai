@@ -1,0 +1,27 @@
+{
+  "name": "@agents/legal-kb",
+  "version": "0.1.0",
+  "description": "Polish legal acts from the Sejm ELI API: fetch, parse into citable units, search",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target node && tsc --emitDeclarationOnly",
+    "sync": "bun run src/cli.ts sync",
+    "search": "bun run src/cli.ts search",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/pdf-parse": "^1.1.4",
+    "typescript": "^5.7.2"
+  }
+}

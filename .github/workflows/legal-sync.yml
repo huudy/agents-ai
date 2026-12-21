@@ -1,0 +1,45 @@
+name: Legal index sync
+
+# Daily check of the Sejm ELI API. New consolidated texts, amendments or parser
+# changes produce a pull request with the updated index and a changelog entry.
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: legal-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.2.6
+      - run: bun install --frozen-lockfile
+      - name: Sync acts from ELI
+        id: sync
+        continue-on-error: true
+        run: |
+          bun run packages/legal-kb/src/cli.ts sync | tee sync.log
+      - name: Open pull request
+        if: always()
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/legal-index-sync
+          commit-message: 'chore(legal-kb): sync legal index from ELI'
+          title: 'chore(legal-kb): legal index update'
+          body-path: sync.log
+          add-paths: packages/legal-kb/data/**
+          delete-branch: true
+      - name: Fail if any act failed to sync
+        if: steps.sync.outcome == 'failure'
+        run: exit 1

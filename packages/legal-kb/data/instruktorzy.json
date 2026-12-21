@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 1,
+  "act": {
+    "sourceId": "instruktorzy",
+    "baseEli": "DU/2019/1200",
+    "title": "Rozporządzenie Ministra Infrastruktury z dnia 25 czerwca 2019 r. w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców, opłat oraz wzorów dokumentów stosowanych w tych sprawach, a także stawek wynagrodzenia członków komisji",
+    "textEli": "DU/2019/1200",
+    "textKind": "original",
+    "legalStateDate": "2019-06-25",
+    "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2019/1200/text.pdf",
+    "fetchedAt": "2026-12-21T09:03:29.440Z"
+  },
+  "pendingAmendments": [
+    {
+      "eli": "DU/2024/1025",
+      "title": "Rozporządzenie Ministra Infrastruktury z dnia 9 lipca 2024 r. zmieniające rozporządzenie w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców, opłat oraz wzorów dokumentów stosowanych w tych sprawach, a także stawek wynagrodzenia członków komisji",
+      "announcementDate": "2024-07-09",
+      "entryIntoForce": "2024-07-12",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1025/text.pdf"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "instruktorzy-par-1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "1",
+      "chapter": "Rozdział 1 przepisy ogólne",
+      "text": "Rozporządzenie określa:\n1) szczegółowe warunki i zakres egzaminu dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców;\n2) sposób tworzenia i nadawania numeru ewidencyjnego instruktora i wykładowcy;\n3) wzór:\na) wniosku o wpis do ewidencji:\n– instruktorów,\n– wykładowców,\nb) legitymacji instruktora,\nc) zaświadczenia o wpisie do ewidencji wykładowców,\nd) zaświadczenia o ukończeniu kursu:\n– dla kandydatów na instruktorów lub wykładowców,\n– uzupełniającego dla instruktorów lub wykładowców,\ne) zaświadczenia potwierdzającego uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów lub\nwykładowców;\n4) wysokość:\na) stawek wynagrodzenia członków komisji powołanej przez wojewodę,\nb) opłaty za przeprowadzenie egzaminu sprawdzającego kwalifikacje,\nc) opłaty za wpis do ewidencji instruktorów oraz opłaty za wpis do ewidencji wykładowców.\nMinister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 3 rozporządzenia Prezesa Rady\nMinistrów z dnia 11 stycznia 2018 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. poz. 101 i 176).",
+      "citation": "§ 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "2",
+      "chapter": "Rozdział 1 przepisy ogólne",
+      "text": "Ilekroć w rozporządzeniu jest mowa o:\n1) egzaminie – rozumie się przez to egzamin sprawdzający kwalifikacje, o którym mowa w art. 33 ust. 1 pkt 7 ustawy;\n2) komisji – rozumie się przez to komisję egzaminacyjną powołaną przez wojewodę, o której mowa w art. 33 ust. 1 pkt 7\nustawy, właściwą ze względu na miejsce zamieszkania osoby egzaminowanej;\n3) osobie egzaminowanej – rozumie się przez to osobę przystępującą do egzaminu, o którym mowa w pkt 1;\n4) pozwoleniu – rozumie się przez to pozwolenie na kierowanie tramwajem, o którym mowa w art. 7 ust. 1 pkt 1 ustawy;\n5) ustawie – rozumie się przez to ustawę z dnia 5 stycznia 2011 r. o kierujących pojazdami.",
+      "citation": "§ 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin, z wyjątkiem egzaminu w zakresie pozwolenia, przeprowadza się dla grupy liczącej nie mniej niż 5 i nie\nwięcej niż 40 osób egzaminowanych.",
+      "citation": "§ 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-4",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "4",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin przeprowadza się w zakresie prawa jazdy kategorii A, B, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E i T\noraz pozwolenia.",
+      "citation": "§ 4 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-5-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "5",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin przeprowadza się dla osób, które złożyły do starosty wniosek o wpis do ewidencji instruktorów lub\newidencji wykładowców i zostały zgłoszone na egzamin na podstawie wniosku starosty do przewodniczącego komisji\no wyznaczenie terminu egzaminu.",
+      "citation": "§ 5 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-5-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "5",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Z wnioskiem starosty przedkłada się listę osób zgłoszonych na egzamin zawierającą następujące dane:\n1) oznaczenie starosty;\n2) imiona i nazwiska osób zgłoszonych na egzamin;\n3) numery PESEL osób zgłoszonych na egzamin, a w przypadku osób nieposiadających numeru PESEL – datę urodzenia,\na także serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument;\n4) numer uprawnień instruktora nauki jazdy lub wykładowcy oraz ich zakres, jeżeli osoba zgłoszona na egzamin posiada\nuprawnienia;\n5) zakres kategorii prawa jazdy oraz pozwolenia, dla których ma być przeprowadzony egzamin;\n6) datę uiszczenia i wysokość wniesionych opłat za przeprowadzenie egzaminu.",
+      "citation": "§ 5 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-5-ust3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "5",
+      "paragraph": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Do listy osób zgłoszonych na egzamin dołącza się dowody uiszczenia opłat za egzamin.",
+      "citation": "§ 5 ust. 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-5-ust4",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "5",
+      "paragraph": "4",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Wzór wniosku o wpis do ewidencji instruktorów lub ewidencji wykładowców określa załącznik nr 1 do rozporządzenia.",
+      "citation": "§ 5 ust. 4 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-6-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "6",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin przeprowadza się w terminie i miejscu wyznaczonych przez przewodniczącego komisji.",
+      "citation": "§ 6 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-6-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "6",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin przeprowadza się pod warunkiem poinformowania, przez przewodniczącego komisji za pośrednictwem\nwłaściwego starosty, osób, które złożyły wniosek o wpis do ewidencji instruktorów lub ewidencji wykładowców, o terminie\ni miejscu egzaminu.",
+      "citation": "§ 6 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-7-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "7",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Egzamin składa się z:\n1) części pierwszej obejmującej sprawdzenie znajomości następujących przedmiotów:\na) psychologii,\nb) metodyki nauczania, w szczególności w zakresie znajomości programów szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami,\nc) prawa o ruchu drogowym,\nd) techniki kierowania pojazdem i obsługi pojazdu,\ne) bezpieczeństwa ruchu drogowego,\nf) techniki i taktyki jazdy, z wyjątkiem egzaminu w zakresie prawa jazdy kategorii T oraz egzaminu w zakresie\npozwolenia\n– w zakresie określonym w § 23 ust. 2 rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r.\nw sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów i wykładowców\n(Dz. U. z 2018 r. poz. 1885);\n2) części drugiej realizowanej w formie pokazu przeprowadzenia zajęć teoretycznych obejmującej przeprowadzenie jednych wybranych losowo zajęć teoretycznych dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi lub tramwajem, wynikających ze szczegółowego programu szkolenia dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi, motorowerami lub tramwajami, o którym mowa w załączniku nr 1 do rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca 2016 r. w sprawie szkolenia osób ubiegających się\no uprawnienia do kierowania pojazdami, instruktorów i wykładowców, w zakresie odpowiedniej kategorii prawa jazdy lub pozwolenia, z uwzględnieniem odpowiednio do wylosowanego tematu zajęć teoretycznych:\na) przepisów ruchu drogowego,\nb) zarysu budowy i zasad obsługi technicznej pojazdu,\nc) techniki kierowania odpowiednim pojazdem,\nd) zachowania na miejscu wypadku i pomocy przedlekarskiej,\ne) bezpieczeństwa ruchu drogowego;\n3) części trzeciej realizowanej w formie pokazu przeprowadzenia zajęć praktycznych z czterech losowo wybranych zagadnień egzaminacyjnych; pokaz obejmuje dwa zadania egzaminacyjne na placu manewrowym oraz dwa zadania\negzaminacyjne w ruchu drogowym, polegające na sprawdzeniu umiejętności przeprowadzania zajęć praktycznych dla\nosób ubiegających się o uprawnienie do kierowania pojazdami silnikowymi odpowiedniej kategorii prawa jazdy lub\ntramwajami; zadania egzaminacyjne są określone:\na) w tabeli nr 1 w załączniku nr 2 do rozporządzenia – dla poszczególnych kategorii prawa jazdy objętych egzaminem,\nb) w tabeli nr 3 w załączniku nr 2 do rozporządzenia – dla egzaminu przeprowadzanego w zakresie pozwolenia.",
+      "citation": "§ 7 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-7-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "7",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "W stosunku do kandydata na:\n1) instruktora lub instruktora, w zakresie prawa jazdy kategorii B+E, C+E i D+E – egzamin składa się z części pierwszej\ni trzeciej;\n2) wykładowcę lub wykładowcy – egzamin składa się z części pierwszej i drugiej;\n3) wykładowcę lub wykładowcy, w zakresie prawa jazdy kategorii B+E, C+E i D+E – egzamin składa się z części pierwszej;\n4) instruktora lub instruktora posiadających uprawnienia wykładowcy w zakresie kategorii prawa jazdy lub pozwolenia\nobjętych egzaminem – egzamin składa się z części trzeciej.",
+      "citation": "§ 7 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-7-ust3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "7",
+      "paragraph": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Warunkiem przystąpienia przez osobę egzaminowaną do kolejnej części egzaminu jest uzyskanie pozytywnego wyniku\nze wszystkich poprzednich części egzaminu.",
+      "citation": "§ 7 ust. 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-8-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "8",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Część pierwsza egzaminu jest przeprowadzana w formie testu:\n1) komputerowego – za pomocą komputerowego urządzenia egzaminacyjnego – polegającego na wskazaniu wszystkich\nprawidłowych odpowiedzi w pytaniach ujętych w katalogu pytań, wyświetlanych systemem losowym albo\n2) pisemnego – polegającego na wybraniu wszystkich prawidłowych odpowiedzi w pytaniach ujętych w katalogu pytań\nprzygotowanych na test i wpisaniu ich oznaczeń literowych do odpowiednich rubryk imiennego arkusza egzaminacyjnego.",
+      "citation": "§ 8 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-8-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "8",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Sala przeznaczona do przeprowadzania części pierwszej egzaminu jest:\n1) oświetlona, ogrzewana i przewietrzana;\n2) oznaczona informacją „Sala egzaminacyjna”;\n3) odizolowana od innych pomieszczeń;\n4) wyposażona w:\na) oddzielne miejsce lub stanowisko do pracy komisji,\nb) oddzielne miejsce lub stanowisko dla każdej osoby egzaminowanej,\nc) komputerowe urządzenie egzaminacyjne dla każdej osoby egzaminowanej – w przypadku przeprowadzania\nczęści pierwszej egzaminu w formie testu komputerowego.",
+      "citation": "§ 8 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-8-ust3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "8",
+      "paragraph": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "W sali, o której mowa w ust. 2, nie mogą znajdować się plansze lub inne przedmioty mogące stanowić pomoc dla\nosoby egzaminowanej.",
+      "citation": "§ 8 ust. 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-9-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "9",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Część pierwsza egzaminu obejmuje:\n1) 20 pytań w zakresie prawa jazdy kategorii A lub B, w tym:\na) 7 pytań o wartości 3 punktów,\nb) 6 pytań o wartości 2 punktów,\nc) 7 pytań o wartości 1 punktu;\n2) 14 pytań w zakresie prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T lub pozwolenia, w tym:\na) 5 pytań o wartości 3 punktów,\nb) 4 pytania o wartości 2 punktów,\nc) 5 pytań o wartości 1 punktu.",
+      "citation": "§ 9 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-9-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "9",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Część pierwsza egzaminu w zakresie prawa jazdy kategorii A w wymiarze, o którym mowa w ust. 1 pkt 1, dotyczy\nosób egzaminowanych dotychczas nieposiadających uprawnień instruktora lub wykładowcy.",
+      "citation": "§ 9 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-10",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "10",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Każde pytanie ma trzy odpowiedzi, z których co najmniej jedna jest prawidłowa.",
+      "citation": "§ 10 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-11",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "11",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Osoba egzaminowana nie uzyskuje punktów w przypadku, gdy:\n1) nie udzieliła odpowiedzi na pytanie;\n2) odpowiedź udzielona na pytanie jest nieprawidłowa lub niepełna.",
+      "citation": "§ 11 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-12",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "12",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Czas trwania części pierwszej egzaminu wynosi:\n1) 30 minut – dla prawa jazdy kategorii B oraz prawa jazdy kategorii A w przypadku, o którym mowa w § 9 ust. 2;\n2) 20 minut – dla prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T oraz pozwolenia.",
+      "citation": "§ 12 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-13",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "13",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Wynik z części pierwszej egzaminu uznaje się za pozytywny, jeżeli osoba egzaminowana uzyskała co najmniej:\n1) 34 z 40 punktów – w zakresie prawa jazdy kategorii B oraz prawa jazdy kategorii A w przypadku, o którym mowa\nw § 9 ust. 2;\n2) 23 z 28 punktów – w zakresie prawa jazdy kategorii A, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T oraz pozwolenia.",
+      "citation": "§ 13 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-14-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "14",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Część druga egzaminu jest przeprowadzana w sali:\n1) o powierzchni nie mniejszej niż 25 m\n2;\n2) wyposażonej w stoliki i miejsca siedzące dla minimum 10 osób oraz przystosowanej do szkolenia;\n3) oświetlonej, ogrzewanej i przewietrzanej;\n4) odizolowanej od innych pomieszczeń;\n5) wyposażonej w pomoce dydaktyczne, obejmujące co najmniej:\na) tablicę do pisania,\nb) makietę lub programy komputerowe, umożliwiające symulowanie sytuacji na drodze i odpowiadające obowiązującemu stanowi prawnemu,\nc) tablice poglądowe z zakresu szkolenia, programy komputerowe lub filmy wideo, prezentujące: zasady bezpiecznego\nporuszania się w ruchu drogowym, zasady kierowania pojazdem, podstawowe czynności kontrolno-obsługowe\ni zasady udzielania pierwszej pomocy ofiarom wypadku, odpowiadające obowiązującemu stanowi prawnemu,\nd) przedmioty i urządzenia umożliwiające korzystanie z tych pomocy dydaktycznych;\n6) wyposażonej w cyfrowe urządzenie zobrazowania wielkoformatowego oraz urządzenie komputerowe umożliwiające\nwspółpracę z tym urządzeniem.",
+      "citation": "§ 14 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-14-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "14",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Pokaz przeprowadzenia zajęć teoretycznych nie powinien być krótszy niż 15 minut.",
+      "citation": "§ 14 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-14-ust3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "14",
+      "paragraph": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Podczas pokazu przeprowadzenia zajęć teoretycznych wykorzystuje się pomoce dydaktyczne, o których mowa\nw ust. 1 pkt 5 i 6.",
+      "citation": "§ 14 ust. 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-14-ust4",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "14",
+      "paragraph": "4",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Ocenie podlega umiejętność prawidłowego przeprowadzenia zajęć teoretycznych wynikających ze szczegółowego\nprogramu szkolenia dla osób ubiegających się o uprawnienia do kierowania pojazdami silnikowymi, motorowerami lub\ntramwajami, o którym mowa w załączniku nr 1 do rozporządzenia Ministra Infrastruktury i Budownictwa z dnia 4 marca\n2016 r. w sprawie szkolenia osób ubiegających się o uprawnienia do kierowania pojazdami, instruktorów i wykładowców.",
+      "citation": "§ 14 ust. 4 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-15",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "15",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Osoba egzaminowana uzyskuje pozytywny wynik z części drugiej egzaminu, jeżeli prawidłowo przeprowadziła\npokaz zajęć teoretycznych, przy czym za prawidłowe uznaje się przeprowadzenie zajęć w sposób zrozumiały i przystępny,\na treści dotyczące prezentowanych zagadnień odpowiadają aktualnie obowiązującym przepisom prawa w zakresie, o którym mowa w § 7 ust. 1 pkt 2.",
+      "citation": "§ 15 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-16-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "16",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Część trzecia egzaminu odbywa się przy użyciu pojazdu, o którym mowa w art. 24 ustawy.",
+      "citation": "§ 16 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-16-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "16",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Ocenie podlega umiejętność prawidłowego przeprowadzenia na placu manewrowym i w ruchu drogowym zajęć praktycznych dla osób ubiegających się o uprawnienie do kierowania pojazdami silnikowymi lub tramwajem w zakresie czterech losowo wybranych zadań egzaminacyjnych określonych:\n1) w tabeli nr 1 w załączniku nr 2 do rozporządzenia – odpowiednio dla poszczególnych kategorii prawa jazdy objętych\negzaminem – wykonywanych:\na) na placu manewrowym – dwa zadania oraz\nb) w ruchu drogowym – dwa zadania;\n2) w tabeli nr 3 w załączniku nr 2 do rozporządzenia – dla egzaminu przeprowadzanego w zakresie pozwolenia – wykonywanych:\na) na placu manewrowym – dwa zadania oraz\nb) w ruchu drogowym – dwa zadania.",
+      "citation": "§ 16 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-16-ust3",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "16",
+      "paragraph": "3",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Przy ocenie zadań wykonywanych na placu manewrowym uwzględnia się treści, o których mowa odpowiednio\nw tabelach nr 2 i 4 w załączniku nr 2 do rozporządzenia.",
+      "citation": "§ 16 ust. 3 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-16-ust4",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "16",
+      "paragraph": "4",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Zadania egzaminacyjne przeprowadza się według kolejności określonej odpowiednio w tabelach nr 1 i 3 w załączniku\nnr 2 do rozporządzenia, z tym że w zakresie prawa jazdy kategorii A przeprowadza się je w kolejności: poz. 1, 8, 11, 7, 9 i 10.",
+      "citation": "§ 16 ust. 4 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-16-ust5",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "16",
+      "paragraph": "5",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Kandydat na instruktora lub instruktor uzyskuje:\n1) pozytywny wynik z części trzeciej egzaminu, jeżeli:\na) zaprezentuje w sposób prawidłowy przeprowadzenie wszystkich zadań egzaminacyjnych,\nb) nie naruszy przepisów ruchu drogowego;\n2) negatywny wynik z trzeciej części egzaminu, jeżeli:\na) zaprezentuje w sposób nieprawidłowy przeprowadzenie zadania egzaminacyjnego,\nb) naruszy przepisy ruchu drogowego.",
+      "citation": "§ 16 ust. 5 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-17-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "17",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Pozytywny wynik z egzaminu otrzymuje kandydat na instruktora lub instruktor, który uzyskał pozytywny wynik\nz trzech części egzaminu.",
+      "citation": "§ 17 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-17-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "17",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "W przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C+E, i D+E pozytywny wynik otrzymuje kandydat na\ninstruktora lub instruktor, który uzyskał pozytywny wynik z pierwszej i trzeciej części egzaminu.",
+      "citation": "§ 17 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-18-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "18",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Pozytywny wynik z egzaminu otrzymuje kandydat na wykładowcę lub wykładowca, który uzyskał pozytywny\nwynik z pierwszej i drugiej części egzaminu.",
+      "citation": "§ 18 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-18-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "18",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "W przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C+E i D+E pozytywny wynik otrzymuje kandydat na\nwykładowcę lub wykładowca, który uzyskał pozytywny wynik z pierwszej części egzaminu.",
+      "citation": "§ 18 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-19",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "19",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Pozytywny wynik z egzaminu otrzymuje kandydat na instruktora lub instruktor, posiadający uprawnienia wykładowcy w zakresie kategorii prawa jazdy lub pozwolenia objętych egzaminem, który uzyskał pozytywny wynik z trzeciej\nczęści egzaminu.",
+      "citation": "§ 19 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-20-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "20",
+      "paragraph": "1",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Wyniki z egzaminu komisja umieszcza w protokole z egzaminu, który zawiera:\n1) numer protokołu;\n2) imiona i nazwiska osób egzaminowanych;\n3) numery PESEL osób egzaminowanych, a w przypadku osób nieposiadających numeru PESEL – datę urodzenia, a także\nserię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało ten dokument;\n4) datę przeprowadzenia egzaminu;\n5) zakres kategorii prawa jazdy, dla których przeprowadzono egzamin lub wskazanie, że egzamin został przeprowadzony\nw zakresie pozwolenia;\n6) wyniki egzaminu;\n7) oznaczenie komisji, która przeprowadziła egzamin, oraz organu, który ją powołał, a także podpis i pieczęć przewodniczącego komisji.",
+      "citation": "§ 20 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-20-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "20",
+      "paragraph": "2",
+      "chapter": "Rozdział 2 egzamin dla kandydatów na instruktorów i instruktorów oraz kandydatów na wykładowców i wykładowców",
+      "text": "Do protokołu z egzaminu dołącza się uzasadnienie negatywnych wyników uzyskanych z egzaminu.",
+      "citation": "§ 20 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-21",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "21",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Numer ewidencyjny, który nadaje starosta, wpisując kandydata na instruktora do ewidencji instruktorów, składa\nsię z sześciu lub siedmiu znaków, przy czym:\n1) pierwsze dwa albo trzy znaki są wyróżnikiem województwa i powiatu ustalonym w przepisach w sprawie rejestracji\ni oznaczania pojazdów;\n2) pozostałe cztery znaki są numerem porządkowym w ewidencji.",
+      "citation": "§ 21 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-22",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "22",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Numer ewidencyjny, który nadaje starosta, wpisując kandydata na wykładowcę do ewidencji wykładowców, składa\nsię z siedmiu lub ośmiu znaków, przy czym:\n1) pierwsze dwa albo trzy znaki są wyróżnikiem województwa i powiatu ustalonym w przepisach w sprawie rejestracji\ni oznaczania pojazdów;\n2) następne cztery znaki są numerem porządkowym w ewidencji;\n3) jako ostatni znak numeru stosuje się literę „W”.",
+      "citation": "§ 22 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-23",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "23",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Wzór zaświadczenia o ukończeniu kursu dla kandydatów na instruktorów albo wykładowców albo zaświadczenia\no ukończeniu kursu uzupełniającego dla instruktorów albo wykładowców określa załącznik nr 3 do rozporządzenia.",
+      "citation": "§ 23 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-24",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "24",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Wzór legitymacji instruktora określa załącznik nr 4 do rozporządzenia.",
+      "citation": "§ 24 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-25",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "25",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Wzór zaświadczenia o wpisie do ewidencji wykładowców określa załącznik nr 5 do rozporządzenia.",
+      "citation": "§ 25 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-26",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "26",
+      "chapter": "Rozdział 3 numer ewidencyjny, legitymacja instruktora oraz wzory zaświadczeń",
+      "text": "Wzór zaświadczenia potwierdzającego uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów\nlub wykładowców określa załącznik nr 6 do rozporządzenia.",
+      "citation": "§ 26 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-27",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "27",
+      "chapter": "Rozdział 4 opłaty i stawki wynagrodzenia członków komisji",
+      "text": "Wysokość opłaty za przeprowadzenie egzaminu określa tabela nr 1 w załączniku nr 7 do rozporządzenia.",
+      "citation": "§ 27 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-28",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "28",
+      "chapter": "Rozdział 4 opłaty i stawki wynagrodzenia członków komisji",
+      "text": "Wysokość stawek wynagrodzenia członków komisji określa tabela nr 2 w załączniku nr 7 do rozporządzenia.",
+      "citation": "§ 28 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-29",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "29",
+      "chapter": "Rozdział 4 opłaty i stawki wynagrodzenia członków komisji",
+      "text": "Wysokość opłaty za wpis do ewidencji:\n1) instruktorów,\n2) wykładowców\n– wynosi 50 zł.",
+      "citation": "§ 29 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-30",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "30",
+      "chapter": "Rozdział 5 przepisy przejściowe i przepis końcowy",
+      "text": "Do wniosków o wpis do ewidencji instruktorów lub ewidencji wykładowców, złożonych i nierozpatrzonych przed\ndniem wejścia w życie niniejszego rozporządzenia stosuje się przepisy dotychczasowe.",
+      "citation": "§ 30 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-31-ust1",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "31",
+      "paragraph": "1",
+      "chapter": "Rozdział 5 przepisy przejściowe i przepis końcowy",
+      "text": "Wydane na podstawie dotychczasowych przepisów zaświadczenia:\n1) o ukończeniu kursu dla kandydatów na instruktorów albo wykładowców,\n2) o ukończeniu kursu uzupełniającego dla instruktorów albo wykładowców,\n3) o wpisie do ewidencji wykładowców,\n4) potwierdzające uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów lub wykładowców\n– zachowują ważność.",
+      "citation": "§ 31 ust. 1 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-31-ust2",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "31",
+      "paragraph": "2",
+      "chapter": "Rozdział 5 przepisy przejściowe i przepis końcowy",
+      "text": "Legitymacje instruktora wydane na podstawie dotychczasowych przepisów zachowują ważność przez okres, na jaki\nzostały wydane.",
+      "citation": "§ 31 ust. 2 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-32",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "32",
+      "chapter": "Rozdział 5 przepisy przejściowe i przepis końcowy",
+      "text": "Do przeprowadzenia egzaminów na podstawie wniosku starosty do przewodniczącego komisji o wyznaczenie\nterminu egzaminu złożonego przed dniem wejścia w życie niniejszego rozporządzenia oraz do przeprowadzenia egzaminów\nwszczętych a niezakończonych stosuje się przepisy niniejszego rozporządzenia.",
+      "citation": "§ 32 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-par-33",
+      "sourceId": "instruktorzy",
+      "kind": "par",
+      "number": "33",
+      "chapter": "Rozdział 5 przepisy przejściowe i przepis końcowy",
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 lipca 2019 r.\nMinister Infrastruktury: wz. R. Weber\nNiniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury i Budownictwa z dnia 7 października 2016 r.\nw sprawie uzyskiwania uprawnień przez instruktorów i wykładowców, opłat oraz wzorów dokumentów stosowanych w tych sprawach, a także stawek wynagrodzenia członków komisji (Dz. U. z 2018 r. poz. 661), które zgodnie z art. 53 ustawy z dnia 9 listopada\n2018 r. o zmianie niektórych ustaw w celu wprowadzenia uproszczeń dla przedsiębiorców w prawie podatkowym i gospodarczym\n(Dz. U. poz. 2244) traci moc z dniem wejścia w życie niniejszego rozporządzenia.",
+      "citation": "§ 33 rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "text": "Załączniki do rozporządzenia Ministra Infrastruktury\nz dnia 25 czerwca 2019 r. (poz. 1200)\nzałącznik nr 1\nWZóR WNIOSKU O WPIS DO EWIDENCjI INSTRUKTORóW LUB EWIDENCjI WyKłADOWCóW\n– 12 –",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p1",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 1,
+      "text": "Załączniki do rozporządzenia\nMinistra Infrastruktury z dnia 25\nczerwca 2019 r. (poz.....)\nZałącznik nr 1\nWZÓR WNIOSKU O WPIS DO EWIDENCJI INSTRUKTORÓW LUB EWIDENCJI\nWYKŁADOWCÓW\n1. Nr PESEL/nr dokumentu tożsamości\n1), 2)\n2. Nazwisko\n3. Pierwsze imię\n5. Adres zamieszkania\n5.1. Kod pocztowy\n̶\n5.2. Miejscowość\n5.3. Ulica\n5.4. Nr budynku\n5.5. Nr mieszk.\n1. Kod terytorialny\n2. Data przyjęcia podania\n3. Nr w ewidencji\nwy\npełnia organ wpisujący do ewidencji\n̶...................................................,\n(miejscowość)\ndnia...................................\n(dzień - miesiąc - rok)\nStarosta/Prezydent Miasta ..................................................................................................\n.\nUlica Nr budynku ...................\nKod Pocztowy .. Miejscowość ........................\nWniosek\no wpis do ewidencji instruktorów/wykładowców\n1) 6. Posiadam uzyskane w dniu ........................................... uprawnienie instruktora/wykładowcy\nnr ........................................\nw zakresie prawa jazdy kategorii ...................................................................... / pozwolenia\n7. Proszę o wpisanie do ewidencji instruktorów/wykładowców\n:\na) w zakresie prawa jazdy kategorii ..\n1), 3)\nb) pozwolenia\n8. Ja niżej podpisany (-a), oświadczam, że na dzień złożenia wniosku:",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p2",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 2,
+      "text": "1) podane w pkt 1 – 7 dane są zgodne ze stanem faktycznym\n2) nie mam zatrzymanego prawa jazdy / pozwolenia\n3) zostałem (-am) skreślony (-a) z ewidencji instruktorów/wykładowców w dniu ............................................................. .\n9. Załączniki: .................... (podać liczbę dokumentów):\n1) fotografia\n2) orzeczenia lekarskie i psychologiczne\n3) zaświadczenie\npotwierdzające spełnienie warunku określonego w art. 33 ust. 1 pkt 2 i 3 ustawy z dnia 5 stycznia 2011 r. o kierujących\npojazdami (Dz. U. z 2019 r. poz. 341, z późn. zm.)\n4) zaświadczenie o niekaralności\n4) 5) zaświadczenie o ukończeniu kursu dla kandydatów na instruktorów/wykładowców/ kursu uzupełniającego dla instruktorów lub wykładowców\n6) dowód uiszczenia opłaty za wpis do ewidencji\nO b j a ś n i e n i a:\nNiepotrzebne skreślić.\nOsoba, która nie posiada numeru PESEL podaje datę urodzenia, serię, numer i nazwę dokumentu potwierdzającego tożsamość oraz nazwę państwa, które wydało dokument.\nOznaczenie literowe więcej niż jednej kategorii prawa jazdy można wpisać, jeżeli pozostałe dane są identyczne dla każdej z nich.\nJeżeli jest wymagane........................................................................\n(podpis osoby wnioskującej)\n̶\n4. Miejsce urodzenia\n– 13 –\nZałącznik nr 2\nZADANIA EGZAMINACYJNE STOSOWANE PODCZAS CZĘŚCI TRZECIEJ\nEGZAMINU DLA KANDYDATÓW NA INSTRUKTORÓW I INSTRUKTORÓW\nORAZ TREŚCI, KTÓRE PODLEGAJĄ OCENIE\nTabela nr 1\nPoz.\nZadania egzaminacyjne stosowane podczas części trzeciej",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p3",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 3,
+      "text": "egzaminu dla egzaminu przeprowadzanego w zakresie\nposzczególnych kategorii prawa jazdy\nKategorie prawa\njazdy\n1 Przygotowanie do jazdy, sprawdzenie stanu technicznego\npodstawowych elementów pojazdu odpowiedzialnych\nbezpośrednio za bezpieczeństwo jazdy.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n2 Ruszanie z miejsca oraz jazda pasem ruchu do przodu i tyłu. B, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n3 Parkowanie skośne (wjazd przodem – wyjazd tyłem). B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n4 Parkowanie prostopadłe (wjazd przodem – wyjazd tyłem). B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\nzałącznik nr 2\nZADANIA EgZAMINACyjNE STOSOWANE PODCZAS CZęśCI TRZECIEj EgZAMINU DLA KANDyDATóW\nNA INSTRUKTORóW I INSTRUKTORóW ORAZ TREśCI, KTóRE PODLEgAją OCENIE\n– 14 –\n5 Parkowanie prostopadłe (wjazd tyłem – wyjazd przodem). B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n6 Parkowanie równoległe (wjazd tyłem – wyjazd przodem). C1, C,\nD1, D\n7 Ruszanie z miejsca do przodu na wzniesieniu. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n8 Slalom wolny (jazda pomiędzy 5 bramkami ustawionymi na\nplacu manewrowym).\nA\n9 Slalom szybki (jazda pomiędzy pachołkami ustawionymi na\nplacu manewrowym).\nA\n10 Ominięcie przeszkody. A\n11 Jazda po łukach w kształcie cyfry osiem. A\n12 Wjazd na drogę z obiektu przydrożnego. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n13 Jazda drogami dwukierunkowymi jednojezdniowymi o różnej\nliczbie pasów ruchu, posiadającymi odcinki proste i łuki,",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p4",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 4,
+      "text": "wzniesienia i spadki, obniżone i podwyższone dopuszczalne\nprędkości.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n14 Jazda drogami dwukierunkowymi dwujezdniowymi o różnej\nliczbie pasów ruchu, posiadającymi odcinki proste i łuki,\nwzniesienia i spadki, obniżone i podwyższone dopuszczalne\nprędkości.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n– 15 –\n15 Jazda drogami jednokierunkowymi o różnej liczbie pasów\nruchu.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n16 Przejazd przez skrzyżowania równorzędne. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n17 Przejazd przez skrzyżowania oznakowane znakami\nustalającymi pierwszeństwo przejazdu (znak A-7, B-20, D-1\noraz w połączeniu z tabliczkami T-6a i T-6c), określonymi\nw przepisach w sprawie znaków i sygnałów drogowych.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n18 Przejazd przez skrzyżowania z sygnalizacją świetlną. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n19 Przejazd przez skrzyżowania, na których ruch odbywa się\nwokół wyspy.\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n20 Przejazd przez skrzyżowania dwupoziomowe (wjazd i zjazd)*). A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n– 16 –\n21\nPrzejazd przez przejścia dla pieszych. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n22 Wykonanie jednego z następujących manewrów parkowania:\n– prostopadłe – wjazd przodem – wyjazd tyłem; po\nzaparkowaniu musi być możliwość opuszczenia\npojazdu przez kierowcę i pasażera z obydwu stron",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p5",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 5,
+      "text": "pojazdu, a pojazd musi być zaparkowany w sposób\nzgodny z przepisami ruchu drogowego (należy\nsprawdzić możliwość opuszczenia pojazdu),\n– skośne – wjazd przodem – wyjazd tyłem; po\nzaparkowaniu musi być możliwość opuszczenia\npojazdu przez kierowcę i pasażera z obydwu stron\npojazdu, a pojazd musi być zaparkowany w sposób\nzgodny z przepisami ruchu drogowego (należy\nsprawdzić możliwość opuszczenia pojazdu),\n– równoległe – pomiędzy dwoma pojazdami (manewr\njest wykonywany, jeżeli jest możliwe wyznaczenie\nmiejsca do parkowania) – wjazd tyłem – wyjazd\nprzodem; długość miejsca do parkowania pomiędzy\npojazdami stanowi około dwukrotność długości\npojazdu egzaminacyjnego; w trakcie wykonywania\nmanewru jest możliwa jedna korekta toru jazdy; po\nzaparkowaniu pojazd nie może stwarzać zagrożenia\ndla bezpieczeństwa ruchu drogowego; w przypadku\ngdy pojazd parkuje równolegle do krawężnika,\nw trakcie wykonywania manewru nie może najechać\nna krawężnik.\nB\n– 17 –\n23 Wykonanie manewru zawracania na drodze jednojezdniowej\ndwukierunkowej:\n– możliwość wykonania manewru przy wykorzystaniu\ninfrastruktury drogowej (bramy, wjazdy, podjazdy,\nzatoczki itp.),\n– zawracanie musi odbyć się przy użyciu biegu\nwstecznego.\nB\n24 Przejazd przez torowisko tramwajowe**)\ni kolejowe*). A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n25 Przejazd przez tunel*). A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n26 Przejazd obok przystanku tramwajowego**)\ni autobusowego. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p6",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 6,
+      "text": "27 Wykonanie manewru wyprzedzania. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n28 Wykonanie manewru omijania. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n– 18 –\n29 Wykonanie manewru wymijania (dla kategorii A przy\nprędkości co najmniej 50 km/h).\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n30 Wykonanie manewru zmiany pasa ruchu. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n31 Wykonanie manewru zmiany kierunku jazdy w prawo. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n32 Wykonanie manewru zmiany kierunku jazdy w lewo. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n33 Wykonanie manewru zawracania na skrzyżowaniu. A,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E,\nT\n34 Hamowanie do zatrzymania we wskazanym miejscu (manewr\nmoże być wykonany na placu manewrowym).\nA,\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E\n– 19 –\n35 Hamowanie wykonywane w sytuacjach awaryjnych:\n– w przypadku prawa jazdy kategorii A hamowanie\nawaryjne musi być wykonane przy prędkości\nminimum 50 km/h przy użyciu przedniego i tylnego\nhamulca motocykla;\n– manewr może być wykonany na placu manewrowym.\nA,\nB\n36 Rozprzęganie pojazdu z przyczepą – zadanie realizowane po\npowrocie na plac manewrowy lub po wykonaniu zadań na\nplacu manewrowym – na wykonanie zadania osoba\negzaminowana ma nie więcej niż 10 minut.\nSposób wykonania czynności podczas rozprzęgania:\n– osoba egzaminowana przekazuje wiedzę o zaciągnięciu\nhamulca postojowego pojazdu silnikowego i unieruchomienie silnika,",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p7",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 7,
+      "text": "– osoba egzaminowana informuje o zabezpieczeniu\npojazdu silnikowego i przyczepy przed\nsamoczynnym przemieszczeniem się (użycie klinów\nlub hamulca postojowego przyczepy),\n– osoba egzaminowana przekazuje wiedzę o odłączeniu\nprzewodów elektrycznych i hamulcowych we\nwłaściwej kolejności (zabezpieczenie ich przed\nzabrudzeniem poprzez umieszczenie ich we\nwłaściwym miejscu),\n– osoba egzaminowana informuje o wysunięciu podpory,\njeżeli zaczep przyczepy jest wyposażony w podporę,\n– osoba egzaminowana przekazuje wiedzę\no rozłączeniu pojazdu z przyczepą (odjechanie\npojazdem),\n– osoba egzaminowana informuje o ustawieniu pojazdu\nobok przyczepy.\nB+E,\nC1+E, C+E,\nD1+E, D+E,\nT\n– 20 –\n37 Zmiana biegów właściwa dla energooszczędnej jazdy;\nw zakresie prawa jazdy kategorii В i B+E osoba egzaminowana\ninformuje o dokonywaniu zmiany biegu na wyższy\nw momencie, kiedy silnik osiągnie od 1800 do 2600 obrotów\nna minutę, a pierwsze cztery biegi powinny być włączone,\nzanim pojazd osiągnie 50 km/h; w zakresie pozostałych\nkategorii prawa jazdy osoba egzaminowana przekazuje wiedzę\no utrzymywaniu prędkości obrotowej silnika w zakresie\nzielonego pola pracy oznaczonego na obrotomierzu pojazdu\negzaminacyjnego.\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E\n38 Korzystanie z momentu obrotowego silnika podczas\nhamowania – stosowanie hamowania silnikiem.\nB, B+E,\nC1, C1+E, C, C+E,\nD1, D1+E, D, D+E\n*)\nJeżeli są dostępne. Ocenę dostępności przejazdu przez torowisko kolejowe, skrzyżowanie",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p8",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 8,
+      "text": "dwupoziomowe lub tunel, położone w odległości większej niż 2,5 km od placu manewrowego miejsca\nprzeprowadzenia egzaminu, dokonuje egzaminator, biorąc pod uwagę w szczególności przeciętny czas\ntrwania jazdy w ruchu drogowym, ograniczenia w ruchu, natężenie ruchu, zdarzenia drogowe.\n**)\nDotyczy miast z komunikacją tramwajową.\nTabela nr 2\nPoz.\nPozycja\nzadania\nz tabeli nr 1\nTreści, które podlegają ocenie w trakcie wykonywania zadania\negzaminacyjnego dla egzaminu przeprowadzanego w zakresie\nposzczególnych kategorii prawa jazdy\n1 1 1) sprawdzenie stanu technicznego podstawowych elementów pojazdów\nzapewniających bezpieczeństwo ruchu drogowego – osoba\negzaminowana musi zaprezentować, że potrafi sprawdzić:\na) poziom oleju w silniku,\nb) poziom płynu chłodzącego,\nc) poziom płynu hamulcowego,\nd) obecność płynu w zbiorniku spryskiwaczy,\ne) działanie sygnału dźwiękowego,\nf) działanie świateł pozycyjnych,\ng) działanie świateł mijania,\n– 21 –\nh) działanie świateł drogowych,\ni) działanie świateł hamowania „STOP”,\nj) działanie świateł cofania,\nk) działanie świateł kierunkowskazów,\nl) działanie świateł awaryjnych,\nm) działanie świateł przeciwmgłowych tylnych\n– jeżeli występuje.\nSposób wykonania części zadania, o której mowa w pkt 1:\n– osoba egzaminowana przekazuje, że wykonanie czynności\nnastępuje w czasie nie dłuższym niż 5 minut,\n– osoba egzaminowana co najmniej przekazuje, gdzie i przy\nużyciu jakich przyrządów lub wskaźników sprawdza się\npoziom odpowiednich płynów w pojeździe,",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p9",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 9,
+      "text": "– w przypadku dokonania sprawdzenia świateł, o których mowa\nw lit. i lub j, osoba egzaminowana musi przekazać wiedzę, że\nmożna poprosić egzaminatora o potwierdzenie działania\nświatła zewnętrznego;\n2) właściwe ustawienie fotela, lusterek, zagłówków i zapięcie pasów\nbezpieczeństwa (jeżeli pojazd jest w nie wyposażony), upewnienie\nsię czy drzwi pojazdu są zamknięte.\nOsoba egzaminowana musi w trakcie zajęć przekazać, że:\n– w lewym lusterku kierowca powinien widzieć lewy bok pojazdu\ni lewy obszar przestrzeni za pojazdem,\n– w prawym lusterku kierowca powinien widzieć prawy bok\npojazdu i prawy obszar przestrzeni za pojazdem,\n– w wewnętrznym lusterku kierowca powinien widzieć przez\ntylną szybę obszar przestrzeni za pojazdem,\n– zagłówki powinny być ustawione blisko za głową na wysokości\ngłowy;\n3) dodatkowo dla prawa jazdy kategorii A osoba egzaminowana musi\nw trakcie zajęć przekazać wiedzę o:\n– 22 –\na) wykorzystaniu odpowiedniego stroju ochronnego, takiego jak\nkamizelka, odpowiedni kask ochronny, ochraniacze na kolana\ni łokcie, obuwie pełne, zakrywające stopę, wiązane lub\nzapinane na klamry, rzepy lub zatrzaski lub obuwie typu\nmotocyklowego, spodnie z długimi nogawkami, kurtka\nz długimi rękawami zapinana na suwak, guziki lub zatrzaski,\nrękawice zakrywające całe dłonie,\nb) sprawdzeniu stanu łańcucha (w przypadku gdy pojazd jest\nw niego wyposażony),\nc) zdjęciu pojazdu z podpórki i przemieszczeniu go przy\nunieruchomionym silniku,\nd) podparciu pojazdu na podpórce.",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p10",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 10,
+      "text": "Sposób wykonania części zadania określonego w pkt 3:\n– osoba egzaminowana przekazuje wiedzę o zdjęciu z podpórki\ni przemieszczeniu pojazdu z poz. 1 do poz. 2 w wyznaczonym\nstanowisku przy unieruchomionym silniku,\n– osoba egzaminowana informuje o nienajeżdżaniu na linie\nograniczające stanowisko,\n– osoba egzaminowana przekazuje wiedzę\no maksymalnie\n3 zmianach kierunku ruchu (do tyłu, do przodu, do tyłu);\n4) dodatkowo dla kategorii B+E, C1+E, C+E, D1+E, D+E, T osoba\negzaminowana przekazuje wiedzę o:\na) sprawdzeniu mechanizmu sprzęgającego (w tym przewodów\nhamulcowych i elektrycznych), elementów przyczepy\nzwiązanych z jej załadunkiem, sposobu zabezpieczenia\nładunku,\nb) tym, że w sytuacji wyjściowej przy sprzęganiu przyczepy\nz pojazdem silnikowym pojazd silnikowy znajduje się obok\nprzyczepy, a czas na wykonanie zadania jest nie dłuższy niż\n15 minut.\n– 23 –\nSposób wykonania części zadania określonego w pkt 4 lit. b:\n– osoba egzaminowana przekazuje wiedzę, że należy podjechać\npojazdem silnikowym przed przyczepę,\n– odbezpieczenie (otwarcie) mechanizmu sprzęgającego\nw pojeździe,\n– osoba egzaminowana informuje, że należy cofnąć pojazdem\nsilnikowym w kierunku przyczepy w sposób umożliwiający\ndokonanie sprzęgnięcia,\n– osoba egzaminowana przekazuje wiedzę o regulacji wysokości\nzaczepu przyczepy (w przypadku gdy konstrukcja przyczepy to\numożliwia),\n– osoba egzaminowana informuje o dokonaniu połączenia\nzaczepu przyczepy z hakiem lub zaczepem pojazdu",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p11",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 11,
+      "text": "silnikowego oraz zabezpieczeniu przed rozłączeniem,\n– osoba egzaminowana przekazuje wiedzę o podłączeniu do\npojazdu silnikowego przewodów elektrycznych przyczepy\n(silnik pojazdu wyłączony), przewodów hamulcowych\nprzyczepy, sprawdzeniu działania świateł przyczepy,\nzwolnieniu hamulca postojowego, jeżeli przyczepa jest\nwyposażona w hamulec postojowy;\n5) dodatkowo dla prawa jazdy kategorii D1, D1+E, D, D+E osoba\negzaminowana musi w trakcie zajęć przekazać wiedzę\no sprawdzeniu nadwozia, drzwi, wyjść awaryjnych oraz\nwymaganego wyposażenia.\n– 24 –\n2 2 1) uruchomienie silnika pojazdu;\n2) włączenie świateł odpowiednich do jazdy w ruchu drogowym;\n3) upewnienie się o możliwości jazdy:\na) wykluczenie prawdopodobieństwa spowodowania zagrożenia\nw ruchu drogowym,\nb) ocena sytuacji wokół pojazdu;\n4) płynne ruszenie:\na) zwolnienie hamulca postojowego – w przypadku gdy jest\nuruchomiony,\nb) łagodne puszczenie sprzęgła, zwiększenie obrotów silnika;\n5) dla prawa jazdy kategorii B, C1 i C – płynna jazda pasem ruchu do\nprzodu i tyłu (w przypadku prawa jazdy kategorii B w trakcie jazdy\ndo tyłu obserwacja toru jazdy pojazdu zgodnie z techniką\nkierowania przez tylną szybę pojazdu i lusterka);\n6) dla prawa jazdy kategorii B+E, C1+E, C+E, D1, D1+E, D, D+E i T:\na) płynna jazda do przodu pasem ruchu,\nb) cofanie po prostej i łuku, z możliwością zatrzymywania się\ni ponawiania jazdy do przodu, w czasie nie dłuższym niż\n5 minut;\n7) nienajeżdżanie kołem na linie wyznaczające zewnętrzne krawędzie",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p12",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 12,
+      "text": "stanowisk (w przypadku prawa jazdy kategorii B nie dotyczy linii\nwewnętrznych ograniczających i wyznaczających pole zatrzymania\npojazdu);\n8) nienajeżdżanie na pachołki i tyczki oraz niepotrącanie ich;\n9) zatrzymanie pojazdu przed końcem i początkiem pasa ruchu:\na) w przypadku prawa jazdy kategorii B w wyznaczonym polu\nzatrzymania pojazdu,\nb) w przypadku pozostałych kategorii w odległości nie większej\nniż 1 m od linii ograniczającej pas.\nW przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C1+E,\nC+E, D1, D1+E, D, D+E i T dopuszcza się jedno opuszczenie miejsca\nkierowcy i pojazdu w czasie wykonywania zadania.\n– 25 –\n3 3–5 Właściwe sygnalizowanie zamiaru zmiany kierunku jazdy.\nSposób wykonania zadania:\n1) osoba egzaminowana przekazuje wiedzę, że pojazd nie może:\na) wyjechać poza określony obszar wjazdu,\nb) naruszyć (najechać kołem lub wyjechać obrysem pojazdu nad\nlinię) linii ograniczających stanowisko,\nc) potrącić pachołków lub tyczek;\n2) osoba egzaminowana informuje, że pozycja pojazdu na stanowisku\njest wewnątrz stanowiska.\n4 6 Właściwe sygnalizowanie zamiaru zmiany kierunku jazdy.\nSposób wykonania zadania:\n1) osoba egzaminowana przekazuje wiedzę, że pojazd nie może:\na) potrącić pachołków lub tyczek oraz\nb) najechać na krawężnik;\n2) osoba egzaminowana informuje, że pozycja pojazdu na stanowisku\njest wewnątrz stanowiska.\n5 7 Osoba egzaminowana informuje, że przy ruszaniu pojazd nie powinien\ncofnąć się więcej niż 0,2 m, a silnik nie powinien zgasnąć. Dodatkowo",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p13",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 13,
+      "text": "przekazuje, że w trakcie wykonywania tego manewru po zatrzymaniu\npojazdu na wzniesieniu należy zaciągnąć/uruchomić hamulec postojowy,\na następnie ruszać do przodu zwalniając go – nie dotyczy prawa jazdy\nkategorii A.\n6 8 1) upewnienie się o możliwości jazdy:\na) wykluczenie prawdopodobieństwa spowodowania zagrożenia\nw ruchu drogowym,\nb) ocena sytuacji wokół pojazdu,\nc) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie\nobrotów silnika;\n2) dwukrotny przejazd pomiędzy pięcioma bramkami.\nSposób wykonania zadania:\n– osoba egzaminowana informuje o niepodpieraniu się nogami,\n– osoba egzaminowana przekazuje wiedzę o niepotrącaniu\npachołków.\n– 26 –\n7 9 1) upewnienie się o możliwości jazdy:\na) wykluczenie prawdopodobieństwa spowodowania zagrożenia\nw ruchu drogowym,\nb) ocena sytuacji wokół pojazdu,\nc) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie\nobrotów silnika;\n2) przejazd przez bramkę początkową, slalom między trzema\npachołkami i wyjazd przez bramkę końcową.\nSposób wykonania zadania:\n– osoba egzaminowana informuje, że średnia prędkość przejazdu\nnie może być mniejsza niż 30 km/h,\n– osoba egzaminowana przekazuje wiedzę, że przejazd musi\nodbywać się na 2 lub 3 biegu,\n– osoba egzaminowana informuje o niepodpieraniu się nogami,\n– osoba egzaminowana przekazuje wiedzę o niepotrącaniu\npachołków.\n– 27 –\n8 10 1) upewnienie się o możliwości jazdy:\na) wykluczenie prawdopodobieństwa spowodowania zagrożenia\nw ruchu drogowym,\nb) ocena sytuacji wokół pojazdu,",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p14",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 14,
+      "text": "c) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie\nobrotów silnika;\n2) dwukrotny przejazd pasem ruchu, na którym jest ustawiona\nprzeszkoda.\nSposób wykonania zadania:\n– osoba egzaminowana przekazuje wiedzę, że prędkość najazdu\nmierzona w wyznaczonym miejscu (wyłącznie od strony\nnajazdu) nie może być mniejsza niż 50 km/h,\n– osoba egzaminowana przekazuje wiedzę, że przeszkodę omija\nsię raz z prawej, raz z lewej strony tak, aby zaprezentować\numiejętność wykonania przeciwskrętu w prawo i w lewo,\n– osoba egzaminowana informuje o niepodpieraniu się nogami,\n– osoba egzaminowana przekazuje wiedzę o niepotrącaniu\npachołków.\n9 11 1) upewnienie się o możliwości jazdy:\na) wykluczenie prawdopodobieństwa spowodowania zagrożenia\nw ruchu drogowym,\nb) ocena sytuacji wokół pojazdu,\nc) płynne ruszenie – łagodne puszczenie sprzęgła, zwiększenie\nobrotów silnika;\n2) pięciokrotny przejazd po łukach w kształcie cyfry osiem.\nSposób wykonania zadania:\n– osoba egzaminowana informuje o niepodpieraniu się nogami,\n– osoba egzaminowana przekazuje wiedzę o nienajeżdżaniu na\nlinie wyznaczające zadania egzaminacyjne,\n– osoba egzaminowana informuje o niepotrącaniu pachołków.\n– 28 –\nTabela nr 3\nPoz.\nZadania egzaminacyjne stosowane podczas części trzeciej egzaminu dla egzaminu\nprzeprowadzanego w zakresie pozwolenia\n1 Załączenie wagonu, sprawdzenia stanu technicznego podstawowych elementów\npojazdu odpowiedzialnych bezpośrednio za bezpieczeństwo jazdy.",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p15",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 15,
+      "text": "2 Jazda do przodu i do tyłu (do tyłu – o ile tramwaj wyposażony jest w pulpit do\ncofania).\n3 Dojazd do zwrotnicy i ustawienie jej na pożądany kierunek oraz przejazd.\n4 Jazda awaryjna jednym wagonem lub przy wykorzystaniu jednej z grup silników.\n5 Wjazd na stanowisko postojowe (rozłączenie wagonu).\n6 Dojazd do zwrotnicy i ustawienie jej na pożądany kierunek oraz przejazd.\n7 Przejazd pod izolatorem sekcyjnym.\n8 Włączanie się do ruchu z pętli/zajezdni.\n9 Jazda torowiskiem wydzielonym i niewydzielonym.\n10 Przejazd przez skrzyżowania równorzędne.\n11 Przejazd przez skrzyżowania oznakowane znakami ustalającymi pierwszeństwo\nprzejazdu (znak A-7, В-20, D-1 oraz w połączeniu z tabliczkami T-6a i T-6c),\nokreślonymi w przepisach w sprawie znaków i sygnałów drogowych.\n12 Przejazd przez skrzyżowania z sygnalizacją świetlną.\n13 Przejazd przez skrzyżowania, na których ruch odbywa się wokół wyspy.\n14 Przejazd przez przejścia dla pieszych.\n15 Przejazd przez torowisko tramwajowe*)\ni kolejowe*).\n16 Przejazd przez tunel*).\n17 Przejazd obok przystanku tramwajowego i autobusowego.\n18 Wykonanie manewru wyprzedzania – jeżeli jest możliwe.\n19 Wykonanie manewru omijania.\n20 Wykonanie manewru wymijania.\n21 Wykonanie manewru zmiany pasa ruchu lub przejazd na skos (przecinanie) jezdni.\n22 Wykonanie manewru zmiany kierunku jazdy w lewo i prawo.\n23 Hamowanie od prędkości co najmniej 35 km/h do zatrzymania we wskazanym przez\negzaminatora miejscu.\n– 29 –\n24 Jazda energooszczędna.\n*)",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p16",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 16,
+      "text": "Jeżeli są dostępne. Ocenę dostępności przejazdu przez torowisko kolejowe, skrzyżowanie\ndwupoziomowe lub tunel, położone w odległości większej niż 2,5 km od placu manewrowego miejsca\nprzeprowadzenia egzaminu, dokonuje egzaminator, biorąc pod uwagę w szczególności przeciętny czas\ntrwania jazdy w ruchu drogowym, ograniczenia w ruchu, natężenie ruchu, zdarzenia drogowe.\nTabela nr 4\nPoz. Poz. zadania\nz tabeli nr 3\nTreści, które podlegają ocenie w trakcie wykonywania zadania\negzaminacyjnego dla egzaminu przeprowadzanego w zakresie\npozwolenia\n1 1\n1) załączenie wagonu;\n2) sprawdzenie stanu technicznego podstawowych elementów\npojazdów odpowiedzialnych za bezpieczeństwo ruchu drogowego –\nosoba egzaminowana musi zaprezentować, że potrafi sprawdzić\ndziałanie:\na) hamulców elektrodynamicznych,\nb) hamulców szynowych,\nc) hamulców postojowych,\nd) sygnału dźwiękowego,\ne) przetwornicy,\nf) pantografu,\ng) piasecznicy,\nh) drzwi, w tym blokady jazdy,\ni) połączenia międzywagonowego,\nj) świateł pozycyjnych,\nk) świateł mijania,\nl) świateł drogowych,\nm) świateł hamowania „STOP”,\nn) świateł cofania,\no) świateł kierunkowskazów,\np) świateł awaryjnych,\nr) oświetlenia wnętrza wagonu.\n– 30 –\nSposób wykonania części zadania określonej w pkt 1 i 2:\n– osoba egzaminowana powinna przekazać, że wykonanie\nczynności następuje w czasie nie dłuższym niż 5 minut,\n– osoba egzaminowana\npowinna co najmniej wskazać, gdzie\ni przy użyciu jakich przyrządów lub wskaźników sprawdza\nsię działanie odpowiedniego elementu;",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p17",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 17,
+      "text": "3) właściwe ustawienie fotela i lusterek.\n2 2 Osoba egzaminowana powinna przekazać, że należy płynnie ruszać\ni jechać do przodu i do tyłu oraz zatrzymać wagon w określonych\nmiejscach, w odległości nie większej niż 0,5 m od pachołka lub tyczki.\nDodatkowo należy wskazać, że cofanie wykonuje się wyłącznie\nwtedy, gdy tramwaj wyposażony jest w pulpit do cofania lub jest\ndwukierunkowy.\n3 3 Osoba egzaminowana powinna przekazać wiedzę dotyczącą tego, że:\n1) zatrzymanie wagonu następuje przed zwrotnicą w odległości nie\nmniejszej niż 0,5 m;\n2) należy właściwie ustawić zwrotnicę i odpowiednio najechać na\niglicę zwrotnic.\n4 4 Osoba egzaminowana powinna przekazać wiedzę o właściwej\nkolejności wykonywania czynności umożliwiających jazdę jednym\nsprawnym wagonem lub przy wykorzystaniu jednej z grup silników.\n5 5 Osoba egzaminowana powinna przekazać wiedzę o zatrzymaniu\nwagonu w odpowiednim miejscu na stanowisku postojowym oraz jego\nzabezpieczeniu na okres postoju.\n– 31 –\nZałącznik nr 3\nWZÓR ZAŚWIADCZENIA O UKOŃCZENIU KURSU DLA KANDYDATÓW NA\nINSTRUKTORÓW ALBO WYKŁADOWCÓW ALBO ZAŚWIADCZENIA O\nUKOŃCZENIU KURSU UZUPEŁNIAJACEGO DLA INSTRUKTORÓW ALBO\nWYKŁADOWCÓW\nUkład pionowy, format A5.\n(pieczęć jednostki szkolącej)\n(podpis kierownika jednostki szkolącej)\nObjaśnienia:\n(imię)\n(nazwisko)\no ukończeniu kursu dla kandydatów na instruktorów/wykładowców\no ukończeniu kursu uzupełniającego dla instruktorów/wykładowców\nZaświadczenie nr ...........................",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p18",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 18,
+      "text": "Data wydania ............................................\nPan(i) ....................................................................................................................................................................\nzarejestrowany(-na) w książce ewidencji osób szkolonych nr .........................................poz...........................................,\nmający(-ca):\nnr PESEL/nr dok. tożsamości\nprawo jazdy kategorii ............................................... nr ...................................................................................................\npozwolenie nr .....................................................................................................................................................................\nodbył(-a) kurs / kurs uzupełniający:\ni został(a) uznany(-na) za przygotowanego(-ną) do złożenia egzaminu przed komisją powołaną przez wojewodę.............................................................................................................................................................................................................................................................\nWpisać kolejny numer zaświadczenia łamany przez rok jego wydania.\nOsobom, które nie posiadają nadanego numeru PESEL wpisuje się serię, numer i nazwę dokumentu potwierdzającego\ntożsamość oraz nazwę państwa które wydało dokument.\nWpisać oznaczenia literowe kategorii prawa jazdy.\nNiepotrzebne skreślić.\n3) 4)\nPoz.\nLp.\nKategorie",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p19",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 19,
+      "text": "Data rozpoczęcia Data zakończenia\nLiczba godzin zajęć\nteoretycznych\npraktycznych\nkursu\nkursu\nPozwolenie\n1\n2\n3\n1\n2\n3 4 5\nzałącznik nr 3\nWZóR ZAśWIADCZENIA O UKOńCZENIU KURSU DLA KANDyDATóW NA INSTRUKTORóW\nALBO WyKłADOWCóW ALBO ZAśWIADCZENIA O UKOńCZENIU KURSU UZUPEłNIAjąCEgO\nDLA INSTRUKTORóW ALBO WyKłADOWCóW\n– 32 –\nZałącznik nr 4\nWZÓR LEGITYMACJI INSTRUKTORA\nBarwa tła: szara – strony 4, 1, biała – strony 2, 3.\nBarwa napisów: czarna.\nStrony: 4, 1, 2, 3 – format A6.\nData ważności legitymacji oraz zdjęcie potwierdza się pieczątką okrągłą o średnicy 15 mm,\nktóra zawiera:\na) nazwę organu – umieszczoną przy jej obwodzie zewnętrznym i ograniczoną\nobwodem wewnętrznym,\nb) godło Rzeczypospolitej Polskiej – umieszczone wewnątrz obszaru ograniczonego\nobwodem wewnętrznym.\nLegitymacja\ninstruktora\nzałącznik nr 4\nWZóR LEgITyMACjI INSTRUKTORA\n– 33 –\nzdjęcie\nposiadacza\n(3,5 cm x 4,5 cm)........................................\nDATA WAŻNOŚCI\n(podpis posiadacza legitymacji)............................... r................................ r................................ r................................ r................................ r................................ r................................ r................................ r.\nmp.\nmp.\nmp.\nmp.\nmp.\nmp.\nmp.\nmp.\nmp.\n...\n(organ wydający)\nLegitymacja Nr ..\n1. Pan(i) ..............................................................................................................\n(imię i nazwisko)",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p20",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 20,
+      "text": "3. Jest wpisany(-a) do ewidencji instruktorów pod nr ........................................\ni posiada uprawnienia do szkolenia:\na) kandydatów na kierowców w zakresie prawa jazdy kategorii\n2) 3)\n:\n......\n..,\nb) w zakresie pozwolenia.\n.. \n(miejscowość) (data)\n\n(podpis i pieczęć organu wydającego)\nObjaśnienia:\nNr dokumentu tożsamości można wpisać tylko osobom, które nie mają nadanego numeru PESEL\nNiepotrzebne skreślić\nWpisać wszystkie posiadane kategorie uprawnień\n2. Nr PESEL/\nNr dok. tożsamości\n1) 2)\n– 34 –\nZałącznik nr 5\nWZÓR ZAŚWIADCZENIA O WPISIE DO EWIDENCJI WYKŁADOWCÓW\nUkład pionowy, format A6.\n2. Nr PESEL/\nNr dok. tożsamości\n1) 2)\n...\n(organ wydający)\nZaświadczenie\no wpisie do ewidencji wykładowców\n1. Pan(i) ..............................................................................................................\n(imię i nazwisko)\n3. Jest wpisany(-a) do ewidencji wykładowców pod nr .......................................\ni posiada uprawnienia do szkolenia:\na) kandydatów na kierowców w zakresie prawa jazdy kategorii\n2) 3)\n:\n......\n..,\nb) w zakresie pozwolenia.\n.. \n(miejscowość) (data)\n\n(podpis i pieczęć organu wydającego)\nObjaśnienia:\nNr dokumentu tożsamości można wpisać tylko osobom, które nie mają nadanego numeru PESEL",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p21",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 21,
+      "text": "Niepotrzebne skreślić\nWpisać wszystkie posiadane kategorie uprawnień\nzałącznik nr 5\nWZóR ZAśWIADCZENIA O WPISIE DO EWIDENCjI WyKłADOWCóW\n– 35 –\nZałącznik nr 6\nWZÓR ZAŚWIADCZENIA POTWIERDZAJĄCEGO UCZESTNICTWO W\nWARSZTATACH DOSKONALENIA ZAWODOWEGO DLA INSTRUKTORÓW LUB\nWYKŁADOWCÓW\nUkład pionowy, format A5.\n(pieczęć jednostki szkolącej)\n(podpis kierownika jednostki szkolącej)\nObjaśnienia:\n(imię)\n(nazwisko)\npotwierdzające uczestnictwo w warsztatach doskonalenia zawodowego dla instruktorów/wykładowców\nZaświadczenie nr ...........................\nData wydania .......................................\nPan(i) ....................................................................................................................................................................\nwpisany(\n-na) do ewidencji instruktorów/wykładowców pod numerem: ......................................................................\nPosiadający(-ca) wydaną legitymację instruktora nauki jazdy numer: .\nnr PESEL/ nr dok. tożsamości\nuczestniczył(a) w warsztatach doskonalenia zawodowego w terminie od  do ................................................................................................................................................................................................................................................................\nWpisać kolejny numer zaświadczenia łamany przez rok jego wydania.",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    },
+    {
+      "id": "instruktorzy-annex-1-p22",
+      "sourceId": "instruktorzy",
+      "kind": "annex",
+      "number": "1",
+      "part": 22,
+      "text": "Osobom, które nie posiadają nadanego numeru PESEL wpisuje się serię, numer i nazwę dokumentu potwierdzającego tożsamość.\nWpisać oznaczenia literowe kategorii prawa jazdy.\nNiepotrzebne skreślić.\nw zakresie następujących uprawnień:......................................................................................................................\nOceny sposobu prowadzenia szkolenia dokonał \n(imię i nazwisko instruktora oceniającego sposób prowadzenia szkolenia)\nwpisany do ewidencji instruktorów nauki jazdy pod numerem ..\nzałącznik nr 6\nWZóR ZAśWIADCZENIA POTWIERDZAjąCEgO UCZESTNICTWO W WARSZTATACH DOSKONALENIA\nZAWODOWEgO DLA INSTRUKTORóW LUB WyKłADOWCóW\n– 36 –\nZałącznik nr 7\nTabela nr 1. Wysokość opłaty za przeprowadzenie egzaminu\nPoz. Zakres egzaminu Opłata (w zł)\nCzęść pierwsza Część druga Część trzecia\n1 Prawo jazdy kategorii B lub T 50 50 240\n2 Prawo jazdy kategorii A, C1, C1+E,\nC, D1, D1+E, D\n50 50 260\n3 Prawo jazdy kategorii B+E, C+E, D+E\n50 – 260\n4 Pozwolenie 50 50 160\nTabela nr 2. Wysokość stawek wynagrodzenia członków komisji\nPoz. Pełniona funkcja Wynagrodzenie za jedną osobę egzaminowaną (w zł)\nCzęść pierwsza Część druga Część trzecia\n1 Przewodniczący komisji 10 10 15\n2 Członek komisji 9,50 9,50 15\n3 Sekretarz komisji 9,50 9,50 10\nzałącznik nr 7",
+      "citation": "załącznik nr 1 do rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców"
+    }
+  ]
+}
