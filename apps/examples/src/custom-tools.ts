@@ -7,11 +7,11 @@
  * Run with: bun run apps/examples/src/custom-tools.ts
  */
 
-import { z } from 'zod'
-import { createOpenAI } from '@agents/providers'
 import { createReActAgent } from '@agents/agents'
-import { createCalculatorTool } from '@agents/tools'
 import type { ToolRegistration } from '@agents/core'
+import { createOpenAI } from '@agents/providers'
+import { createCalculatorTool } from '@agents/tools'
+import { z } from 'zod'
 
 // Define a custom weather tool
 const WeatherInputSchema = z.object({
@@ -62,7 +62,7 @@ function createWeatherTool(): ToolRegistration {
         }
       }
 
-      const temp = units === 'fahrenheit' ? Math.round(weather.temp * 9 / 5 + 32) : weather.temp
+      const temp = units === 'fahrenheit' ? Math.round((weather.temp * 9) / 5 + 32) : weather.temp
       const unitSymbol = units === 'fahrenheit' ? '°F' : '°C'
 
       return {
@@ -145,11 +145,7 @@ async function main() {
   })
 
   // Create custom tools
-  const tools = [
-    createCalculatorTool({ verbose: true }),
-    createWeatherTool(),
-    createDateTimeTool(),
-  ]
+  const tools = [createCalculatorTool({ verbose: true }), createWeatherTool(), createDateTimeTool()]
 
   // Create agent with custom tools
   const agent = createReActAgent(provider, tools, {
@@ -161,7 +157,7 @@ async function main() {
   // Test the custom tools
   const tasks = [
     "What's the weather like in Tokyo right now?",
-    "What time is it in New York and London?",
+    'What time is it in New York and London?',
     "If it's 22°C in Tokyo and 18°C in New York, what's the average temperature in Fahrenheit?",
   ]
 

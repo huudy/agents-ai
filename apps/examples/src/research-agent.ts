@@ -9,8 +9,8 @@
  * Run with: bun run apps/examples/src/research-agent.ts
  */
 
-import { createOpenAI } from '@agents/providers'
 import { createResearchAgent } from '@agents/agents'
+import { createOpenAI } from '@agents/providers'
 
 async function main() {
   console.log('Research Agent Example\n')
@@ -32,7 +32,9 @@ async function main() {
 
   // Example 1: Research a topic
   console.log('--- Example 1: Topic Research ---')
-  const researchResult = await agent.research('What are the latest developments in AI agents in 2024?')
+  const researchResult = await agent.research(
+    'What are the latest developments in AI agents in 2024?',
+  )
   console.log(`\nFindings:\n${researchResult.answer}\n`)
 
   // Example 2: Answer a specific question
@@ -44,7 +46,7 @@ async function main() {
   console.log('--- Example 3: Comparison ---')
   const compareResult = await agent.compare(
     ['LangChain', 'LlamaIndex', 'AutoGPT'],
-    ['ease of use', 'features', 'community support']
+    ['ease of use', 'features', 'community support'],
   )
   console.log(`\nComparison:\n${compareResult.answer}\n`)
 

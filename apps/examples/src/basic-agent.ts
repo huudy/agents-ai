@@ -6,8 +6,8 @@
  * Run with: bun run apps/examples/src/basic-agent.ts
  */
 
-import { createOpenAI } from '@agents/providers'
 import { createAssistantAgent } from '@agents/agents'
+import { createOpenAI } from '@agents/providers'
 
 async function main() {
   console.log('Basic Agent Example\n')
@@ -37,12 +37,16 @@ async function main() {
 
   // Example 2: Fetching data
   console.log('--- Example 2: Fetch ---')
-  const fetchResult = await agent.chat('Fetch the GitHub API and tell me what endpoints are available')
+  const fetchResult = await agent.chat(
+    'Fetch the GitHub API and tell me what endpoints are available',
+  )
   console.log(`Answer: ${fetchResult.answer}\n`)
 
   // Example 3: General question
   console.log('--- Example 3: General ---')
-  const generalResult = await agent.ask('Explain the difference between REST and GraphQL in 2 sentences')
+  const generalResult = await agent.ask(
+    'Explain the difference between REST and GraphQL in 2 sentences',
+  )
   console.log(`Answer: ${generalResult}\n`)
 
   console.log('Done!')

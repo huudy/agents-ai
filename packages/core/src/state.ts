@@ -1,5 +1,5 @@
-import { Annotation, messagesStateReducer } from '@langchain/langgraph'
 import type { BaseMessage } from '@langchain/core/messages'
+import { Annotation, messagesStateReducer } from '@langchain/langgraph'
 import type { ToolCall, ToolResult } from './types.js'
 
 /**
@@ -61,9 +61,7 @@ export type AgentStateType = typeof AgentStateAnnotation.State
 /**
  * Create initial agent state
  */
-export function createInitialState(
-  maxIterations = 10
-): Partial<AgentStateType> {
+export function createInitialState(maxIterations = 10): Partial<AgentStateType> {
   return {
     messages: [],
     currentStep: 'think',

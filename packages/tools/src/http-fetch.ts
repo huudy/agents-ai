@@ -1,5 +1,5 @@
-import { z } from 'zod'
 import type { ToolRegistration } from '@agents/core'
+import { z } from 'zod'
 import type { HttpFetchConfig, ToolResultWrapper } from './types.js'
 
 /**
@@ -75,9 +75,7 @@ export function createHttpFetchTool(config: HttpFetchConfig = {}): ToolRegistrat
         required: ['url'],
       },
     },
-    execute: async (
-      args: Record<string, unknown>
-    ): Promise<ToolResultWrapper<HttpResponse>> => {
+    execute: async (args: Record<string, unknown>): Promise<ToolResultWrapper<HttpResponse>> => {
       try {
         const input = HttpFetchInputSchema.parse(args)
 
@@ -118,7 +116,7 @@ export function createHttpFetchTool(config: HttpFetchConfig = {}): ToolRegistrat
             body = await response.text()
             // Truncate large text responses
             if (typeof body === 'string' && body.length > 50000) {
-              body = body.slice(0, 50000) + '\n... [truncated]'
+              body = `${body.slice(0, 50000)}\n... [truncated]`
             }
           }
 
