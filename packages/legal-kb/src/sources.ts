@@ -44,4 +44,20 @@ export const DRIVING_SOURCES: LegalSource[] = [
     citeName: 'rozporządzenia w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców',
     unit: 'par',
   },
+  {
+    id: 'znaki',
+    eli: 'DU/2002/1393',
+    title: 'Rozporządzenie w sprawie znaków i sygnałów drogowych',
+    citeName: 'rozporządzenia w sprawie znaków i sygnałów drogowych',
+    unit: 'par',
+  },
+  {
+    id: 'warunki-techniczne',
+    eli: 'DU/2003/262',
+    title:
+      'Rozporządzenie w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia',
+    citeName:
+      'rozporządzenia w sprawie warunków technicznych pojazdów oraz zakresu ich niezbędnego wyposażenia',
+    unit: 'par',
+  },
 ]

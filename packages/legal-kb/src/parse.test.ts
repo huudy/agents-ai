@@ -126,6 +126,25 @@ describe('parseAct', () => {
     expect(parsed[3]?.text).toContain('§ 7. To nie jest paragraf')
   })
 
+  test('detects bare "Załącznik nr N" headings and merges repeated labels', () => {
+    const text = [
+      '§ 1. Program określa załącznik nr 1 do rozporządzenia.',
+      'Załączniki do rozporządzenia Ministra Infrastruktury',
+      'z dnia 24 listopada 2023 r. (Dz. U. poz. 2659)',
+      'Załącznik nr 1',
+      'ZADANIA EGZAMINACYJNE',
+      'Załącznik nr 1',
+      'Zadania egzaminacyjne i kryteria oceny',
+      'Załącznik nr 2',
+      'WZÓR WNIOSKU',
+    ].join('\n')
+    const parsed = parseAct(text, regulation)
+    expect(parsed.map((c) => c.id)).toEqual(['rozp-par-1', 'rozp-annex-1', 'rozp-annex-2'])
+    // The plural heading closes § 1 instead of being appended to it.
+    expect(parsed[0]?.text).toBe('Program określa załącznik nr 1 do rozporządzenia.')
+    expect(parsed[1]?.text).toContain('Zadania egzaminacyjne i kryteria oceny')
+  })
+
   test('splits long ustępy only at point boundaries', () => {
     const points = Array.from({ length: 40 }, (_, i) => `${i + 1}) ${'warunek '.repeat(12)}`)
     const text = ['Art. 1. 1. Wymagania:', ...points].join('\n')

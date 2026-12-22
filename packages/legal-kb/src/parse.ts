@@ -8,7 +8,10 @@ const FOOTNOTE_MARKER = /^\d+\)\s*$/
 const BARE_LABEL =
   /^(?:(?:Art\.|§) ?\d+[a-z]*\.(?: \d+[a-z]*\.)?|\d+[a-z]*\.|\d+[a-z]*\)|[a-z]{1,2}\))$/
 const CHAPTER = /^(Rozdział|DZIAŁ|Dział|Oddział)\s+([0-9IVXLC]+[a-z]*)\s*$/
-const ANNEX = /^Załącznik(?:i)?(?: nr (\d+[a-z]*))? do (?:rozporządzenia|ustawy)/
+/** "Załącznik nr 2" alone on a line, or "Załącznik (nr 2) do rozporządzenia/ustawy …". */
+const ANNEX = /^Załącznik(?: nr (\d+[a-z]*))?(?:\s*$| do (?:rozporządzenia|ustawy))/
+/** "Załączniki do rozporządzenia …": a heading above several annexes, not an annex itself. */
+const ANNEXES_HEADING = /^Załączniki do (?:rozporządzenia|ustawy)/
 const UNIT_START = {
   art: /^Art\.\s*(\d+[a-z]*)\.\s*(.*)$/,
   par: /^§\s*(\d+[a-z]*)\.\s*(.*)$/,
@@ -174,9 +177,17 @@ function splitUnits(lines: string[], source: LegalSource): RawUnit[] {
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i] ?? ''
 
-    const annex = ANNEX.exec(line)
+    // Annexes follow the last unit; before that, such lines are cross-references in the text.
+    if (lastNumber !== undefined && ANNEXES_HEADING.test(line)) {
+      current = undefined
+      continue
+    }
+    const annex = lastNumber !== undefined ? ANNEX.exec(line) : null
     if (annex) {
-      current = { kind: 'annex', number: annex[1] ?? '1', chapter: undefined, lines: [line] }
+      const number = annex[1] ?? '1'
+      // PDFs repeat the annex label (page label + title); keep appending to the same annex.
+      if (current?.kind === 'annex' && current.number === number) continue
+      current = { kind: 'annex', number, chapter: undefined, lines: [line] }
       units.push(current)
       continue
     }

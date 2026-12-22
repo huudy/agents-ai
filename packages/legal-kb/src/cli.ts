@@ -3,6 +3,7 @@
  * legal-kb CLI
  *   bun run packages/legal-kb/src/cli.ts sync [--only ukp,prd] [--data dir]
  *   bun run packages/legal-kb/src/cli.ts search "<question>" [--limit 5]
+ *   bun run packages/legal-kb/src/cli.ts verify claims.json --out verdicts.json
  *
  * `sync` exits 0 and prints a changelog line per act; GitHub Actions turns changes into a PR.
  */
@@ -12,6 +13,7 @@ import { EliClient } from './eli.js'
 import { DRIVING_SOURCES } from './sources.js'
 import { DEFAULT_DATA_DIR, loadKnowledgeBase, readActIndex, writeActIndex } from './store.js'
 import { buildActIndex, diffIndex } from './sync.js'
+import { type CitationClaim, verifyCitations } from './verify.js'
 
 function flag(name: string): string | undefined {
   const i = process.argv.indexOf(`--${name}`)
@@ -49,8 +51,8 @@ async function sync(dataDir: string): Promise<void> {
       ? fs.readFileSync(changelog, 'utf8')
       : '# Legal index changelog\n'
     const [header = '', ...rest] = previous.split('\n')
-    const entry = `\n## ${new Date().toISOString().slice(0, 10)}\n${changes.map((c) => `- ${c}`).join('\n')}\n`
-    fs.writeFileSync(changelog, [header, entry, ...rest].join('\n'))
+    const entry = `## ${new Date().toISOString().slice(0, 10)}\n${changes.map((c) => `- ${c}`).join('\n')}\n`
+    fs.writeFileSync(changelog, [header, '', entry, ...rest.filter((line, i) => i > 0 || line !== '')].join('\n'))
   }
   if (failures > 0) process.exitCode = 1
 }
@@ -69,11 +71,35 @@ function search(dataDir: string): void {
   }
 }
 
+/**
+ * verify <claims.json> --out <verdicts.json>
+ * claims.json: [{ "id": "...", "basis": "Podstawa prawna : Art. 17. 1. ... Treść podstawy prawnej : ..." }]
+ * Writes one verdict per claim and prints a status summary.
+ */
+function verify(dataDir: string): void {
+  const input = process.argv[3]
+  const out = flag('out')
+  if (!input || !out) throw new Error('Usage: cli.ts verify <claims.json> --out <verdicts.json>')
+  const claims = JSON.parse(fs.readFileSync(input, 'utf8')) as CitationClaim[]
+  const { index } = loadKnowledgeBase(dataDir)
+  const verdicts = claims.flatMap((claim) => verifyCitations(index, DRIVING_SOURCES, claim))
+  fs.writeFileSync(out, `${JSON.stringify(verdicts, null, 1)}\n`)
+
+  const counts = new Map<string, number>()
+  for (const v of verdicts) counts.set(v.status, (counts.get(v.status) ?? 0) + 1)
+  console.log(`Verified ${verdicts.length} claims -> ${out}`)
+  for (const [status, count] of [...counts].sort((a, b) => b[1] - a[1]))
+    console.log(`  ${status}: ${count}`)
+}
+
 const command = process.argv[2]
 const dataDir = flag('data') ?? DEFAULT_DATA_DIR
 if (command === 'sync') await sync(dataDir)
 else if (command === 'search') search(dataDir)
+else if (command === 'verify') verify(dataDir)
 else {
-  console.error('Usage: cli.ts sync [--only ids] | search "<question>"')
+  console.error(
+    'Usage: cli.ts sync [--only ids] | search "<question>" | verify <claims.json> --out <file>',
+  )
   process.exitCode = 2
 }
