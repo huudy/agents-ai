@@ -25,7 +25,9 @@
       "@agents/tools": ["./packages/tools/src/index.ts"],
       "@agents/tools/*": ["./packages/tools/src/*"],
       "@agents/agents": ["./packages/agents/src/index.ts"],
-      "@agents/agents/*": ["./packages/agents/src/*"]
+      "@agents/agents/*": ["./packages/agents/src/*"],
+      "@agents/legal-kb": ["./packages/legal-kb/src/index.ts"],
+      "@agents/legal-kb/*": ["./packages/legal-kb/src/*"]
     }
   },
   "exclude": ["node_modules", "**/dist/**"]
