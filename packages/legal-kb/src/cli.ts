@@ -52,7 +52,10 @@ async function sync(dataDir: string): Promise<void> {
       : '# Legal index changelog\n'
     const [header = '', ...rest] = previous.split('\n')
     const entry = `## ${new Date().toISOString().slice(0, 10)}\n${changes.map((c) => `- ${c}`).join('\n')}\n`
-    fs.writeFileSync(changelog, [header, '', entry, ...rest.filter((line, i) => i > 0 || line !== '')].join('\n'))
+    fs.writeFileSync(
+      changelog,
+      [header, '', entry, ...rest.filter((line, i) => i > 0 || line !== '')].join('\n'),
+    )
   }
   if (failures > 0) process.exitCode = 1
 }
