@@ -22,6 +22,29 @@ const { acts, index } = loadKnowledgeBase()
 const hits = index.search('warsztaty doskonalenia zawodowego instruktorów', { limit: 5 })
 ```
 
+## Verifying quoted legal bases
+
+Learning materials and exam-prep questions often quote a provision under "Podstawa prawna". `verify` checks each quote against the current law. It is deterministic, needs no LLM and costs nothing to run.
+
+```bash
+# claims.json: [{ "id": "q1", "basis": "Podstawa prawna : Art. 33. 1. Ustawa o kierujących pojazdami\nTreść podstawy prawnej : …" }]
+bun run packages/legal-kb/src/cli.ts verify claims.json --out verdicts.json
+```
+
+Every basis in a field is split out and gets one of these statuses:
+
+| Status | Meaning |
+|---|---|
+| `match` | The quote matches the current text, including all numbers. |
+| `minor-diff` | Similar wording; `numbersOnlyInQuote` lists values that changed (e.g. `3` when "3 lat" became "2 lat"). |
+| `changed` | The cited provision now reads differently. `suggestedCitation` points to the closest current provision. |
+| `wrong-citation` | The quote is current law but sits under a different act or unit. `suggestedCitation` gives the correct one. |
+| `unit-not-found` | The cited provision is not in the current text. |
+| `unsupported-act` | The cited act is not indexed. |
+| `unparsed` | The basis is not in a recognised format. |
+
+A changed provision does not prove that an answer is wrong. It marks the question for review.
+
 ## Sources
 
 The sources are defined in `src/sources.ts`:
@@ -33,6 +56,8 @@ The sources are defined in `src/sources.ts`:
 | `szkolenie` | Rozp. w sprawie szkolenia osób ubiegających się o uprawnienia… | tekst jednolity |
 | `egzaminowanie` | Rozp. w sprawie egzaminowania… | original + amendments listed |
 | `instruktorzy` | Rozp. w sprawie uzyskiwania uprawnień przez instruktorów i wykładowców | original + amendments listed |
+| `znaki` | Rozp. w sprawie znaków i sygnałów drogowych | tekst jednolity |
+| `warunki-techniczne` | Rozp. w sprawie warunków technicznych pojazdów… | tekst jednolity |
 
 ## Known limitations
 

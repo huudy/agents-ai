@@ -22,3 +22,15 @@ export { buildActIndex, diffIndex, extractPdfText } from './sync.js'
 export type { IndexChange, PdfTextExtractor } from './sync.js'
 export { DEFAULT_DATA_DIR, loadKnowledgeBase, readActIndex, writeActIndex } from './store.js'
 export type { LegalKnowledgeBase } from './store.js'
+export {
+  locateQuote,
+  missingNumbers,
+  normalizeLegalText,
+  parseBases,
+  parseBasis,
+  quoteSimilarity,
+  resolveSourceId,
+  verifyCitation,
+  verifyCitations,
+} from './verify.js'
+export type { CitationClaim, CitationVerdict, ParsedBasis, VerificationStatus } from './verify.js'

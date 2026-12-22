@@ -1,5 +1,10 @@
 # Legal index changelog
 
+## 2026-12-22
+- znaki: indexed DU/2019/2310 (rozporządzenie w sprawie znaków i sygnałów drogowych)
+- warunki-techniczne: indexed DU/2024/502 (rozporządzenie w sprawie warunków technicznych pojazdów)
+- szkolenie, egzaminowanie, instruktorzy: re-parsed, all annexes are now indexed
+
 ## 2026-12-21
 - ukp: indexed DU/2025/1226 (stan prawny 2025-08-26)
 - prd: indexed DU/2024/1251
