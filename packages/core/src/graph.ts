@@ -1,7 +1,7 @@
-import { StateGraph, END, START } from '@langchain/langgraph'
-import { HumanMessage, AIMessage, ToolMessage } from '@langchain/core/messages'
+import { AIMessage, HumanMessage, ToolMessage } from '@langchain/core/messages'
+import { END, START, StateGraph } from '@langchain/langgraph'
 import { AgentStateAnnotation, type AgentStateType } from './state.js'
-import type { LLMProvider, ToolExecutor, ToolCall, AgentConfig } from './types.js'
+import type { AgentConfig, LLMProvider, ToolCall, ToolExecutor } from './types.js'
 
 export interface GraphConfig {
   llm: LLMProvider
@@ -82,7 +82,7 @@ function createActNode({ tools, config }: GraphConfig) {
             error: errorMessage,
           }
         }
-      })
+      }),
     )
 
     // Create tool messages for the results
@@ -91,10 +91,8 @@ function createActNode({ tools, config }: GraphConfig) {
         new ToolMessage({
           tool_call_id: result.toolCallId,
           name: result.name,
-          content: result.error
-            ? `Error: ${result.error}`
-            : JSON.stringify(result.result),
-        })
+          content: result.error ? `Error: ${result.error}` : JSON.stringify(result.result),
+        }),
     )
 
     return {
@@ -163,12 +161,13 @@ export function createAgentGraph(graphConfig: GraphConfig) {
 }
 
 /**
- * Create system message for the agent
+ * Build a text listing of the agent's tools.
+ *
+ * @deprecated Providers receive tools natively, so `Agent` no longer sends this.
+ * Kept for backward compatibility with custom graphs.
  */
 export function createSystemMessage(config: AgentConfig): HumanMessage {
-  const toolDescriptions = config.tools
-    .map((t) => `- ${t.name}: ${t.description}`)
-    .join('\n')
+  const toolDescriptions = config.tools.map((t) => `- ${t.name}: ${t.description}`).join('\n')
 
   const systemContent = `${config.systemPrompt}
 

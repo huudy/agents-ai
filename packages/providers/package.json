@@ -20,7 +20,8 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@langchain/anthropic": "^0.3.14",
+    "@anthropic-ai/sdk": "^1.23.0",
+
     "@langchain/core": "^0.3.26",
     "@langchain/ollama": "^0.1.4",
     "@langchain/openai": "^0.3.17",

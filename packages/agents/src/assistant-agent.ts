@@ -1,7 +1,13 @@
-import { Agent, createToolExecutor, type AgentConfig, type RunOptions, type AgentResult } from '@agents/core'
-import type { Provider } from '@agents/providers'
+import {
+  Agent,
+  type AgentConfig,
+  type AgentResult,
+  type RunOptions,
+  createToolExecutor,
+} from '@agents/core'
 import type { ToolRegistration } from '@agents/core'
-import { createTools, type CreateAllToolsConfig } from '@agents/tools'
+import type { Provider } from '@agents/providers'
+import { type CreateAllToolsConfig, createTools } from '@agents/tools'
 
 /**
  * Assistant Agent configuration
@@ -72,7 +78,7 @@ export class AssistantAgent {
     const tools = [...defaultTools, ...(config.customTools ?? [])]
 
     const agentConfig: AgentConfig = {
-      name: this.config.name!,
+      name: this.config.name ?? 'assistant',
       systemPrompt,
       tools: tools.map((t) => t.definition),
       maxIterations: this.config.maxIterations,
@@ -126,7 +132,7 @@ export class AssistantAgent {
  */
 export function createAssistantAgent(
   provider: Provider,
-  config?: AssistantAgentConfig
+  config?: AssistantAgentConfig,
 ): AssistantAgent {
   return new AssistantAgent(provider, config)
 }

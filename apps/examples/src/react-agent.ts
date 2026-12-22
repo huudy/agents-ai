@@ -7,8 +7,8 @@
  * Run with: bun run apps/examples/src/react-agent.ts
  */
 
-import { createAnthropic } from '@agents/providers'
 import { createReActAgent } from '@agents/agents'
+import { createAnthropic } from '@agents/providers'
 import { createCalculatorTool, createHttpFetchTool } from '@agents/tools'
 
 async function main() {
@@ -21,10 +21,7 @@ async function main() {
   })
 
   // Create tools
-  const tools = [
-    createCalculatorTool({ verbose: true }),
-    createHttpFetchTool({ verbose: true }),
-  ]
+  const tools = [createCalculatorTool({ verbose: true }), createHttpFetchTool({ verbose: true })]
 
   // Create ReAct agent
   const agent = createReActAgent(provider, tools, {

@@ -5,7 +5,7 @@ import { z } from 'zod'
  */
 export interface BaseToolConfig {
   /** Enable verbose logging */
-  verbose?: boolean
+  verbose?: boolean | undefined
 }
 
 /**

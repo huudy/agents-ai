@@ -1,12 +1,7 @@
-import { ChatOllama } from '@langchain/ollama'
+import type { ToolCall, ToolDefinition } from '@agents/core'
 import { AIMessage, type BaseMessage } from '@langchain/core/messages'
-import type { ToolDefinition, ToolCall } from '@agents/core'
-import type {
-  OllamaConfig,
-  Provider,
-  ProviderCapabilities,
-  GenerationResult,
-} from './types.js'
+import { ChatOllama } from '@langchain/ollama'
+import type { GenerationResult, OllamaConfig, Provider, ProviderCapabilities } from './types.js'
 
 /**
  * Ollama local LLM provider implementation
@@ -21,8 +16,8 @@ export class OllamaProvider implements Provider {
       model: config.model,
       baseUrl: config.baseUrl ?? 'http://localhost:11434',
       temperature: config.temperature ?? 0.7,
-      numPredict: config.maxTokens,
-      keepAlive: config.keepAlive,
+      ...(config.maxTokens !== undefined && { numPredict: config.maxTokens }),
+      ...(config.keepAlive !== undefined && { keepAlive: config.keepAlive }),
     })
 
     // Ollama capabilities depend on the model
@@ -42,7 +37,7 @@ export class OllamaProvider implements Provider {
 
   async generateWithTools(
     messages: BaseMessage[],
-    tools: ToolDefinition[]
+    tools: ToolDefinition[],
   ): Promise<GenerationResult> {
     // Convert tool definitions to Ollama format
     const ollamaTools = tools.map((tool) => ({

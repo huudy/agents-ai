@@ -1,21 +1,24 @@
 #!/usr/bin/env bun
-import { Command } from 'commander'
+import { createAssistantAgent, createReActAgent, createResearchAgent } from '@agents/agents'
+import { type ProviderType, createProvider } from '@agents/providers'
+import {
+  type ToolResultWrapper,
+  createCalculatorTool,
+  createHttpFetchTool,
+  createTools,
+  createWebSearchTool,
+} from '@agents/tools'
 import * as p from '@clack/prompts'
-import { createProvider, type ProviderType } from '@agents/providers'
-import { createAssistantAgent, createResearchAgent, createReActAgent } from '@agents/agents'
-import { createTools, createCalculatorTool, createWebSearchTool, createHttpFetchTool } from '@agents/tools'
+import { Command } from 'commander'
 
 const program = new Command()
 
-program
-  .name('agents')
-  .description('CLI for running AI agents')
-  .version('0.1.0')
+program.name('agents').description('CLI for running AI agents').version('0.1.0')
 
 program
   .command('chat')
   .description('Start an interactive chat with an AI assistant')
-  .option('-p, --provider <type>', 'LLM provider (openai, anthropic, ollama)', 'openai')
+  .option('-p, --provider <type>', 'LLM provider (anthropic, openai, ollama)', 'anthropic')
   .option('-m, --model <name>', 'Model name')
   .option('-v, --verbose', 'Enable verbose output')
   .action(async (options) => {
@@ -111,7 +114,11 @@ program
   .argument('<task>', 'Task to perform')
   .option('-p, --provider <type>', 'LLM provider', 'openai')
   .option('-m, --model <name>', 'Model name')
-  .option('-t, --tools <tools>', 'Comma-separated list of tools (calculator,search,fetch)', 'calculator,fetch')
+  .option(
+    '-t, --tools <tools>',
+    'Comma-separated list of tools (calculator,search,fetch)',
+    'calculator,fetch',
+  )
   .option('-v, --verbose', 'Enable verbose output')
   .action(async (task, options) => {
     p.intro('ReAct Agent')
@@ -165,7 +172,7 @@ program
   .argument('<expression>', 'Math expression')
   .action(async (expression) => {
     const tool = createCalculatorTool()
-    const result = await tool.execute({ expression })
+    const result = (await tool.execute({ expression })) as ToolResultWrapper<number>
 
     if (result.success) {
       console.log(result.data)

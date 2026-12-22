@@ -1,12 +1,14 @@
-import { z } from 'zod'
 import type { ToolRegistration } from '@agents/core'
+import { z } from 'zod'
 import type { CalculatorConfig, ToolResultWrapper } from './types.js'
 
 /**
  * Calculator input schema
  */
 export const CalculatorInputSchema = z.object({
-  expression: z.string().describe('Mathematical expression to evaluate (e.g., "2 + 2", "sqrt(16)", "sin(3.14)")'),
+  expression: z
+    .string()
+    .describe('Mathematical expression to evaluate (e.g., "2 + 2", "sqrt(16)", "sin(3.14)")'),
 })
 
 export type CalculatorInput = z.infer<typeof CalculatorInputSchema>

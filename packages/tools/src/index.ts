@@ -43,16 +43,17 @@ export type { FileInfo } from './file-ops.js'
 // Convenience function to create all tools
 import type { ToolRegistration } from '@agents/core'
 import { createCalculatorTool } from './calculator.js'
-import { createWebSearchTool, type WebSearchConfig } from './web-search.js'
-import { createHttpFetchTool, type HttpFetchConfig } from './http-fetch.js'
-import { createReadFileTool, createWriteFileTool, createListDirTool, type FileConfig } from './file-ops.js'
+import { createListDirTool, createReadFileTool, createWriteFileTool } from './file-ops.js'
+import { createHttpFetchTool } from './http-fetch.js'
+import type { FileConfig, HttpFetchConfig, WebSearchConfig } from './types.js'
+import { createWebSearchTool } from './web-search.js'
 
 export interface CreateAllToolsConfig {
   calculator?: boolean
   webSearch?: WebSearchConfig | boolean
   httpFetch?: HttpFetchConfig | boolean
   fileOps?: FileConfig | boolean
-  verbose?: boolean
+  verbose?: boolean | undefined
 }
 
 /**

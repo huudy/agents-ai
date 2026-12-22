@@ -1,7 +1,7 @@
-import { z } from 'zod'
-import { readFile, writeFile, readdir, stat, mkdir } from 'node:fs/promises'
-import { join, resolve, extname, dirname } from 'node:path'
+import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises'
+import { dirname, extname, join, resolve } from 'node:path'
 import type { ToolRegistration } from '@agents/core'
+import { z } from 'zod'
 import type { FileConfig, ToolResultWrapper } from './types.js'
 
 /**
@@ -253,9 +253,7 @@ export function createListDirTool(config: FileConfig = {}): ToolRegistration {
         required: ['path'],
       },
     },
-    execute: async (
-      args: Record<string, unknown>
-    ): Promise<ToolResultWrapper<FileInfo[]>> => {
+    execute: async (args: Record<string, unknown>): Promise<ToolResultWrapper<FileInfo[]>> => {
       try {
         const { path, recursive } = ListDirInputSchema.parse(args)
         const resolvedPath = resolvePath(baseDir, path)
@@ -281,7 +279,7 @@ export function createListDirTool(config: FileConfig = {}): ToolRegistration {
                 size: stats.size,
                 modified: stats.mtime.toISOString(),
               }
-            })
+            }),
           )
         }
 

@@ -1,5 +1,7 @@
 # AI Agents Monorepo
 
+[![CI](https://github.com/huudy/agents-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/huudy/agents-ai/actions/workflows/ci.yml)
+
 A modern, type-safe framework for building AI agents with TypeScript and Bun.
 
 ## Features
@@ -7,7 +9,7 @@ A modern, type-safe framework for building AI agents with TypeScript and Bun.
 - **Multi-Provider Support**: OpenAI, Anthropic Claude, Ollama (local)
 - **Pre-built Agents**: ReAct, Research, and Assistant agents
 - **Modular Tools**: Calculator, web search, HTTP fetch, file operations
-- **LangGraph Integration**: Reliable state management and orchestration
+- **LangGraph Integration**: Think → Act → Observe loop as a typed state graph
 - **Type-Safe**: Full TypeScript with strict mode
 - **Modern Stack**: Bun runtime, ESM, Biome linting
 
@@ -67,7 +69,7 @@ import { createOpenAI, createAnthropic, createOllama } from '@agents/providers'
 const openai = createOpenAI({ model: 'gpt-4-turbo-preview' })
 
 // Anthropic
-const claude = createAnthropic({ model: 'claude-sonnet-4-5-20250929' })
+const claude = createAnthropic() // defaults to claude-opus-5-5, override with ANTHROPIC_MODEL
 
 // Ollama (local)
 const ollama = createOllama({ model: 'llama3.2' })
@@ -114,7 +116,7 @@ const assistant = createAssistantAgent(provider)
 
 ```bash
 # Interactive chat
-bun run apps/cli/src/index.ts chat --provider openai
+bun run apps/cli/src/index.ts chat --provider anthropic
 
 # Research a topic
 bun run apps/cli/src/index.ts research "Latest AI agent frameworks"

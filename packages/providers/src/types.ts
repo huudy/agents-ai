@@ -1,5 +1,5 @@
-import type { BaseMessage } from '@langchain/core/messages'
 import type { ToolCall, ToolDefinition } from '@agents/core'
+import type { BaseMessage } from '@langchain/core/messages'
 
 /**
  * Common configuration for all providers
@@ -33,6 +33,10 @@ export interface OpenAIConfig extends ProviderConfig {
 export interface AnthropicConfig extends ProviderConfig {
   /** Anthropic API version */
   apiVersion?: string
+  /** Reasoning effort. Current Claude models ignore `temperature`; tune this instead. */
+  effort?: 'low' | 'medium' | 'high' | 'xhigh' | 'max'
+  /** Enable server-side refusal fallback (default: true) */
+  fallbacks?: boolean
 }
 
 /**
@@ -83,10 +87,7 @@ export interface Provider {
   /** Generate a response */
   generate(messages: BaseMessage[]): Promise<BaseMessage>
   /** Generate with tool calling */
-  generateWithTools(
-    messages: BaseMessage[],
-    tools: ToolDefinition[]
-  ): Promise<GenerationResult>
+  generateWithTools(messages: BaseMessage[], tools: ToolDefinition[]): Promise<GenerationResult>
   /** Stream a response */
   stream(messages: BaseMessage[]): AsyncIterable<string>
 }
