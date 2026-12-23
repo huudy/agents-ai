@@ -8,7 +8,7 @@
     "textKind": "consolidated",
     "legalStateDate": "2019-10-31",
     "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2019/2310/text.pdf",
-    "fetchedAt": "2026-12-22T08:20:23.651Z"
+    "fetchedAt": "2026-12-23T07:52:56.826Z"
   },
   "pendingAmendments": [
     {
@@ -188,7 +188,7 @@
       "number": "2",
       "paragraph": "9",
       "chapter": "Rozdział 1 Przepisy ogólne",
-      "text": "Znaki i sygnały dotyczące organizacji ruchu oraz znaki określające prędkość, wymiary, masę i naciski osi pojazdu\npodane są przykładowo. Dotyczy to również tabliczek przedstawiających pojazdy, układ dróg na skrzyżowaniu i sytuacje na\ndrodze.\nZnaki ostrzegawcze",
+      "text": "Znaki i sygnały dotyczące organizacji ruchu oraz znaki określające prędkość, wymiary, masę i naciski osi pojazdu\npodane są przykładowo. Dotyczy to również tabliczek przedstawiających pojazdy, układ dróg na skrzyżowaniu i sytuacje na\ndrodze.",
       "citation": "§ 2 ust. 9 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
     {
@@ -197,7 +197,7 @@
       "kind": "par",
       "number": "3",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki ostrzegawcze uprzedzają o miejscach na drodze, w których występuje lub może występować niebezpieczeństwo, oraz zobowiązują uczestników ruchu do zachowania szczególnej ostrożności.",
       "citation": "§ 3 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -207,7 +207,7 @@
       "kind": "par",
       "number": "3",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Odległość znaku ostrzegawczego od miejsca niebezpiecznego wynosi od 150 m do 300 m na drogach, na których\ndopuszczalna prędkość pojazdów przekracza 60 km/h, a do 100 m na pozostałych drogach.",
       "citation": "§ 3 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -217,7 +217,7 @@
       "kind": "par",
       "number": "3",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Przepisu ust. 2 nie stosuje się do znaku A-7, który umieszcza się w odległości do 50 m od skrzyżowania na drogach,\nna których dopuszczalna prędkość pojazdów przekracza 60 km/h, oraz do 25 m od skrzyżowania na pozostałych drogach,\nz zastrzeżeniem § 5 ust. 5.",
       "citation": "§ 3 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -227,7 +227,7 @@
       "kind": "par",
       "number": "3",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem ostrzegawczym tabliczka T-1 wskazuje odległość znaku od miejsca niebezpiecznego.",
       "citation": "§ 3 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -237,7 +237,7 @@
       "kind": "par",
       "number": "3",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem ostrzegawczym tabliczka T-2 wskazuje długość odcinka drogi, na którym powtarza się\nlub występuje niebezpieczeństwo, jeżeli długość odcinka przekracza 500 m; umieszczona pod znakiem ostrzegawczym\ntabliczka T-3 oznacza koniec takiego odcinka.\nDziennik Ustaw – 4 – Poz. 2310",
       "citation": "§ 3 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -247,7 +247,7 @@
       "kind": "par",
       "number": "4",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-1 „niebezpieczny zakręt w prawo”,\n2) A-2 „niebezpieczny zakręt w lewo”\nostrzegają o niebezpiecznym zakręcie w kierunku wskazanym na znaku.",
       "citation": "§ 4 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -257,7 +257,7 @@
       "kind": "par",
       "number": "4",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-3 „niebezpieczne zakręty – pierwszy w prawo”,\n2) A-4 „niebezpieczne zakręty – pierwszy w lewo”\nostrzegają o niebezpiecznych zakrętach, z których pierwszy jest w kierunku wskazanym na znaku.",
       "citation": "§ 4 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -267,7 +267,7 @@
       "kind": "par",
       "number": "4",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem A-3 lub A-4 tabliczka T-4 wskazuje liczbę zakrętów większą niż dwa, natomiast tabliczka T-5 wskazuje początek drogi krętej.",
       "citation": "§ 4 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -277,7 +277,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-5 „skrzyżowanie dróg” ostrzega o skrzyżowaniu dróg, na którym pierwszeństwo nie jest określone znakami.",
       "citation": "§ 5 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -287,7 +287,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-6a „skrzyżowanie z drogą podporządkowaną występującą po obu stronach”,\n2) A-6b „skrzyżowanie z drogą podporządkowaną występującą po prawej stronie”,\n3) A-6c „skrzyżowanie z drogą podporządkowaną występującą po lewej stronie”\nostrzegają o skrzyżowaniu z drogą podporządkowaną, występującą po stronie wskazanej na znaku.",
       "citation": "§ 5 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -297,7 +297,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakami A-6a, A-6b lub A-6c tabliczka T-6b wskazuje układ dróg na skrzyżowaniu.",
       "citation": "§ 5 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -307,7 +307,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-6d „wlot drogi jednokierunkowej z prawej strony”,\n2) A-6e „wlot drogi jednokierunkowej z lewej strony”\nostrzegają o skrzyżowaniu z jednokierunkową drogą podporządkowaną, której wlot występuje po stronie wskazanej na znaku.",
       "citation": "§ 5 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -317,7 +317,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-7 „ustąp pierwszeństwa” ostrzega o skrzyżowaniu z drogą z pierwszeństwem. Znak A-7 znajdujący się w obrębie skrzyżowania dotyczy tylko najbliższej jezdni, przed którą został umieszczony.",
       "citation": "§ 5 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -327,7 +327,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Przepis ust. 5 stosuje się odpowiednio do znaku A-7 umieszczonego przed torowiskiem pojazdów szynowych lub\nw innych miejscach przecinania się kierunków ruchu.",
       "citation": "§ 5 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -337,7 +337,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "7",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem A-7 tabliczka T-6c lub T-6d wskazuje rzeczywisty przebieg drogi z pierwszeństwem\nprzez skrzyżowanie.",
       "citation": "§ 5 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -347,7 +347,7 @@
       "kind": "par",
       "number": "5",
       "paragraph": "8",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-8 „skrzyżowanie o ruchu okrężnym” ostrzega o skrzyżowaniu, na którym ruch odbywa się dookoła wyspy\nlub placu w kierunku wskazanym na znaku.",
       "citation": "§ 5 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -357,7 +357,7 @@
       "kind": "par",
       "number": "6",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-9 „przejazd kolejowy z zaporami” ostrzega o przejeździe kolejowym wyposażonym w zapory lub półzapory.",
       "citation": "§ 6 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -367,7 +367,7 @@
       "kind": "par",
       "number": "6",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-10 „przejazd kolejowy bez zapór” ostrzega o przejeździe kolejowym niewyposażonym ani w zapory, ani\nw półzapory.",
       "citation": "§ 6 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -377,7 +377,7 @@
       "kind": "par",
       "number": "6",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem A-9 lub A-10 tabliczka T-7 wskazuje układ torów i drogi na przejeździe.",
       "citation": "§ 6 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -387,7 +387,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-11 „nierówna droga” ostrzega o poprzecznej nierówności jezdni.",
       "citation": "§ 7 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -397,7 +397,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-11a „próg zwalniający” ostrzega o wypukłości na jezdni zastosowanej w celu spowolnienia ruchu pojazdów.\nDziennik Ustaw – 5 – Poz. 2310",
       "citation": "§ 7 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -407,7 +407,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-12a „zwężenie jezdni – dwustronne”,\n2) A-12b „zwężenie jezdni – prawostronne”,\n3) A-12c „zwężenie jezdni – lewostronne”\nostrzegają o zwężeniu jezdni po stronie wskazanej na znaku, które może powodować utrudnienia ruchu.",
       "citation": "§ 7 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -417,7 +417,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-13 „ruchomy most” ostrzega o wjeździe na most zwodzony lub obrotowy.",
       "citation": "§ 7 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -427,7 +427,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-14 „roboty na drodze” ostrzega o prowadzonych na drodze robotach; umieszczona pod znakiem tabliczka\nT-19 wskazuje na malowanie znaków poziomych.",
       "citation": "§ 7 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -437,7 +437,7 @@
       "kind": "par",
       "number": "7",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-15 „śliska jezdnia” ostrzega o możliwości poślizgu pojazdu spowodowanego w szczególności zmianą nawierzchni jezdni, stałym lub okresowym jej zawilgoceniem.",
       "citation": "§ 7 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -447,7 +447,7 @@
       "kind": "par",
       "number": "8",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-16 „przejście dla pieszych” ostrzega o przejściu dla pieszych.",
       "citation": "§ 8 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -457,7 +457,7 @@
       "kind": "par",
       "number": "8",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-17 „dzieci” ostrzega o miejscu na drodze szczególnie uczęszczanym przez dzieci lub o bliskości takiego\nmiejsca.",
       "citation": "§ 8 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -466,7 +466,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "9",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) A-18a „zwierzęta gospodarskie”,\n2) A-18b „zwierzęta dzikie”\nostrzegają o możliwości napotkania na drodze zwierząt.",
       "citation": "§ 9 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -476,7 +476,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-19 „boczny wiatr” ostrzega o miejscu, w którym mogą występować silne boczne podmuchy wiatru.",
       "citation": "§ 10 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -486,7 +486,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-20 „odcinek jezdni o ruchu dwukierunkowym” ostrzega jadących jezdnią jednokierunkową o miejscu, w którym rozpoczyna się ruch dwukierunkowy.",
       "citation": "§ 10 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -496,7 +496,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-21 „tramwaj” ostrzega o przejeździe przez tory tramwajowe; umieszczona pod znakiem tabliczka T-7 wskazuje układ torów i drogi na tym przejeździe.",
       "citation": "§ 10 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -506,7 +506,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-22 „niebezpieczny zjazd” ostrzega o znacznym spadku podłużnym drogi; umieszczona pod znakiem tabliczka T-9 wskazuje rzeczywistą wielkość spadku.",
       "citation": "§ 10 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -516,7 +516,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-23 „stromy podjazd” ostrzega o znacznym wzniesieniu drogi; umieszczona pod znakiem tabliczka T-9 wskazuje rzeczywistą wielkość wzniesienia.",
       "citation": "§ 10 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -526,7 +526,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-24 „rowerzyści” ostrzega o miejscu, w którym rowerzyści wjeżdżają na jezdnię lub przez nią przejeżdżają.",
       "citation": "§ 10 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -536,7 +536,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "7",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-25 „spadające odłamki skalne” ostrzega o możliwości spadania na drogę lub zalegania na niej odłamków\nskalnych.",
       "citation": "§ 10 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -546,7 +546,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "8",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-26 „lotnisko” ostrzega o możliwości nagłego pojawienia się nisko przelatującego samolotu lub śmigłowca.",
       "citation": "§ 10 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -556,7 +556,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "9",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-27 „nabrzeże lub brzeg rzeki” ostrzega o odcinku drogi prowadzącym bezpośrednio do nabrzeża lub wzdłuż\nbrzegu rzeki lub innego zbiornika wodnego.",
       "citation": "§ 10 ust. 9 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -566,7 +566,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "10",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-28 „sypki żwir” ostrzega o odcinku drogi pokrytej żwirem (grysem), który może być wyrzucany spod kół\njadących pojazdów.",
       "citation": "§ 10 ust. 10 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -576,7 +576,7 @@
       "kind": "par",
       "number": "10",
       "paragraph": "11",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-29 „sygnały świetlne” ostrzega o miejscu, w którym ruch jest kierowany za pomocą sygnalizacji świetlnej.",
       "citation": "§ 10 ust. 11 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -586,7 +586,7 @@
       "kind": "par",
       "number": "11",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-30 „inne niebezpieczeństwo” ostrzega o niebezpieczeństwie innego rodzaju niż określone pozostałymi\nznakami ostrzegawczymi. Umieszczona pod znakiem A-30 tabliczka wskazuje rodzaj niebezpieczeństwa za pomocą symbolu lub napisu.\nDziennik Ustaw – 6 – Poz. 2310",
       "citation": "§ 11 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -596,7 +596,7 @@
       "kind": "par",
       "number": "11",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem A-30 tabliczka wskazuje:\n1) T-8 – miejsce, w którym ruch pojazdów został skierowany na tory tramwajowe;\n2) T-10 – przecięcie drogi z bocznicą kolejową lub torem o podobnym charakterze; w miejscu tak oznakowanym ruch na\ndrodze jest wstrzymywany przez pracownika kolei podczas przejeżdżania (przetaczania) pociągu;\n3) T-11 – przeprawę promową;\n4) T-12 – podłużny uskok nawierzchni;\n5) T-13 – odcinek drogi, na którym występują deformacje nawierzchni w postaci kolein;\n6) T-14 – miejsce częstych wypadków o charakterze wskazanym na tabliczce;\n7) T-15 – miejsce częstych wypadków spowodowanych śliską nawierzchnią jezdni ze względu na opady deszczu;\n8) T-16 – miejsce wyjazdu pojazdów uprzywilejowanych wskazanych na tabliczce;\n9) T-17 – granicę państwa;\n10) T-18 – nieoczekiwaną zmianę kierunku ruchu o przebiegu wskazanym na tabliczce.",
       "citation": "§ 11 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -606,7 +606,7 @@
       "kind": "par",
       "number": "11",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Tabliczka T-16 może być powtórzona bez znaku A-30 bezpośrednio przed miejscem wjazdu na drogę pojazdów\nuprzywilejowanych.",
       "citation": "§ 11 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -616,7 +616,7 @@
       "kind": "par",
       "number": "12",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-31 „niebezpieczne pobocze” ostrzega o niebezpiecznym poboczu (miękkim lub obniżonym); znak z odwróconym symbolem ostrzega o niebezpiecznym poboczu występującym po lewej stronie drogi.",
       "citation": "§ 12 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -626,7 +626,7 @@
       "kind": "par",
       "number": "12",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-32 „oszronienie jezdni” ostrzega o mogącym występować na drodze oszronieniu jezdni lub gołoledzi.",
       "citation": "§ 12 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -636,7 +636,7 @@
       "kind": "par",
       "number": "13",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-33 „zator drogowy” ostrzega o częstym występowaniu zablokowania ruchu pojazdów.",
       "citation": "§ 13 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -646,7 +646,7 @@
       "kind": "par",
       "number": "13",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak A-34 „wypadek drogowy” ostrzega o miejscu, w którym na skutek wypadku drogowego nastąpiło zablokowanie drogi lub znaczne utrudnienie ruchu pojazdów.",
       "citation": "§ 13 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -655,7 +655,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "14",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki ostrzegawcze w postaci znaków świetlnych, na których symbole barwy białej znajdują się na czarnym tle,\nmają takie samo znaczenie, jak znaki w postaci tarcz z czarnymi symbolami. Przepis ten stosuje się odpowiednio do symboli i napisów na tabliczkach pod znakami.\nZnaki zakazu",
       "citation": "§ 14 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -665,7 +665,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki zakazu obowiązują na drodze, na której są umieszczone, chyba że przepisy szczególne stanowią inaczej.",
       "citation": "§ 15 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -675,7 +675,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zakaz wyrażony znakiem zakazu obowiązuje od miejsca jego ustawienia, chyba że przepisy szczególne stanowią\ninaczej.",
       "citation": "§ 15 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -685,7 +685,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak zakazu umieszczony pod znakiem E-17a oznacza, że zakaz obowiązuje na obszarze całej miejscowości, z wyjątkiem odcinka drogi, na którym został on zmieniony lub odwołany innym znakiem.",
       "citation": "§ 15 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -695,7 +695,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak zakazu umieszczony pod znakiem D-42 oznacza, że zakaz obowiązuje do znaku D-43 lub E-18a, z wyjątkiem\nodcinka drogi, na którym został on zmieniony lub odwołany innym znakiem.",
       "citation": "§ 15 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -705,7 +705,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "4a",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak zakazu umieszczony pod znakiem D-52 „strefa ruchu” oznacza, że zakaz obowiązuje do znaku D-53 „koniec\nstrefy ruchu”, z wyjątkiem odcinka drogi, na którym został on zmieniony lub odwołany innym znakiem.",
       "citation": "§ 15 ust. 4a rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -715,7 +715,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem zakazu tabliczka wskazuje:\n1) T-20 – długość odcinka jezdni, na którym zakaz obowiązuje;\n2) T-21 – odległość znaku od miejsca, od którego lub w którym zakaz obowiązuje.",
       "citation": "§ 15 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -725,7 +725,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony na znaku zakazu albo tabliczce napis określający dni lub okres doby oznacza, że zakaz obowiązuje\nw tym czasie.\nDziennik Ustaw – 7 – Poz. 2310",
       "citation": "§ 15 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -735,7 +735,7 @@
       "kind": "par",
       "number": "15",
       "paragraph": "7",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone na jednej tarczy dwa lub trzy symbole znaków określonych w § 18 i 19 mają takie samo znaczenie jak\nznaki pojedyncze.",
       "citation": "§ 15 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -745,7 +745,7 @@
       "kind": "par",
       "number": "16",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-1 „zakaz ruchu w obu kierunkach” oznacza zakaz ruchu na drodze pojazdów, kolumn pieszych oraz\njeźdźców i poganiaczy; znak może być ustawiony na jezdni.",
       "citation": "§ 16 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -755,7 +755,7 @@
       "kind": "par",
       "number": "16",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-1 tabliczka z napisem „Nie dotyczy” wraz z symbolem pojazdu lub wyrażeniem określającym pojazd wskazuje, że zakaz nie dotyczy pojazdu określonego tabliczką.",
       "citation": "§ 16 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -765,7 +765,7 @@
       "kind": "par",
       "number": "17",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-2 „zakaz wjazdu” oznacza zakaz wjazdu pojazdów na drogę lub jezdnię od strony jego umieszczenia;\nzakaz dotyczy również kolumn pieszych oraz jeźdźców i poganiaczy.",
       "citation": "§ 17 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -775,7 +775,7 @@
       "kind": "par",
       "number": "17",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-2 tabliczka z napisem „Nie dotyczy” wraz z symbolem pojazdu lub wyrażeniem określającym pojazd wskazuje, że zakaz nie dotyczy pojazdu określonego tabliczką.",
       "citation": "§ 17 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -785,7 +785,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-3 „zakaz wjazdu pojazdów silnikowych, z wyjątkiem motocykli jednośladowych”, oznacza zakaz ruchu\npojazdów silnikowych; zakaz nie dotyczy motocykli jednośladowych.",
       "citation": "§ 18 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -795,7 +795,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-3a „zakaz wjazdu autobusów” oznacza zakaz ruchu autobusów.",
       "citation": "§ 18 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -805,7 +805,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-4 „zakaz wjazdu motocykli” oznacza zakaz ruchu motocykli.",
       "citation": "§ 18 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -815,7 +815,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-5 „zakaz wjazdu samochodów ciężarowych” oznacza zakaz ruchu:\n1) samochodów ciężarowych o dopuszczalnej masie całkowitej przekraczającej 3,5 t;\n2) ciągników samochodowych;\n3) pojazdów specjalnych i używanych do celów specjalnych o dopuszczalnej masie całkowitej przekraczającej 3,5 t;\n4) ciągników rolniczych;\n5) pojazdów wolnobieżnych.",
       "citation": "§ 18 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -825,7 +825,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Określona na znaku B-5 albo na tabliczce umieszczonej pod nim masa oznacza, że zakaz dotyczy pojazdu (zespołu\npojazdów), którego dopuszczalna masa całkowita przekracza masę podaną na znaku albo na tabliczce.",
       "citation": "§ 18 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -835,7 +835,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-6 „zakaz wjazdu ciągników rolniczych” oznacza zakaz ruchu ciągników rolniczych i pojazdów wolnobieżnych.",
       "citation": "§ 18 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -845,7 +845,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "7",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-7 „zakaz wjazdu pojazdów silnikowych z przyczepą” oznacza zakaz ruchu pojazdów silnikowych z przyczepą (przyczepami); zakaz nie dotyczy pojazdów z przyczepą jednoosiową lub naczepą.",
       "citation": "§ 18 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -855,7 +855,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "8",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Określona na znaku B-7 lub na tabliczce umieszczonej pod nim masa dotyczy dopuszczalnej masy całkowitej przyczepy, a w razie ciągnięcia dwóch przyczep – sumy ich mas.",
       "citation": "§ 18 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -865,7 +865,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "9",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-8 „zakaz wjazdu pojazdów zaprzęgowych” oznacza zakaz ruchu pojazdów zaprzęgowych oraz jeźdźców\ni poganiaczy.",
       "citation": "§ 18 ust. 9 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -875,7 +875,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "10",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-9 „zakaz wjazdu rowerów” oznacza zakaz ruchu na jezdni i poboczu rowerów.",
       "citation": "§ 18 ust. 10 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -885,7 +885,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "11",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-10 „zakaz wjazdu motorowerów” oznacza zakaz ruchu motorowerów.",
       "citation": "§ 18 ust. 11 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -895,7 +895,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "12",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-11 „zakaz wjazdu wózków rowerowych” oznacza zakaz ruchu wózków rowerowych.",
       "citation": "§ 18 ust. 12 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -905,7 +905,7 @@
       "kind": "par",
       "number": "18",
       "paragraph": "13",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-12 „zakaz wjazdu wózków ręcznych” oznacza zakaz ruchu na jezdni i poboczu wózków ręcznych przeznaczonych do używania na jezdni, prowadzonych, ciągniętych lub pchanych.",
       "citation": "§ 18 ust. 13 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -915,7 +915,7 @@
       "kind": "par",
       "number": "19",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-13 „zakaz wjazdu pojazdów z towarami wybuchowymi lub łatwo zapalnymi” oznacza zakaz ruchu pojazdów przewożących, określone w przepisach o przewozie drogowym towarów niebezpiecznych, towary niebezpieczne\nklas: 1, 3, 4.1, 4.2, 4.3, 5.1, 5.2 lub gazy palne klasy 2 w ilościach, dla których jest wymagane oznakowanie pojazdu tablicami ostrzegawczymi barwy pomarańczowej.\nDziennik Ustaw – 8 – Poz. 2310",
       "citation": "§ 19 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -925,7 +925,7 @@
       "kind": "par",
       "number": "19",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-13a „zakaz wjazdu pojazdów z towarami niebezpiecznymi” oznacza zakaz ruchu pojazdów przewożących,\nokreślone w przepisach o przewozie drogowym towarów niebezpiecznych, towary niebezpieczne w ilościach, dla których\njest wymagane oznakowanie pojazdu tablicami ostrzegawczymi barwy pomarańczowej. Umieszczona pod znakiem tabliczka T-31 z literą B, C, D lub E oznaczającą kategorię tunelu lub tabliczka z odpowiednim napisem wskazuje, że zakaz dotyczy tylko określonych klas lub grup towarów niebezpiecznych lub określonego sposobu przewozu tych towarów.",
       "citation": "§ 19 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -935,7 +935,7 @@
       "kind": "par",
       "number": "19",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-14 „zakaz wjazdu pojazdów z towarami, które mogą skazić wodę” oznacza zakaz ruchu pojazdów przewożących, określone w przepisach o przewozie drogowym towarów niebezpiecznych, towary niebezpieczne klas: 3, 4.3, 6.1, 6.2, 8,\ngazy trujące lub gazy żrące klasy 2, lub towary niebezpieczne zagrażające środowisku klasy 9 w ilościach, dla których jest\nwymagane oznakowanie pojazdu tablicami ostrzegawczymi barwy pomarańczowej.",
       "citation": "§ 19 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -945,7 +945,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-15 „zakaz wjazdu pojazdów o szerokości ponad ...... m” oznacza zakaz ruchu pojazdów, których szerokość (również z ładunkiem) jest większa od wartości podanej na znaku.",
       "citation": "§ 20 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -955,7 +955,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-16 „zakaz wjazdu pojazdów o wysokości ponad ...... m” oznacza zakaz ruchu pojazdów, których wysokość\n(również z ładunkiem) jest większa od wartości podanej na znaku.",
       "citation": "§ 20 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -965,7 +965,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-17 „zakaz wjazdu pojazdów o długości ponad ...... m” oznacza zakaz ruchu pojazdów lub zespołów pojazdów, których długość (również z ładunkiem) jest większa od wartości podanej na znaku.",
       "citation": "§ 20 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -975,7 +975,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-18 „zakaz wjazdu pojazdów o rzeczywistej masie całkowitej ponad ..... t” oznacza zakaz ruchu pojazdów,\nktórych rzeczywista masa całkowita jest większa od wartości podanej na znaku; w przypadku zespołu pojazdów zakaz dotyczy ich łącznej masy.",
       "citation": "§ 20 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -985,7 +985,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-19 „zakaz wjazdu pojazdów o nacisku osi większym niż ..... t” oznacza zakaz ruchu pojazdów, których nacisk\nosi jest większy od nacisku odpowiadającego masie podanej na znaku; w przypadku osi wielokrotnej nacisk żadnej z osi\nskładowych nie może odpowiadać masie większej niż 80% masy podanej na znaku.",
       "citation": "§ 20 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -995,7 +995,7 @@
       "kind": "par",
       "number": "20",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Jeżeli na znaku B-19 podano wartość 8 t lub 10 t, oznacza to dopuszczalny nacisk osi pojedynczej odpowiadający\nmasie do 8 t lub 10 t, a osi wielokrotnej – odpowiednio większej masie, zgodnie z przepisami określającymi warunki techniczne pojazdów poruszających się po drogach.",
       "citation": "§ 20 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1005,7 +1005,7 @@
       "kind": "par",
       "number": "21",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-20 „stop” oznacza:\n1) zakaz wjazdu na skrzyżowanie bez zatrzymania się przed drogą z pierwszeństwem;\n2) obowiązek ustąpienia pierwszeństwa kierującym poruszającym się tą drogą.",
       "citation": "§ 21 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1015,7 +1015,7 @@
       "kind": "par",
       "number": "21",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zatrzymanie powinno nastąpić w wyznaczonym w tym celu miejscu, a w razie jego braku – w takim miejscu, w którym kierujący może upewnić się, że nie utrudni ruchu na drodze z pierwszeństwem.",
       "citation": "§ 21 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1025,7 +1025,7 @@
       "kind": "par",
       "number": "21",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-20 umieszczony w obrębie skrzyżowania dotyczy tylko najbliższej jezdni, przed którą został ustawiony.",
       "citation": "§ 21 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1035,7 +1035,7 @@
       "kind": "par",
       "number": "21",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Przepisy ust. 1–3 stosuje się odpowiednio do znaku B-20 umieszczonego przed torowiskiem pojazdów szynowych\nlub w innych miejscach przecinania się kierunków ruchu.",
       "citation": "§ 21 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1045,7 +1045,7 @@
       "kind": "par",
       "number": "21",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-20 tabliczka T-6c lub T-6d wskazuje rzeczywisty przebieg drogi z pierwszeństwem\nprzez skrzyżowanie.",
       "citation": "§ 21 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1055,7 +1055,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) B-21 „zakaz skręcania w lewo”,\n2) B-22 „zakaz skręcania w prawo”\nzabraniają skręcania w kierunku wskazanym na znaku; ponadto znak B-21 zabrania zawracania.",
       "citation": "§ 22 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1065,7 +1065,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zakazy wyrażone znakami B-21 i B-22 obowiązują na najbliższym skrzyżowaniu, z zastrzeżeniem ust. 3.",
       "citation": "§ 22 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1075,7 +1075,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki B-21 i B-22 znajdujące się w obrębie skrzyżowania dotyczą tylko najbliższej jezdni, przed którą zostały\numieszczone.\nDziennik Ustaw – 9 – Poz. 2310",
       "citation": "§ 22 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1085,7 +1085,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-21 lub B-22 tabliczka z napisem „Nie dotyczy” wraz z symbolem pojazdu lub wyrażeniem określającym pojazd wskazuje, że zakaz nie dotyczy pojazdu określonego tabliczką.",
       "citation": "§ 22 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1095,7 +1095,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-23 „zakaz zawracania” zabrania kierującym zawracania do najbliższego skrzyżowania włącznie.",
       "citation": "§ 22 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1105,7 +1105,7 @@
       "kind": "par",
       "number": "22",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-24 „koniec zakazu zawracania” oznacza odwołanie zakazu zawracania przed skrzyżowaniem.",
       "citation": "§ 22 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1115,7 +1115,7 @@
       "kind": "par",
       "number": "23",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-25 „zakaz wyprzedzania” zabrania kierującym pojazdami silnikowymi wyprzedzania pojazdów silnikowych wielośladowych.",
       "citation": "§ 23 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1125,7 +1125,7 @@
       "kind": "par",
       "number": "23",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-25 tabliczka:\n1) T-23a – motocykl,\n2) T-23b – samochód ciężarowy, pojazd specjalny, pojazd używany do celów specjalnych, o dopuszczalnej masie całkowitej przekraczającej 3,5 t oraz ciągnik samochodowy,\n3) T-23c – ciągnik rolniczy i pojazd wolnobieżny,\n4) T-23d – pojazd silnikowy z przyczepą, z wyjątkiem pojazdów z przyczepą jednoosiową lub naczepą,\n5) T-23e – pojazd z przyczepą kempingową,\n6) T-23f – autobus,\n7) T-23g – trolejbus,\n8) T-23h – pojazd przewożący towary niebezpieczne określone w § 19 ust. 2,\n9) T-23i – pojazd przewożący towary wybuchowe lub łatwo zapalne określone w § 19 ust. 1,\n10) T-23j – pojazd przewożący towary, które mogą skazić wodę, określone w § 19 ust. 3,\nwskazuje, że zakaz wyprzedzania dotyczy kierującego pojazdem, którego symbol znajduje się na tabliczce.",
       "citation": "§ 23 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1135,7 +1135,7 @@
       "kind": "par",
       "number": "23",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-26 „zakaz wyprzedzania przez samochody ciężarowe” zabrania wyprzedzania pojazdów silnikowych wielośladowych kierującemu:\n1) samochodem ciężarowym o dopuszczalnej masie całkowitej przekraczającej 3,5 t;\n2) ciągnikiem samochodowym;\n3) pojazdem specjalnym lub używanym do celów specjalnych – o dopuszczalnej masie całkowitej przekraczającej 3,5 t.",
       "citation": "§ 23 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1145,7 +1145,7 @@
       "kind": "par",
       "number": "23",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-27 „koniec zakazu wyprzedzania” oznacza koniec obowiązywania zakazu określonego znakiem B-25.",
       "citation": "§ 23 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1155,7 +1155,7 @@
       "kind": "par",
       "number": "23",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-28 „koniec zakazu wyprzedzania przez samochody ciężarowe” oznacza koniec obowiązywania zakazu określonego znakiem B-26.",
       "citation": "§ 23 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1165,7 +1165,7 @@
       "kind": "par",
       "number": "24",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-29 „zakaz używania sygnałów dźwiękowych” zabrania używania tych sygnałów, chyba że jest to konieczne w celu ostrzeżenia o bezpośrednim zagrożeniu bezpieczeństwa ruchu.",
       "citation": "§ 24 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1175,7 +1175,7 @@
       "kind": "par",
       "number": "24",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-30 „koniec zakazu używania sygnałów dźwiękowych” oznacza koniec obowiązywania zakazu określonego\nznakiem B-29.",
       "citation": "§ 24 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1184,7 +1184,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "25",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-31 „pierwszeństwo dla nadjeżdżających z przeciwka” zabrania kierującym wjazdu lub wejścia na zwężony odcinek jezdni, jeżeli zmusiłoby to kierujących znajdujących się na tym odcinku lub zbliżających się do niego z przeciwnej strony do zatrzymania się.",
       "citation": "§ 25 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1194,7 +1194,7 @@
       "kind": "par",
       "number": "26",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-32 „stój – kontrola celna” oznacza obowiązek zatrzymania się. Zamiast napisu „Cło-Zoll” na znaku\nmogą być umieszczone napisy „Kontrola graniczna”, „Rogatka uszkodzona”, „Sygnalizacja uszkodzona”, „Wjazd na\nprom”, „Kontrola drogowa” lub „Pobór opłat” – odpowiednio do przyczyny zatrzymania.",
       "citation": "§ 26 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1204,7 +1204,7 @@
       "kind": "par",
       "number": "26",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zatrzymanie powinno nastąpić w miejscu wyznaczonym w tym celu, a jeżeli nie jest ono wyznaczone – przed znakiem. Dalszy ruch może nastąpić za zgodą uprawnionej osoby lub po nadaniu sygnału zezwalającego na ruch.\nDziennik Ustaw – 10 – Poz. 2310",
       "citation": "§ 26 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1214,7 +1214,7 @@
       "kind": "par",
       "number": "27",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-33 „ograniczenie prędkości” oznacza zakaz przekraczania prędkości określonej na znaku liczbą kilometrów na godzinę. Dopuszczalna prędkość określona na znaku obowiązuje, z zastrzeżeniem ust. 4 i § 32, do miejsca:\n1) wprowadzenia innej dopuszczalnej prędkości znakiem B-33 lub B-43;\n2) umieszczenia znaku D-40 oznaczającego początek strefy zamieszkania;\n3) umieszczenia znaków oznaczających odpowiednio początek lub koniec obszaru zabudowanego, o których mowa\nw § 58 ust. 3 i w § 114 ust. 1 pkt 1 i 2.",
       "citation": "§ 27 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1224,7 +1224,7 @@
       "kind": "par",
       "number": "27",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-33 tabliczka, o której mowa w § 23 ust. 2, wskazuje, że ograniczenie prędkości dotyczy\nkierującego pojazdem, którego symbol znajduje się na tabliczce.",
       "citation": "§ 27 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1234,7 +1234,7 @@
       "kind": "par",
       "number": "27",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-33, określający dopuszczalną prędkość większą niż 50 km/h, umieszczony na obszarze zabudowanym, dotyczy samochodu osobowego, motocykla i samochodu ciężarowego o dopuszczalnej masie całkowitej nieprzekraczającej\n3,5 t, z wyjątkiem:\n1) pojazdu przewożącego towary niebezpieczne;\n2) pojazdu z urządzeniem wystającym do przodu więcej niż 1,5 m od siedzenia kierującego, o którym mowa w art. 20\nust. 6 pkt 2 ustawy;\n3) pojazdu holującego pojazd silnikowy, o którym mowa w art. 31 ust. 1 pkt 1 ustawy;\n4) motocykla, którym przewozi się dziecko w wieku do lat 7, o którym mowa w art. 20 ust. 6 pkt 3 ustawy;\n5) samochodu ciężarowego przewożącego osoby poza kabiną kierowcy, o którym mowa w art. 63 ust. 2 pkt 4 ustawy.",
       "citation": "§ 27 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1244,7 +1244,7 @@
       "kind": "par",
       "number": "27",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-34 „koniec ograniczenia prędkości” oznacza odwołanie ograniczenia prędkości wprowadzonego znakiem B-33.",
       "citation": "§ 27 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1254,7 +1254,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-35 „zakaz postoju” oznacza zakaz postoju pojazdu; dopuszczalny czas unieruchomienia pojazdu dłuższy niż jedna minuta jest wskazany napisem na znaku albo na umieszczonej pod nim tabliczce.",
       "citation": "§ 28 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1264,7 +1264,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-36 „zakaz zatrzymywania się” oznacza zakaz zatrzymania pojazdu.",
       "citation": "§ 28 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1274,7 +1274,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zakaz wyrażony znakiem B-35 lub B-36:\n1) dotyczy tej strony drogi, po której znak się znajduje, z wyjątkiem miejsc, gdzie za pomocą znaku dopuszcza się postój\nlub zatrzymanie;\n2) dotyczy również kolumn pieszych oraz jeźdźców i poganiaczy;\n3) nie dotyczy pojazdów unieruchomionych ze względu na warunki lub przepisy ruchu drogowego.",
       "citation": "§ 28 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1284,7 +1284,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Zakaz wyrażony znakiem B-36 obowiązuje, z zastrzeżeniem § 32 ust. 2, do odwołania lub do miejsca umieszczenia\nznaku B-35.",
       "citation": "§ 28 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1294,7 +1294,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem B-35 lub B-36 tabliczka T-24 wskazuje, że pojazd pozostawiony w miejscu, w którym\nobowiązuje zakaz wyrażony tym znakiem, zostanie usunięty z drogi na koszt właściciela.",
       "citation": "§ 28 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1304,7 +1304,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) B-37 „zakaz postoju w dni nieparzyste”,\n2) B-38 „zakaz postoju w dni parzyste”\noznaczają zakaz postoju pojazdów odpowiednio w nieparzyste lub parzyste dni miesiąca; zakaz nie obowiązuje od godziny 21 do 24; przepisy ust. 1 i 3–5 stosuje się odpowiednio do tych znaków.",
       "citation": "§ 28 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1314,7 +1314,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "7",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone pod znakiem B-35, B-36, B-37 lub B-38 tabliczki wskazują:\n1) T-25a – początek zakazu wyrażonego znakiem;\n2) T-25b – kontynuację zakazu wyrażonego znakiem;\n3) T-25c – odwołanie zakazu wyrażonego znakiem.\nDziennik Ustaw – 11 – Poz. 2310",
       "citation": "§ 28 ust. 7 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1324,7 +1324,7 @@
       "kind": "par",
       "number": "28",
       "paragraph": "8",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-35, B-36, B-37 lub B-38 wraz z tabliczką T-26, umieszczony na placu równolegle do krawędzi jezdni, oznacza, że zakaz wyrażony tym znakiem dotyczy strony placu, przy której został ustawiony.",
       "citation": "§ 28 ust. 8 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1334,7 +1334,7 @@
       "kind": "par",
       "number": "29",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-39 „strefa ograniczonego postoju” oznacza wjazd do strefy, w której obowiązuje zakaz postoju pojazdów na wszystkich drogach; dopuszczalny czas unieruchomienia pojazdu dłuższy niż jedna minuta jest wskazany napisem\nna znaku.",
       "citation": "§ 29 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1344,7 +1344,7 @@
       "kind": "par",
       "number": "29",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-39 nie dotyczy:\n1) pojazdu komunikacji publicznej zatrzymującego się na wyznaczonym dla niego miejscu;\n2) pojazdu zatrzymującego się w miejscu oznaczonym znakiem D-18, D-18a, D-18b lub D-44;\n3) pojazdu unieruchomionego ze względu na warunki lub przepisy ruchu drogowego;\n4) autobusu szkolnego.",
       "citation": "§ 29 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1354,7 +1354,7 @@
       "kind": "par",
       "number": "29",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-40 „koniec strefy ograniczonego postoju” oznacza wyjazd ze strefy ograniczonego postoju.",
       "citation": "§ 29 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1363,7 +1363,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "30",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-41 „zakaz ruchu pieszych” oznacza zakaz ruchu pieszych po tej stronie drogi, po której znak jest umieszczony.",
       "citation": "§ 30 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1373,7 +1373,7 @@
       "kind": "par",
       "number": "31",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-43 „strefa ograniczonej prędkości” oznacza wjazd do strefy, w której obowiązuje zakaz przekraczania\nprędkości określonej na znaku liczbą kilometrów na godzinę.",
       "citation": "§ 31 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1383,7 +1383,7 @@
       "kind": "par",
       "number": "31",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-43, określający dopuszczalną prędkość mniejszą lub równą 30 km/h, oznacza ponadto, że umieszczone\nw strefie urządzenia i rozwiązania wymuszające powolną jazdę mogą nie być oznakowane znakami ostrzegawczymi.",
       "citation": "§ 31 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1393,7 +1393,7 @@
       "kind": "par",
       "number": "31",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-44 „koniec strefy ograniczonej prędkości” oznacza wyjazd ze strefy ograniczonej prędkości.",
       "citation": "§ 31 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1403,7 +1403,7 @@
       "kind": "par",
       "number": "32",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak B-42 „koniec zakazów” oznacza odwołanie zakazów wyrażonych znakami: B-23, B-25, B-26, B-29 i B-33.",
       "citation": "§ 32 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1413,7 +1413,7 @@
       "kind": "par",
       "number": "32",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Jeżeli zakaz wyrażony przez znaki B-25, B-26, B-29, B-33, B-35, B-36, B-37 i B-38 nie jest uprzednio odwołany\nznakiem oznaczającym koniec zakazu, to obowiązuje on do najbliższego skrzyżowania; nie dotyczy to skrzyżowania na\ndrodze dwujezdniowej, na którym wlot drogi poprzecznej znajduje się tylko z lewej strony i nie ma połączenia z prawą\njezdnią.",
       "citation": "§ 32 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1423,7 +1423,7 @@
       "kind": "par",
       "number": "33",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Kierujący pojazdem wykonującym na drodze prace porządkowe, remontowe lub modernizacyjne może nie stosować się do zakazów wyrażonych znakami B-1, B-3, B-5, B-6 i B-7 podczas wykonywania prac na drodze lub dojazdu do\nmiejsca ich wykonywania znajdującego się na obszarze lub na drodze objętej zakazem, pod warunkiem używania żółtych\nsygnałów błyskowych i zachowania szczególnej ostrożności.",
       "citation": "§ 33 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1433,7 +1433,7 @@
       "kind": "par",
       "number": "33",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Osoby, o których mowa w art. 8 ust. 1 i 2 ustawy, mogą pod warunkiem zachowania szczególnej ostrożności nie stosować się do zakazów wyrażonych znakami: B-1, B-3, B-3a, B-4, B-10, B-35, B-37, B-38 i B-39, z uwzględnieniem ust. 3.",
       "citation": "§ 33 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1443,7 +1443,7 @@
       "kind": "par",
       "number": "33",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakami, o których mowa w ust. 2, tabliczka z napisem „Dotyczy także” i symbolem osoby niepełnosprawnej, określonym na tabliczce T-29, wskazuje, że znaki te obowiązują również osoby, o których mowa w art. 8 ust. 1 i 2\nustawy.",
       "citation": "§ 33 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1452,7 +1452,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "34",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Przepis § 14 stosuje się odpowiednio do znaków zakazu.\nZnaki nakazu",
       "citation": "§ 34 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1462,7 +1462,7 @@
       "kind": "par",
       "number": "35",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) C-1 „nakaz jazdy w prawo przed znakiem”,\n2) C-2 „nakaz jazdy w prawo za znakiem”,\n3) C-3 „nakaz jazdy w lewo przed znakiem”,\n4) C-4 „nakaz jazdy w lewo za znakiem”,\n5) C-5 „nakaz jazdy prosto”,\nDziennik Ustaw – 12 – Poz. 2310\n6) C-6 „nakaz jazdy prosto lub w prawo”,\n7) C-7 „nakaz jazdy prosto lub w lewo”,\n8) C-8 „nakaz jazdy w prawo lub w lewo”,\n9) C-9 „nakaz jazdy z prawej strony znaku”,\n10) C-10 „nakaz jazdy z lewej strony znaku”,\n11) C-11 „nakaz jazdy z prawej lub lewej strony znaku”\nzobowiązują kierującego do ruchu w kierunku zgodnym ze strzałkami; znaki te mogą być umieszczone na przedłużeniu osi\ndrogi (jezdni) lub na samej jezdni.",
       "citation": "§ 35 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1472,7 +1472,7 @@
       "kind": "par",
       "number": "35",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki, o których mowa w ust. 1, obowiązują na najbliższym skrzyżowaniu lub w miejscu, gdzie występuje możliwość\nzmiany kierunku jazdy.",
       "citation": "§ 35 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1482,7 +1482,7 @@
       "kind": "par",
       "number": "35",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakami C-1 do C-10 tabliczka z napisem „Nie dotyczy” wraz z symbolem pojazdu lub wyrażeniem określającym pojazd wskazuje, że nakaz nie dotyczy pojazdu określonego tabliczką.",
       "citation": "§ 35 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1492,7 +1492,7 @@
       "kind": "par",
       "number": "36",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-12 „ruch okrężny” oznacza, że na skrzyżowaniu ruch odbywa się dookoła wyspy lub placu w kierunku\nwskazanym na znaku.",
       "citation": "§ 36 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1502,7 +1502,7 @@
       "kind": "par",
       "number": "36",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-12 występujący łącznie ze znakiem A-7 oznacza pierwszeństwo kierującego znajdującego się na skrzyżowaniu przed kierującym wjeżdżającym (wchodzącym) na to skrzyżowanie.",
       "citation": "§ 36 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1512,7 +1512,7 @@
       "kind": "par",
       "number": "37",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-13 „droga dla rowerów” oznacza drogę przeznaczoną dla kierujących rowerami, którzy są obowiązani\ndo korzystania z tej drogi, jeżeli jest ona wyznaczona dla kierunku, w którym oni poruszają się lub zamierzają skręcić.",
       "citation": "§ 37 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1522,7 +1522,7 @@
       "kind": "par",
       "number": "37",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Nakaz wyrażony znakiem C-13 obowiązuje do odwołania albo do:\n1) miejsca umieszczenia znaku B-1, B-9, C-16, D-40;\n2) najbliższego skrzyżowania.",
       "citation": "§ 37 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1532,7 +1532,7 @@
       "kind": "par",
       "number": "37",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-13a „koniec drogi dla rowerów” oznacza koniec drogi przeznaczonej dla kierujących rowerami.",
       "citation": "§ 37 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1542,7 +1542,7 @@
       "kind": "par",
       "number": "38",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-14 „prędkość minimalna” oznacza, że kierujący, przy zachowaniu ograniczeń prędkości wynikających\nz przepisów szczegółowych, jest obowiązany jechać z prędkością nie mniejszą niż określona na znaku liczbą kilometrów na\ngodzinę, chyba że warunki ruchu lub jego bezpieczeństwo wymagają zmniejszenia prędkości.",
       "citation": "§ 38 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1552,7 +1552,7 @@
       "kind": "par",
       "number": "38",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-15 „koniec minimalnej prędkości” oznacza miejsce, w którym prędkość minimalna określona znakiem C-14\nprzestaje obowiązywać.",
       "citation": "§ 38 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1562,7 +1562,7 @@
       "kind": "par",
       "number": "39",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-16 „droga dla pieszych” oznacza drogę lub jej część przeznaczoną dla pieszych, którzy są obowiązani\nz niej korzystać.",
       "citation": "§ 39 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1572,7 +1572,7 @@
       "kind": "par",
       "number": "39",
       "paragraph": "1a",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Nakaz wyrażony znakiem C-16 obowiązuje do odwołania albo do miejsca umieszczenia znaku B-41, C-13 albo D-40.",
       "citation": "§ 39 ust. 1a rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1582,7 +1582,7 @@
       "kind": "par",
       "number": "39",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-16a „koniec drogi dla pieszych” oznacza koniec drogi przeznaczonej dla pieszych.",
       "citation": "§ 39 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1592,7 +1592,7 @@
       "kind": "par",
       "number": "40",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone na jednej tarczy symbole znaków C-13 i C-16 oddzielone kreską poziomą oznaczają, że droga jest\nprzeznaczona dla pieszych i kierujących rowerami. Kierujący rowerami są obowiązani do korzystania z tak oznakowanej\ndrogi, jeżeli jest ona wyznaczona dla kierunku, w którym oni poruszają się lub zamierzają skręcić. Ruch pieszych i rowerów\nodbywa się na całej powierzchni tak oznaczonej drogi.",
       "citation": "§ 40 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1602,7 +1602,7 @@
       "kind": "par",
       "number": "40",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone na jednej tarczy symbole znaków C-13 i C-16 oddzielone kreską pionową oznaczają drogę dla rowerów\ni drogę dla pieszych położone obok siebie, odpowiednio po stronach wskazanych na znaku. Kierujący rowerami są obowiązani do korzystania z tak oznakowanej drogi, jeżeli jest ona wyznaczona dla kierunku, w którym oni poruszają się lub zamierzają skręcić.",
       "citation": "§ 40 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1612,7 +1612,7 @@
       "kind": "par",
       "number": "40",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Przepisy ust. 1 i 2, § 37 ust. 2 i 3 oraz § 39 ust. 1a i 2 stosuje się odpowiednio dla oznaczania końca drogi dla pieszych\ni kierujących rowerami oraz końca drogi dla rowerów i drogi dla pieszych położonych obok siebie, przy czym znak\nC-13/C-16 jest odwoływany również znakami C-13 albo C-16.\nDziennik Ustaw – 13 – Poz. 2310",
       "citation": "§ 40 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1621,7 +1621,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "41",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-17 „nakazany kierunek jazdy dla pojazdów z towarami niebezpiecznymi” oznacza obowiązujący, wskazany znakami C-2, C-4, C-5, C-6, C-7 lub C-8, kierunek jazdy na skrzyżowaniu pojazdów przewożących towary niebezpieczne określone w § 19 ust. 2. Umieszczona pod znakiem tabliczka T-31 lub tabliczka z odpowiednim napisem wskazuje, że\nnakazany kierunek jazdy dotyczy pojazdów przewożących tylko określone klasy lub grupy towarów niebezpiecznych lub\nokreślonego sposobu przewozu tych towarów.",
       "citation": "§ 41 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1631,7 +1631,7 @@
       "kind": "par",
       "number": "42",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-18 „nakaz używania łańcuchów przeciwpoślizgowych” oznacza, że na drodze, na której znak został\numieszczony, kierujący pojazdem silnikowym jest obowiązany stosować łańcuchy przeciwpoślizgowe na co najmniej\ndwóch kołach napędowych; umieszczona pod znakiem tabliczka, o której mowa w § 23 ust. 2, oznacza, że znak dotyczy\npojazdów określonych na tabliczce.",
       "citation": "§ 42 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1641,7 +1641,7 @@
       "kind": "par",
       "number": "42",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak C-19 „koniec nakazu używania łańcuchów przeciwpoślizgowych” oznacza miejsce, w którym nakaz określony\nznakiem C-18 przestaje obowiązywać.\nZnaki informacyjne",
       "citation": "§ 42 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1651,7 +1651,7 @@
       "kind": "par",
       "number": "43",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-1 „droga z pierwszeństwem” oznacza początek lub kontynuację drogi z pierwszeństwem.",
       "citation": "§ 43 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1661,7 +1661,7 @@
       "kind": "par",
       "number": "43",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-1 tabliczka T-6a albo T-6b wskazuje odpowiednio rzeczywisty przebieg drogi z pierwszeństwem przez skrzyżowanie lub układ dróg podporządkowanych.",
       "citation": "§ 43 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1671,7 +1671,7 @@
       "kind": "par",
       "number": "43",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-2 „koniec drogi z pierwszeństwem” oznacza koniec drogi z pierwszeństwem.",
       "citation": "§ 43 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1681,7 +1681,7 @@
       "kind": "par",
       "number": "44",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-3 „droga jednokierunkowa” oznacza początek lub kontynuację drogi lub jezdni, na której ruch odbywa\nsię w jednym kierunku.",
       "citation": "§ 44 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1691,7 +1691,7 @@
       "kind": "par",
       "number": "44",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-3 tabliczka z napisem „Nie dotyczy” wraz z symbolem pojazdu lub wyrażeniem określającym pojazd wskazuje, że ruch pojazdów określonych tabliczką odbywa się w dwóch kierunkach.",
       "citation": "§ 44 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1701,7 +1701,7 @@
       "kind": "par",
       "number": "44",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-3 z umieszczoną pod nim tabliczką z napisem „Nie dotyczy” i symbolem roweru lub wózka rowerowego\numieszczony na drodze o dopuszczalnej prędkości nie większej niż 30 km/h oznacza, że ruch tych pojazdów może odbywać\nsię bez wyznaczonych pasów ruchu.",
       "citation": "§ 44 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1711,7 +1711,7 @@
       "kind": "par",
       "number": "45",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-4a „droga bez przejazdu” oznacza początek drogi bez przejazdu.",
       "citation": "§ 45 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1721,7 +1721,7 @@
       "kind": "par",
       "number": "45",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-4b „wjazd na drogę bez przejazdu” oznacza, że droga za skrzyżowaniem po stronie wskazanej na znaku jest\ndrogą bez przejazdu.",
       "citation": "§ 45 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1731,7 +1731,7 @@
       "kind": "par",
       "number": "45",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-4a lub D-4b tabliczka z napisem „Nie dotyczy” i symbolem roweru lub wózka rowerowego oznacza, że znak nie dotyczy roweru lub wózka rowerowego.",
       "citation": "§ 45 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1740,7 +1740,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "46",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-5 „pierwszeństwo na zwężonym odcinku jezdni” oznacza, że kierujący przejeżdżają lub przechodzą przed\nkierującymi zbliżającymi się z kierunku przeciwnego.",
       "citation": "§ 46 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1750,7 +1750,7 @@
       "kind": "par",
       "number": "47",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-6 „przejście dla pieszych” oznacza miejsce przeznaczone do przechodzenia pieszych w poprzek drogi.",
       "citation": "§ 47 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1760,7 +1760,7 @@
       "kind": "par",
       "number": "47",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-6a „przejazd dla rowerzystów” oznacza miejsce przeznaczone do przejeżdżania rowerzystów w poprzek drogi.",
       "citation": "§ 47 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1770,7 +1770,7 @@
       "kind": "par",
       "number": "47",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-6b „przejście dla pieszych i przejazd dla rowerzystów” oznacza występujące obok siebie miejsca, o których\nmowa w ust. 1 i 2.",
       "citation": "§ 47 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1780,7 +1780,7 @@
       "kind": "par",
       "number": "47",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Kierujący pojazdem zbliżający się do miejsca oznaczonego znakiem D-6, D-6a albo D-6b jest obowiązany zmniejszyć prędkość tak, aby nie narazić na niebezpieczeństwo pieszych lub rowerzystów znajdujących się w tych miejscach lub\nna nie wchodzących lub wjeżdżających.",
       "citation": "§ 47 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1790,7 +1790,7 @@
       "kind": "par",
       "number": "47",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-6 lub D-6b tabliczka T-27 wskazuje, że przejście dla pieszych jest szczególnie uczęszczane przez dzieci.",
       "citation": "§ 47 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1800,7 +1800,7 @@
       "kind": "par",
       "number": "48",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-7 „droga ekspresowa” oznacza początek lub kontynuację drogi ekspresowej; koniec drogi ekspresowej\noznaczony jest znakiem D-8 „koniec drogi ekspresowej”.\nDziennik Ustaw – 14 – Poz. 2310",
       "citation": "§ 48 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1810,7 +1810,7 @@
       "kind": "par",
       "number": "48",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-9 „autostrada” oznacza początek lub kontynuację autostrady; koniec autostrady oznaczony jest znakiem D-10\n„koniec autostrady”.",
       "citation": "§ 48 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1820,7 +1820,7 @@
       "kind": "par",
       "number": "48",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-7 lub D-9 tabliczka T-28 wskazuje, że za przejazd drogą ekspresową lub autostradą jest\npobierana opłata.",
       "citation": "§ 48 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1830,7 +1830,7 @@
       "kind": "par",
       "number": "49",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) D-11 „początek pasa ruchu dla autobusów”,\n2) D-12 „pas ruchu dla autobusów”\noznaczają odpowiednio początek lub kontynuację pasa ruchu przeznaczonego tylko dla autobusów lub trolejbusów oraz\ninnych pojazdów wykonujących odpłatny przewóz osób na regularnych liniach.",
       "citation": "§ 49 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1840,7 +1840,7 @@
       "kind": "par",
       "number": "49",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony na znakach D-11 lub D-12 napis lub symbol pojazdu oznacza, że na pasie ruchu oznaczonym tym znakiem jest dopuszczony ruch pojazdu określonego tym napisem lub symbolem.",
       "citation": "§ 49 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1850,7 +1850,7 @@
       "kind": "par",
       "number": "49",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-13 „początek pasa ruchu powolnego” oznacza początek pasa ruchu, z którego są obowiązani korzystać kierujący pojazdami nieosiągającymi na wzniesieniu minimalnej prędkości określonej na znaku liczbą kilometrów na godzinę.",
       "citation": "§ 49 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1860,7 +1860,7 @@
       "kind": "par",
       "number": "49",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-13a „początek pasa ruchu” oznacza początek pasa ruchu po stronie wskazanej na znaku.",
       "citation": "§ 49 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1870,7 +1870,7 @@
       "kind": "par",
       "number": "49",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-14 „koniec pasa ruchu” oznacza koniec skrajnego pasa ruchu, znajdującego się po stronie wskazanej na znaku; znak D-14 umieszczony przy pasie ruchu powolnego oznacza koniec tego pasa ruchu.",
       "citation": "§ 49 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1879,7 +1879,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "50",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-7, D-8, D-9, D-10, D-13, D-13a lub D-14 tabliczka T-1a wskazuje odległość do\npoczątku lub końca drogi lub pasa ruchu.",
       "citation": "§ 50 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1889,7 +1889,7 @@
       "kind": "par",
       "number": "51",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) D-15 „przystanek autobusowy”,\n2) D-16 „przystanek trolejbusowy”,\n3) D-17 „przystanek tramwajowy”\noznaczają miejsce zatrzymywania się wskazanych na znaku pojazdów wykonujących odpłatny przewóz osób na regularnych liniach.",
       "citation": "§ 51 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1899,7 +1899,7 @@
       "kind": "par",
       "number": "51",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-15 oznacza ponadto miejsce do zatrzymywania się innych niż autobus pojazdów samochodowych wykonujących odpłatny przewóz osób na regularnych liniach i pojazdów przeznaczonych do przewozu dzieci do szkół i przedszkoli.",
       "citation": "§ 51 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1909,7 +1909,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-18 „parking” oznacza miejsce przeznaczone na postój pojazdów (zespołów pojazdów), z wyjątkiem\nprzyczep kempingowych; umieszczona pod znakiem tabliczka T-23e oznacza, że na parkingu jest dopuszczony także postój\nprzyczep kempingowych.",
       "citation": "§ 52 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1919,7 +1919,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "1a",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony na znaku D-18 symbol pojazdu oznacza, że parking jest przeznaczony na postój pojazdu, którego\nsymbol znajduje się na znaku.",
       "citation": "§ 52 ust. 1a rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1929,7 +1929,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-18 tabliczka T-30 wskazuje sposób ustawienia pojazdu względem krawędzi jezdni\noznaczonej na tabliczce barwą szarą oraz że miejsce jest przeznaczone dla pojazdów samochodowych o dopuszczalnej\nmasie całkowitej nieprzekraczającej 2,5 t.",
       "citation": "§ 52 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1939,7 +1939,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-18 tabliczka T-3a wskazuje koniec miejsca przeznaczonego na postój.",
       "citation": "§ 52 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1949,7 +1949,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-18a „parking – miejsce zastrzeżone” oznacza miejsce przeznaczone na postój pojazdu uprawnionej osoby.",
       "citation": "§ 52 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1959,7 +1959,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-18b „parking zadaszony” oznacza miejsce przeznaczone na postój pojazdów znajdujące się w budynku lub\npod wiatą.",
       "citation": "§ 52 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1969,7 +1969,7 @@
       "kind": "par",
       "number": "52",
       "paragraph": "6",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-18, D-18a lub D-18b tabliczka T-29 informuje o miejscu przeznaczonym dla pojazdu\nsamochodowego osoby, o której mowa w art. 8 ust. 1 i 2 ustawy.\nDziennik Ustaw – 15 – Poz. 2310",
       "citation": "§ 52 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1979,7 +1979,7 @@
       "kind": "par",
       "number": "53",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-19 „postój taksówek” oznacza miejsce przeznaczone na postój taksówek, z wyjątkiem taksówek zajętych.",
       "citation": "§ 53 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1989,7 +1989,7 @@
       "kind": "par",
       "number": "53",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-20 „koniec postoju taksówek” oznacza miejsce, w którym kończy się postój taksówek; jeżeli na postoju taksówek nie umieszczono znaku D-20, to kończy się on w odległości nie większej niż 20 m przed znakiem D-19.",
       "citation": "§ 53 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -1999,7 +1999,7 @@
       "kind": "par",
       "number": "54",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) D-21 „szpital”,\n2) D-21a „Policja”,\n3) D-22 „punkt opatrunkowy”,\n4) D-23 „stacja paliwowa”,\n5) D-23a „stacja paliwowa tylko z gazem do napędu pojazdów”,\n6) D-24 „telefon”,\n7) D-25 „poczta”,\n8) D-26 „stacja obsługi technicznej”,\n9) D-26a „wulkanizacja”,\n10) D-26b „myjnia”,\n11) D-26c „toaleta publiczna”,\n12) D-26d „natrysk”,\n13) D-27 „bufet lub kawiarnia”,\n14) D-28 „restauracja”,\n15) D-29 „hotel (motel)”,\n16) D-30 „obozowisko (kemping)”,\n17) D-31 „obozowisko (kemping) wyposażone w podłączenia elektryczne do przyczep”,\n18) D-32 „pole biwakowe”,\n19) D-33 „schronisko młodzieżowe”,\n20) D-34 „punkt informacji turystycznej”\ninformują o wskazanych na znaku obiektach znajdujących się przy drodze.",
       "citation": "§ 54 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2009,7 +2009,7 @@
       "kind": "par",
       "number": "54",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony w dolnej części znaku D-23 napis „LPG GAZ” informuje, że stacja prowadzi także sprzedaż gazu do\nnapędu pojazdów.",
       "citation": "§ 54 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2019,7 +2019,7 @@
       "kind": "par",
       "number": "54",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony na znaku D-25 symbol słuchawki telefonicznej informuje, że na poczcie znajduje się ogólnodostępny\ntelefon.",
       "citation": "§ 54 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2029,7 +2029,7 @@
       "kind": "par",
       "number": "54",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony w dolnej części znaku D-26c napis „BUS” informuje o możliwości opróżniania toalet zainstalowanych\nw pojazdach.",
       "citation": "§ 54 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2039,7 +2039,7 @@
       "kind": "par",
       "number": "54",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-34a „informacja radiowa o ruchu drogowym” informuje o stacjach radiowych podających informacje o warunkach ruchu drogowego.",
       "citation": "§ 54 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2048,7 +2048,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "55",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) D-35 „przejście podziemne dla pieszych”,\n2) D-35a „schody ruchome w dół”,\nDziennik Ustaw – 16 – Poz. 2310\n3) D-36 „przejście nadziemne dla pieszych”,\n4) D-36a „schody ruchome w górę”\ninformują o możliwości przechodzenia pieszych pod jezdnią lub nad jezdnią w sposób wskazany na znaku.",
       "citation": "§ 55 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2058,7 +2058,7 @@
       "kind": "par",
       "number": "56",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-37 „tunel” oznacza wjazd do tunelu. Wyjazd z tunelu jest oznaczony znakiem D-38 „koniec tunelu”.",
       "citation": "§ 56 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2068,7 +2068,7 @@
       "kind": "par",
       "number": "56",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-37 tabliczka T-1b wskazuje rzeczywistą długość tunelu – w przypadku gdy długość\ntunelu przekracza 500 m. Rzeczywista długość tunelu może być także wskazana przez umieszczenie w dolnej części znaku\nnapisu i symboli odpowiadających treści tabliczki T-1b.",
       "citation": "§ 56 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2078,7 +2078,7 @@
       "kind": "par",
       "number": "56",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "W przypadku tuneli o długości przekraczającej 3000 m pozostała długość tunelu do przebycia jest wskazywana co\n1000 m tabliczką T-1b.",
       "citation": "§ 56 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2088,7 +2088,7 @@
       "kind": "par",
       "number": "56",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-37 tabliczka T-32 wskazuje minimalny odstęp od poprzedzającego pojazdu.",
       "citation": "§ 56 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2098,7 +2098,7 @@
       "kind": "par",
       "number": "57",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-39 „dopuszczalne prędkości” informuje o dopuszczalnych prędkościach obowiązujących na terytorium\nRzeczypospolitej Polskiej.",
       "citation": "§ 57 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2108,7 +2108,7 @@
       "kind": "par",
       "number": "57",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Na przejściu granicznym mogą być umieszczone tablice z napisami lub symbolami, podające informacje o obowiązujących na terytorium Rzeczypospolitej Polskiej przepisach ruchu drogowego.",
       "citation": "§ 57 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2117,7 +2117,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "57a",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-39a „opłaty drogowe” informuje o opłatach drogowych wnoszonych za przejazd po drogach publicznych\nna terytorium Rzeczypospolitej Polskiej.",
       "citation": "§ 57a rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2127,7 +2127,7 @@
       "kind": "par",
       "number": "58",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-40 „strefa zamieszkania” oznacza wjazd do strefy zamieszkania. Znak D-41 „koniec strefy zamieszkania” oznacza wyjazd ze strefy zamieszkania.",
       "citation": "§ 58 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2137,7 +2137,7 @@
       "kind": "par",
       "number": "58",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-40 informuje ponadto, że umieszczone w strefie zamieszkania urządzenia i rozwiązania wymuszające powolną jazdę mogą nie być oznakowane znakami ostrzegawczymi.",
       "citation": "§ 58 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2147,7 +2147,7 @@
       "kind": "par",
       "number": "58",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-42 „obszar zabudowany” oznacza wjazd na obszar zabudowany. Znak D-43 „koniec obszaru zabudowanego”\noznacza wyjazd z obszaru zabudowanego.",
       "citation": "§ 58 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2157,7 +2157,7 @@
       "kind": "par",
       "number": "58",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-44 „strefa płatnego parkowania” oznacza wjazd do strefy, w której za postój pojazdu samochodowego jest\npobierana opłata. Znak D-45 „koniec strefy płatnego parkowania” oznacza wyjazd ze strefy płatnego parkowania.",
       "citation": "§ 58 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2167,7 +2167,7 @@
       "kind": "par",
       "number": "58",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-46 „droga wewnętrzna” oznacza początek ogólnodostępnej drogi niepublicznej; napis umieszczony na znaku\nwskazuje zarządcę tej drogi. Znak D-47 „koniec drogi wewnętrznej” oznacza wyjazd z takiej drogi na drogę publiczną.",
       "citation": "§ 58 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2176,7 +2176,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "59",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-48 „zmiana pierwszeństwa” uprzedza o mającej nastąpić lub niedawno wprowadzonej zmianie obowiązujących dotychczas zasad pierwszeństwa na najbliższym skrzyżowaniu; umieszczony pod znakiem napis określa datę wprowadzenia nowej zasady pierwszeństwa pokazanej znakiem A-5 lub A-7.",
       "citation": "§ 59 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2185,7 +2185,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "60",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-49 „pobór opłat” uprzedza o miejscu, w którym są pobierane opłaty za przejazd.",
       "citation": "§ 60 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2195,7 +2195,7 @@
       "kind": "par",
       "number": "60a",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-50 „zatoka” informuje o zatoce występującej w tunelu.",
       "citation": "§ 60a ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2205,7 +2205,7 @@
       "kind": "par",
       "number": "60a",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem D-50 tabliczka T-33 lub umieszczony na znaku napis „SOS” informuje, że w zatoce znajduje się telefon alarmowy i gaśnica.",
       "citation": "§ 60a ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2215,7 +2215,7 @@
       "kind": "par",
       "number": "60b",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-51 „automatyczna kontrola prędkości” uprzedza o miejscu, w którym prędkość jazdy jest kontrolowana i rejestrowana przez stacjonarne urządzenie rejestrujące.",
       "citation": "§ 60b ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2225,7 +2225,7 @@
       "kind": "par",
       "number": "60b",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-51a „automatyczna kontrola średniej prędkości” uprzedza o początku odcinka drogi, na którym średnia prędkość jazdy jest kontrolowana i rejestrowana przez stacjonarne urządzenie rejestrujące.\nW brzmieniu ustalonym przez § 1 pkt 1 rozporządzenia Ministrów Infrastruktury oraz Spraw Wewnętrznych i Administracji z dnia\n12 lipca 2019 r. zmieniającego rozporządzenie w sprawie znaków i sygnałów drogowych (Dz. U. poz. 1415), które weszło w życie\nz dniem 14 sierpnia 2019 r.\nDziennik Ustaw – 17 – Poz. 2310",
       "citation": "§ 60b ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2235,7 +2235,7 @@
       "kind": "par",
       "number": "60b",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-51b „koniec automatycznej kontroli średniej prędkości” informuje o końcu odcinka drogi, na którym średnia\nprędkość jazdy jest kontrolowana i rejestrowana przez stacjonarne urządzenie rejestrujące.",
       "citation": "§ 60b ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2244,7 +2244,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "60c",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-52 „strefa ruchu” oznacza wjazd na drogę wewnętrzną położoną w strefie ruchu. Znak D-53 „koniec\nstrefy ruchu” oznacza wyjazd ze strefy ruchu.",
       "citation": "§ 60c rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2253,7 +2253,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "60d",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak D-54 „strefa czystego transportu” oznacza wjazd do strefy czystego transportu. Znak D-55 „koniec strefy\nczystego transportu” oznacza wyjazd ze strefy czystego transportu.",
       "citation": "§ 60d rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2262,7 +2262,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "61",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki określone w § 52–54, § 58 ust. 1 i 5 oraz § 60b mogą być umieszczone w innym miejscu niż po prawej stronie jezdni.\nZnaki kierunku i miejscowości",
       "citation": "§ 61 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2272,7 +2272,7 @@
       "kind": "par",
       "number": "62",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-1 „tablica przeddrogowskazowa” uprzedza o skrzyżowaniu.",
       "citation": "§ 62 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2282,7 +2282,7 @@
       "kind": "par",
       "number": "62",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-1a „tablica przeddrogowskazowa na autostradzie” uprzedza o wyjeździe z autostrady.",
       "citation": "§ 62 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2292,7 +2292,7 @@
       "kind": "par",
       "number": "62",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-1b „tablica przeddrogowskazowa przed wjazdem na autostradę” uprzedza o skrzyżowaniu z wjazdem na autostradę lub drogą prowadzącą do autostrady.",
       "citation": "§ 62 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2302,7 +2302,7 @@
       "kind": "par",
       "number": "62",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone na znakach, o których mowa w ust. 1–3, wzory innych znaków informują o występowaniu tych znaków\nna drogach, wskazanych na znaku.",
       "citation": "§ 62 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2312,7 +2312,7 @@
       "kind": "par",
       "number": "63",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) E-2a „drogowskaz tablicowy umieszczany obok jezdni”,\n2) E-2b „drogowskaz tablicowy umieszczany nad jezdnią”,\n3) E-2c „drogowskaz tablicowy umieszczany obok jezdni na autostradzie”,\n4) E-2d „drogowskaz tablicowy umieszczany nad jezdnią na autostradzie”,\n5) E-2e „drogowskaz tablicowy umieszczany obok jezdni przed wjazdem na autostradę”,\n6) E-2f „drogowskaz tablicowy umieszczany nad jezdnią przed wjazdem na autostradę”,\n7) E-3 „drogowskaz w kształcie strzały do miejscowości wskazujący numer drogi”,\n8) E-4 „drogowskaz w kształcie strzały do miejscowości podający do niej odległość”,\n9) E-5 „drogowskaz do dzielnicy miasta”\nwskazują na skrzyżowaniu lub bezpośrednio przed nim kierunki do miejscowości lub dzielnic miast; znak E-5 z napisem\n„Centrum” wskazuje kierunek do centrum miasta.",
       "citation": "§ 63 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2322,7 +2322,7 @@
       "kind": "par",
       "number": "63",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) E-6 „drogowskaz do lotniska”,\n2) E-6a „drogowskaz do dworca lub stacji kolejowej”,\n3) E-6b „drogowskaz do dworca autobusowego”,\n4) E-6c „drogowskaz do przystani promowej”\nwskazują kierunek do obiektu komunikacyjnego wskazanego na znaku; znak E-6c może oznaczać ponadto dworzec morski.",
       "citation": "§ 63 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2332,7 +2332,7 @@
       "kind": "par",
       "number": "63",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Na drogowskazach według wzoru znaku E-6 mogą być podawane odpowiednim napisem lub symbolem kierunki do\njednostek Policji, pogotowia ratunkowego, urzędów administracji publicznej, zarządów drogi oraz jednostek prowadzących\nodprawę celną.",
       "citation": "§ 63 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2342,7 +2342,7 @@
       "kind": "par",
       "number": "63",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczone obok nazwy miejscowości znak z literami „PL” oraz znak wyróżniający państwo przyjęty do oznaczania pojazdów uczestniczących w ruchu międzynarodowym wskazują, że w miejscowości znajduje się przejście graniczne do\ntego państwa. Umieszczony obok nazwy miejscowości znak wyróżniający państwo przyjęty do oznaczania pojazdów\nuczestniczących w ruchu międzynarodowym wskazuje, że miejscowość jest położona w tym państwie.\nDziennik Ustaw – 18 – Poz. 2310",
       "citation": "§ 63 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2352,7 +2352,7 @@
       "kind": "par",
       "number": "63",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) E-7 „drogowskaz do przystani wodnej lub żeglugi”,\n2) E-8 „drogowskaz do plaży lub miejsca kąpielowego”,\n3) E-9 „drogowskaz do muzeum”,\n4) E-10 „drogowskaz do zabytku jako dobra kultury”,\n5) E-11 „drogowskaz do zabytku przyrody”,\n6) E-12 „drogowskaz do punktu widokowego”,\n7) E-12a „drogowskaz do szlaku rowerowego”\nwskazują kierunek do obiektu turystycznego lub wypoczynkowego wskazanego na znaku.",
       "citation": "§ 63 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2362,7 +2362,7 @@
       "kind": "par",
       "number": "64",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-13 „tablica kierunkowa” wskazuje kierunek i odległość do głównych miejscowości położonych przy\ndanej drodze.",
       "citation": "§ 64 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2372,7 +2372,7 @@
       "kind": "par",
       "number": "64",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki E-14 „tablica szlaku drogowego”, E-14a „tablica szlaku drogowego na autostradzie” wskazują numer drogi\ni odległość do głównych miejscowości położonych przy danym szlaku drogowym.",
       "citation": "§ 64 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2382,7 +2382,7 @@
       "kind": "par",
       "number": "65",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) E-15a „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 11,5 t”,\n2) E-15b „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 8 t”,\n3) E-15c „numer autostrady”,\n4) E-15d „numer drogi ekspresowej”,\n5) E-15e „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 10 t”,\n6) E-15f „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 10 t”,\n7) E-15g „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 8 t”,\n8) E-15h „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 11,5 t”,\n9) E-16 „numer szlaku międzynarodowego”\nwskazują numer i rodzaj (kategorię) drogi.",
       "citation": "§ 65 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2392,7 +2392,7 @@
       "kind": "par",
       "number": "65",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki wymienione w ust. 1 pkt 1–8 oznaczają także, że drogą mogą poruszać się pojazdy o nacisku osi pojedynczej\nnieprzekraczającym:\n1) 11,5 t – w przypadku znaków: E-15a, E-15c, E-15d oraz E-15h,\n2) 10 t – w przypadku znaków: E-15e oraz E-15f,\n3) 8 t – w przypadku znaków: E-15b oraz E-15g\ni odpowiednio większym nacisku osi wielokrotnej, zgodnie z przepisami określającymi warunki techniczne pojazdów poruszających się po drogach.",
       "citation": "§ 65 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2402,7 +2402,7 @@
       "kind": "par",
       "number": "65",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona pod znakiem E-15a, E-15c, E-15d, E-15f albo E-15g tabliczka T-34 oznacza, że za przejazd odcinkiem\ndrogi publicznej tak oznaczonym pobiera się opłatę elektroniczną.",
       "citation": "§ 65 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2412,7 +2412,7 @@
       "kind": "par",
       "number": "66",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-17a „miejscowość” oznacza wjazd do miejscowości.",
       "citation": "§ 66 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2422,7 +2422,7 @@
       "kind": "par",
       "number": "66",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-18a „koniec miejscowości” oznacza wyjazd z miejscowości.",
       "citation": "§ 66 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2432,7 +2432,7 @@
       "kind": "par",
       "number": "66",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-19a „obwodnica” wskazuje na skrzyżowaniu kierunek do obwodnicy miasta.\nDziennik Ustaw – 19 – Poz. 2310",
       "citation": "§ 66 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2442,7 +2442,7 @@
       "kind": "par",
       "number": "66",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-20 „tablica węzła drogowego na autostradzie” informuje o zbliżaniu się do wyjazdu z autostrady; liczby\numieszczone na znaku wskazują: górna – numer wyjazdu, dolna – odległość tablicy od wyjazdu; zamiast liczby wskazującej\nnumer wyjazdu na znaku może być podawana nazwa węzła.",
       "citation": "§ 66 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2452,7 +2452,7 @@
       "kind": "par",
       "number": "66",
       "paragraph": "5",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-21 „dzielnica (osiedle) ” informuje o wjeździe do dzielnicy lub osiedla; znak z napisem „Centrum” informuje\no wjeździe do centrum miasta.",
       "citation": "§ 66 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2462,7 +2462,7 @@
       "kind": "par",
       "number": "67",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-22a „samochodowy szlak turystyczny” wskazuje początek wyznaczonego samochodowego szlaku turystycznego; na znaku obok nazwy szlaku mogą być umieszczone symbol szlaku oraz symbol organizacji turystycznej wytyczającej szlak.",
       "citation": "§ 67 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2472,7 +2472,7 @@
       "kind": "par",
       "number": "67",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-22b „obiekt na samochodowym szlaku turystycznym” wskazuje obiekt turystyczny na samochodowym szlaku turystycznym; na znaku umieszcza się symbol obiektu turystycznego lub wypoczynkowego.",
       "citation": "§ 67 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2482,7 +2482,7 @@
       "kind": "par",
       "number": "67",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak E-22c „informacja o obiektach turystycznych” informuje o występujących obiektach turystycznych na terenie\nwskazanym na znaku.",
       "citation": "§ 67 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2491,7 +2491,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "68",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki określone w § 63, § 64 ust. 1, § 66 ust. 2 i 3 oraz § 67 mogą być umieszczone w innym miejscu niż po prawej\nstronie jezdni.\nZnaki uzupełniające",
       "citation": "§ 68 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2501,7 +2501,7 @@
       "kind": "par",
       "number": "69",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-1 „przejście graniczne” informuje o czynnym przejściu granicznym.",
       "citation": "§ 69 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2511,7 +2511,7 @@
       "kind": "par",
       "number": "69",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-2 „przekraczanie granicy zabronione” informuje, że ruch przez granicę jest zamknięty.",
       "citation": "§ 69 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2521,7 +2521,7 @@
       "kind": "par",
       "number": "69",
       "paragraph": "2a",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-2a „granica państwa” informuje o miejscu przekroczenia granicy Rzeczypospolitej Polskiej.",
       "citation": "§ 69 ust. 2a rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2531,7 +2531,7 @@
       "kind": "par",
       "number": "69",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-3 „granica obszaru administracyjnego” z napisami „województwo”, „powiat” lub „gmina” i umieszczonymi\nnazwami informuje o wjeździe odpowiednio na obszar województwa, powiatu i gminy, powiatu i gminy albo gminy.",
       "citation": "§ 69 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2541,7 +2541,7 @@
       "kind": "par",
       "number": "69",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-4 „nazwa rzeki” podaje nazwę rzeki lub innego cieku wodnego, nad którym przebiega droga.",
       "citation": "§ 69 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2551,7 +2551,7 @@
       "kind": "par",
       "number": "70",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-5 „uprzedzenie o zakazie” uprzedza o znaku zakazu umieszczonym na drodze w odległości wskazanej\nna znaku.",
       "citation": "§ 70 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2561,7 +2561,7 @@
       "kind": "par",
       "number": "70",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-6 „znak uprzedzający umieszczany przed skrzyżowaniem” uprzedza o wskazanym na nim odpowiednim znakiem niebezpieczeństwie lub zakazie występującym za skrzyżowaniem na wskazanej drodze.",
       "citation": "§ 70 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2571,7 +2571,7 @@
       "kind": "par",
       "number": "71",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-7 „sposób jazdy w związku z zakazem skręcania w lewo” wskazuje dojazd do drogi, w którą skręcanie\nw lewo jest zabronione.",
       "citation": "§ 71 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2581,7 +2581,7 @@
       "kind": "par",
       "number": "71",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-8 „objazd w związku z zamknięciem drogi” wskazuje wyznaczony objazd; jeżeli na znaku F-8 umieszczono\nznak zakazujący wjazdu określonych pojazdów, oznacza to, że objazd dotyczy pojazdów wskazanych na znaku zakazu.",
       "citation": "§ 71 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2591,7 +2591,7 @@
       "kind": "par",
       "number": "71",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-9 „znak prowadzący na drodze objazdowej” wskazuje kierunek ruchu pojazdów na wyznaczonym objeździe.",
       "citation": "§ 71 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2601,7 +2601,7 @@
       "kind": "par",
       "number": "72",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony obok jezdni znak F-10 „kierunki na pasach ruchu” wskazuje dozwolone, zgodnie ze strzałkami\numieszczonymi na znaku, kierunki jazdy z poszczególnych pasów ruchu.",
       "citation": "§ 72 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2611,7 +2611,7 @@
       "kind": "par",
       "number": "72",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczony nad pasem ruchu znak F-11 „kierunki na pasie ruchu” wskazuje dozwolone, zgodnie ze strzałkami\numieszczonymi na znaku, kierunki jazdy z pasa ruchu, nad którym znak został umieszczony.",
       "citation": "§ 72 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2621,7 +2621,7 @@
       "kind": "par",
       "number": "72",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Umieszczona na znaku F-10 lub F-11 strzałka zezwalająca na skręcanie w lewo ze skrajnego lewego pasa ruchu oznacza także zezwolenie na zawracanie, chyba że jest to zabronione znakiem B-23 lub ruch jest kierowany sygnalizatorem S-3.",
       "citation": "§ 72 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2630,7 +2630,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "73",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) F-12 „znak wskazujący przejazd tranzytowy umieszczany przed skrzyżowaniem”,\n2) F-13 „przejazd tranzytowy”\nwskazują zgodnie ze strzałką kierunek przejazdu tranzytowego pojazdów wskazanych umieszczonym na znaku symbolem\npojazdu określonym w § 23 ust. 2.\nDziennik Ustaw – 20 – Poz. 2310",
       "citation": "§ 73 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2639,7 +2639,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "74",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) F-14a „tablica wskaźnikowa na autostradzie umieszczana w odległości 300 m przed pasem wyłączania”,\n2) F-14b „tablica wskaźnikowa na autostradzie umieszczana w odległości 200 m przed pasem wyłączania”,\n3) F-14c „tablica wskaźnikowa na autostradzie umieszczana w odległości 100 m przed pasem wyłączania”\ninformują o zbliżaniu się do początku pasa prowadzącego do wyjazdu z autostrady (pasa wyłączania).",
       "citation": "§ 74 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2649,7 +2649,7 @@
       "kind": "par",
       "number": "75",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-15 „niesymetryczny podział jezdni dla przeciwnych kierunków ruchu” wskazuje pasy ruchu przeznaczone do jazdy w podanych kierunkach.",
       "citation": "§ 75 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2659,7 +2659,7 @@
       "kind": "par",
       "number": "75",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znaki:\n1) F-16 „koniec pasa ruchu na jezdni dwukierunkowej”,\n2) F-17 „koniec pasa ruchu na jezdni jednokierunkowej”\nuprzedzają o końcu wewnętrznego pasa ruchu na jezdni wskazanej na znaku.",
       "citation": "§ 75 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2669,7 +2669,7 @@
       "kind": "par",
       "number": "75",
       "paragraph": "3",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-18 „przeciwny kierunek dla określonych pojazdów” wskazuje lewy pas ruchu przeznaczony tylko dla pojazdów określonych na znaku, poruszających się w kierunku przeciwnym.",
       "citation": "§ 75 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2679,7 +2679,7 @@
       "kind": "par",
       "number": "75",
       "paragraph": "4",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-19 „pas ruchu dla określonych pojazdów” wskazuje wyznaczony na jezdni pas ruchu przeznaczony dla pojazdów wskazanych na znaku.",
       "citation": "§ 75 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2688,7 +2688,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "76",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-20 „część drogi (pas ruchu) dla określonych pojazdów” wskazuje drogę lub jej część przeznaczoną dla\npojazdów, których symbol został umieszczony na znaku. Zamiast symbolu pojazdu o dopuszczalnej masie całkowitej do\n3,5 t na znaku może być umieszczony symbol pojazdu stosowany na tabliczkach, o których mowa w § 23 ust. 2, odpowiednio do sposobu przeznaczenia drogi lub jej części.",
       "citation": "§ 76 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2698,7 +2698,7 @@
       "kind": "par",
       "number": "77",
       "paragraph": "1",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
       "text": "Znak F-21 „ruch skierowany na sąsiednią jezdnię” wskazuje zjazd na sąsiednią jezdnię w związku z tymczasową organizacją ruchu.",
       "citation": "§ 77 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2708,8 +2708,8 @@
       "kind": "par",
       "number": "77",
       "paragraph": "2",
-      "chapter": "Rozdział 2 Znaki drogowe pionowe",
-      "text": "Znak F-22 „ograniczenia na pasie ruchu” wskazuje pas ruchu, na którym jest zabroniony ruch pojazdów określonych\nsymbolem znaku zakazu.\nDodatkowe znaki przed przejazdami kolejowymi",
+      "chapter": "Rozdział 2 Znaki drogowe pionowe Znaki ostrzegawcze",
+      "text": "Znak F-22 „ograniczenia na pasie ruchu” wskazuje pas ruchu, na którym jest zabroniony ruch pojazdów określonych\nsymbolem znaku zakazu.",
       "citation": "§ 77 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
     {
@@ -2718,7 +2718,7 @@
       "kind": "par",
       "number": "78",
       "paragraph": "1",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znaki:\n1) G-1a „słupek wskaźnikowy z trzema kreskami umieszczany po prawej stronie jezdni”,\n2) G-1b „słupek wskaźnikowy z dwiema kreskami umieszczany po prawej stronie jezdni”,\n3) G-1c „słupek wskaźnikowy z jedną kreską umieszczany po prawej stronie jezdni”,\n4) G-1d „słupek wskaźnikowy z trzema kreskami umieszczany po lewej stronie jezdni”,\n5) G-1e „słupek wskaźnikowy z dwiema kreskami umieszczany po lewej stronie jezdni”,\n6) G-1f „słupek wskaźnikowy z jedną kreską umieszczany po lewej stronie jezdni”\ninformują o zbliżaniu się do przejazdu kolejowego.",
       "citation": "§ 78 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2728,7 +2728,7 @@
       "kind": "par",
       "number": "78",
       "paragraph": "2",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Słupek z trzema kreskami jest umieszczany pod znakiem A-9 lub A-10, słupek z dwiema kreskami – na 2/3 odległości\nznaku ostrzegawczego od przejazdu, a słupek z jedną kreską – na 1/3 tej odległości.",
       "citation": "§ 78 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2738,7 +2738,7 @@
       "kind": "par",
       "number": "78",
       "paragraph": "3",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Jeżeli ze względu na warunki lokalne znaki ostrzegawcze umieszczono bliżej niż w odległości, o której mowa w § 3\nust. 2, to pod znakiem ostrzegawczym umieszcza się słupek z dwiema kreskami, a słupek z jedną kreską na 1/2 odległości\nznaku ostrzegawczego. Jeżeli znak ostrzegawczy umieszczono w bezpośredniej bliskości przejazdu, to stosuje się tylko\nsłupek z jedną kreską umieszczony pod znakiem ostrzegawczym.\nDziennik Ustaw – 21 – Poz. 2310",
       "citation": "§ 78 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2748,7 +2748,7 @@
       "kind": "par",
       "number": "78",
       "paragraph": "4",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak G-2 „sieć pod napięciem” oznacza, że nad przejazdem kolejowym jest zawieszona sieć trakcyjna pod napięciem.",
       "citation": "§ 78 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2758,7 +2758,7 @@
       "kind": "par",
       "number": "78",
       "paragraph": "5",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znaki:\n1) G-3 „krzyż św. Andrzeja przed przejazdem kolejowym jednotorowym”,\n2) G-4 „krzyż św. Andrzeja przed przejazdem kolejowym wielotorowym”\nwyznaczają miejsce zatrzymania się w związku z ruchem pociągu lub innego pojazdu szynowego na przejeździe kolejowym\nbez zapór lub półzapór; znaki te informują, że na przejeździe występują odpowiednio jeden lub więcej torów.\nDodatkowe znaki dla kierujących tramwajami",
       "citation": "§ 78 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2768,7 +2768,7 @@
       "kind": "par",
       "number": "79",
       "paragraph": "1",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak AT-1 „sygnalizacja świetlna” ostrzega o zbliżaniu się do miejsca, w którym ruch tramwajów jest kierowany za pomocą trójbarwnej sygnalizacji świetlnej.",
       "citation": "§ 79 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2778,7 +2778,7 @@
       "kind": "par",
       "number": "79",
       "paragraph": "2",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak AT-2 „sygnalizacja świetlna wzbudzana” ostrzega o zbliżaniu się do skrzyżowania, na którym tramwaj wzbudza wydzieloną dla siebie fazę.",
       "citation": "§ 79 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2788,7 +2788,7 @@
       "kind": "par",
       "number": "79",
       "paragraph": "3",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak AT-3 „niebezpieczny zjazd” ostrzega o znacznym spadku podłużnym toru tramwajowego, o wartości podanej\nna znaku.",
       "citation": "§ 79 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2798,7 +2798,7 @@
       "kind": "par",
       "number": "79",
       "paragraph": "4",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak AT-4 „stromy podjazd” ostrzega o znacznym wzniesieniu toru tramwajowego, o wartości podanej na znaku.",
       "citation": "§ 79 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2808,7 +2808,7 @@
       "kind": "par",
       "number": "79",
       "paragraph": "5",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak AT-5 „ruch kolizyjny” ostrzega o zbliżaniu się do skrzyżowania z sygnalizacją świetlną, na którym skręcający\nmotorniczy, opuszczając skrzyżowanie, jest obowiązany ustąpić pierwszeństwa uczestnikom ruchu poruszającym się w kierunku na wprost.",
       "citation": "§ 79 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2817,7 +2817,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "80",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znaki, o których mowa w § 79:\n1) są umieszczane po prawej stronie toru, nad torem przeznaczonym dla danego kierunku ruchu albo między torami na\nsłupach sieci trakcyjnej – w odległości od 50 m do 200 m od miejsca niebezpiecznego;\n2) zobowiązują kierujących tramwajami jadących torem, przy którym są umieszczone, do zachowania szczególnej\nostrożności.",
       "citation": "§ 80 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2827,7 +2827,7 @@
       "kind": "par",
       "number": "81",
       "paragraph": "1",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak BT-1 „ograniczenie prędkości” oznacza zakaz przekraczania prędkości określonej na znaku liczbą kilometrów na godzinę przez kierującego tramwajem jadącego torem, przy którym jest on umieszczony.",
       "citation": "§ 81 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2837,7 +2837,7 @@
       "kind": "par",
       "number": "81",
       "paragraph": "2",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Zakaz wyrażony znakiem BT-1 obowiązuje od miejsca umieszczenia znaku do najbliższego skrzyżowania (rozwidlenia) torów lub miejsca ustawienia znaku BT-2 „koniec ograniczenia prędkości”.",
       "citation": "§ 81 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2847,7 +2847,7 @@
       "kind": "par",
       "number": "81",
       "paragraph": "3",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak BT-3 „blokada zwrotnicy” oznacza zakaz wjazdu kierującego tramwajem pod urządzenie sterujące zwrotnicą,\naż poprzedni tramwaj nie opuści zwrotnicy.",
       "citation": "§ 81 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2857,7 +2857,7 @@
       "kind": "par",
       "number": "81",
       "paragraph": "4",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znak BT-4 „stop – zwrotnica eksploatowana jednostronnie” oznacza zakaz wjazdu kierującego tramwajem na zwrotnicę bez zatrzymania się przed zwrotnicą i obowiązek sprawdzenia, czy położenie iglicy jest prawidłowe.",
       "citation": "§ 81 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2866,7 +2866,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "82",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znaki, o których mowa w § 81, są umieszczane nad torem lub po prawej stronie toru przeznaczonego dla danego\nkierunku ruchu.\nDodatkowe znaki szlaków rowerowych",
       "citation": "§ 82 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2875,7 +2875,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "83",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "1 Znaki:\n1) R-1 „szlak rowerowy lokalny”,\n2) R-1a „początek (koniec) szlaku rowerowego lokalnego”,\n3) R-1b „zmiana kierunku szlaku rowerowego lokalnego”\noznaczają odpowiednio przebieg szlaku rowerowego lokalnego.\n2. (uchylony).\nDziennik Ustaw – 22 – Poz. 2310\n3. Znak R-3 „tablica szlaku rowerowego lokalnego” wskazuje odległość do głównych miejscowości położonych przy\nszlaku rowerowym lokalnym.\n4. Znak R-4 „informacja o szlaku rowerowym” wskazuje rodzaj szlaku rowerowego. Umieszczona pod znakiem R-4\ntabliczka informuje o utrudnieniu występującym na szlaku rowerowym.\n5. Na znaku R-4 w dolnej jego części umieszcza się symbol, numer lub barwne oznaczenie charakteryzujące szlak rowerowy.\n6. Znaki:\n1) R-4a „informacja o rzeczywistym przebiegu szlaku rowerowego”,\n2) R-4b „zmiana kierunku szlaku rowerowego”,\n3) R-4c „drogowskaz tablicowy szlaku rowerowego”,\n4) R-4d „drogowskaz szlaku rowerowego w kształcie strzały podający odległość”,\n5) R-4e „tablica przeddrogowskazowa szlaku rowerowego”\nwskazują przebieg i kierunek szlaku rowerowego.\n7. Na znaku R-4a umieszcza się graficzną ilustrację przebiegu szlaku rowerowego w schemacie rzeczywistego układu\ndróg, przy czym przebieg szlaku rowerowego oznacza się linią szerszą zakończoną kształtem strzały wskazującej na jego\nkierunek.\n8. Na znaku R-4b w dolnej jego części umieszcza się symbol, numer lub barwne oznaczenie charakteryzujące szlak rowerowy. Umieszczona pod znakiem R-4b tabliczka informuje o utrudnieniu występującym na szlaku rowerowym.\nDodatkowe znaki dla kierujących pojazdami wojskowymi",
       "citation": "§ 83 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2885,7 +2885,7 @@
       "kind": "par",
       "number": "84",
       "paragraph": "1",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znakami dla kierujących pojazdami wojskowymi są:\n1) znak W-1 „klasa obciążenia mostu o ruchu jednokierunkowym”;\n2) znak W-2 „klasa obciążenia mostu o ruchu dwukierunkowym”;\n3) znak W-3 „klasa obciążenia mostu o ruchu jednokierunkowym dla pojazdów kołowych i gąsienicowych”;\n4) znak W-4 „klasa obciążenia mostu o ruchu dwukierunkowym dla pojazdów kołowych”;\n5) znak W-5 „klasa obciążenia mostu o ruchu dwukierunkowym dla pojazdów gąsienicowych”;\n6) znak W-6 „szerokość mostu lub środka przeprawowego”;\n7) znak W-7 „wysokość skrajni pionowej na moście lub w tunelu”.",
       "citation": "§ 84 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -2895,7 +2895,7 @@
       "kind": "par",
       "number": "84",
       "paragraph": "2",
-      "chapter": "Rozdział 3 Dodatkowe znaki pionowe",
+      "chapter": "Rozdział 3 Dodatkowe znaki pionowe Dodatkowe znaki przed przejazdami kolejowymi",
       "text": "Znaczenie znaków, o których mowa w ust. 1, określają odrębne przepisy.",
       "citation": "§ 84 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3261,7 +3261,7 @@
       "kind": "par",
       "number": "94",
       "chapter": "Rozdział 4 Znaki drogowe poziome",
-      "text": "Przepisy § 85–87, 89 i 90 stosuje się odpowiednio do kolumn pieszych, jeźdźców i poganiaczy.\nSygnały świetlne dla kierujących i pieszych",
+      "text": "Przepisy § 85–87, 89 i 90 stosuje się odpowiednio do kolumn pieszych, jeźdźców i poganiaczy.",
       "citation": "§ 94 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
     {
@@ -3270,7 +3270,7 @@
       "kind": "par",
       "number": "95",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator S-1 oznaczają:\n1) sygnał zielony – zezwolenie na wjazd za sygnalizator;\nDziennik Ustaw – 25 – Poz. 2310\n2) sygnał żółty – zakaz wjazdu za sygnalizator, chyba że w chwili zapalenia tego sygnału pojazd znajduje się tak blisko\nsygnalizatora, że nie może być zatrzymany przed nim bez gwałtownego hamowania; sygnał ten oznacza jednocześnie,\nże za chwilę zapali się sygnał czerwony;\n3) sygnał czerwony – zakaz wjazdu za sygnalizator;\n4) sygnały czerwony i żółty, nadawane jednocześnie – zakaz wjazdu za sygnalizator; sygnały te oznaczają także, że za\nchwilę zapali się sygnał zielony.",
       "citation": "§ 95 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3280,7 +3280,7 @@
       "kind": "par",
       "number": "95",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał zielony nie zezwala na wjazd za sygnalizator, jeżeli:\n1) ruch pojazdu utrudniłby opuszczenie jezdni pieszym lub rowerzystom;\n2) ze względu na warunki ruchu na skrzyżowaniu lub za nim opuszczenie skrzyżowania nie byłoby możliwe przed zakończeniem nadawania sygnału zielonego.",
       "citation": "§ 95 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3290,7 +3290,7 @@
       "kind": "par",
       "number": "95",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnalizator używany poza skrzyżowaniem do kierowania ruchem na zwężonym odcinku drogi może nadawać sygnały o dwóch barwach – zielonej i czerwonej.",
       "citation": "§ 95 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3300,7 +3300,7 @@
       "kind": "par",
       "number": "95",
       "paragraph": "4",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Kierujący pojazdem szynowym skręcający na skrzyżowaniu o ruchu kierowanym sygnałami świetlnymi może je\nopuścić, z zastrzeżeniem ust. 1 pkt 2–4, pod warunkiem ustąpienia pierwszeństwa uczestnikom ruchu poruszającym się na\nwprost. Przepisu nie stosuje się na skrzyżowaniu o ruchu okrężnym oznaczonym znakami C-12.",
       "citation": "§ 95 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3310,7 +3310,7 @@
       "kind": "par",
       "number": "95a",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator S-1a dotyczą kierujących rowerem, znajdujących się na części\ndrogi przeznaczonej tylko do ruchu rowerów lub wjeżdżających na tę część drogi.",
       "citation": "§ 95a ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3320,7 +3320,7 @@
       "kind": "par",
       "number": "95a",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepisy § 95 ust. 1 i 2 stosuje się odpowiednio do sygnałów nadawanych przez sygnalizator S-1a.",
       "citation": "§ 95a ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3330,7 +3330,7 @@
       "kind": "par",
       "number": "96",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Nadawany przez sygnalizator S-2 sygnał czerwony wraz z sygnałem w kształcie zielonej strzałki oznacza, że\ndozwolone jest skręcanie w kierunku wskazanym strzałką w najbliższą jezdnię na skrzyżowaniu, z zastrzeżeniem ust. 3.",
       "citation": "§ 96 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3340,7 +3340,7 @@
       "kind": "par",
       "number": "96",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał w kształcie zielonej strzałki, nadawany przez sygnalizator S-2, zezwalający na skręcanie w lewo, zezwala\nrównież na zawracanie z lewego skrajnego pasa ruchu, chyba że jest to zabronione znakiem B-23.",
       "citation": "§ 96 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3350,7 +3350,7 @@
       "kind": "par",
       "number": "96",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Skręcanie lub zawracanie, o których mowa w ust. 1 i 2, jest dozwolone pod warunkiem, że kierujący zatrzyma się\nprzed sygnalizatorem i nie spowoduje utrudnienia ruchu innym jego uczestnikom.",
       "citation": "§ 96 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3360,7 +3360,7 @@
       "kind": "par",
       "number": "97",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator kierunkowy S-3 dotyczą kierujących jadących w kierunkach\nwskazanych strzałką (strzałkami).",
       "citation": "§ 97 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3370,7 +3370,7 @@
       "kind": "par",
       "number": "97",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepisy § 95 ust. 1 i 2 stosuje się odpowiednio do sygnałów nadawanych przez sygnalizator kierunkowy S-3.",
       "citation": "§ 97 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3380,7 +3380,7 @@
       "kind": "par",
       "number": "97",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał zielony nadawany przez sygnalizator kierunkowy S-3 oznacza, że podczas jazdy we wskazanym kierunku nie\nwystępuje kolizja z innymi uczestnikami ruchu.",
       "citation": "§ 97 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3390,7 +3390,7 @@
       "kind": "par",
       "number": "97",
       "paragraph": "4",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnalizatory kierunkowe S-3 nadające sygnały przeznaczone tylko dla pojazdów skręcających w lewo mogą nie być\numieszczone po prawej stronie drogi.",
       "citation": "§ 97 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3400,7 +3400,7 @@
       "kind": "par",
       "number": "97a",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator S-3a dotyczą kierujących rowerem, znajdujących się na części\ndrogi przeznaczonej tylko do ruchu rowerów lub wjeżdżających na tę część drogi, jadących w kierunkach wskazanych\nstrzałką (strzałkami).",
       "citation": "§ 97a ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3410,7 +3410,7 @@
       "kind": "par",
       "number": "97a",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepisy § 95 ust. 1 i 2 oraz § 97 ust. 1, 3 i 4 stosuje się odpowiednio do sygnałów nadawanych przez sygnalizator\nkierunkowy S-3a.",
       "citation": "§ 97a ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3420,7 +3420,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator S-4 oznaczają:\n1) sygnał zielony – zezwolenie na wjazd na pas ruchu, nad którym sygnalizator jest umieszczony;\n2) sygnał czerwony – zakaz wjazdu na pas ruchu, nad którym sygnalizator jest umieszczony.",
       "citation": "§ 98 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3430,7 +3430,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne dla pieszych nadawane przez sygnalizator S-5 oznaczają:\n1) sygnał zielony – zezwolenie na wejście na przejście dla pieszych, przy czym sygnał zielony migający oznacza, że za\nchwilę zapali się sygnał czerwony i pieszy jest obowiązany jak najszybciej opuścić przejście;\n2) sygnał czerwony – zakaz wejścia na przejście.\nDziennik Ustaw – 26 – Poz. 2310",
       "citation": "§ 98 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3440,7 +3440,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne dla rowerzystów nadawane przez sygnalizator S-6 oznaczają:\n1) sygnał zielony – zezwolenie na wjazd na przejazd dla rowerzystów, przy czym sygnał zielony migający oznacza, że za\nchwilę zapali się sygnał czerwony i rowerzysta jest obowiązany jak najszybciej opuścić przejazd;\n2) sygnał czerwony – zakaz wjazdu na przejazd.",
       "citation": "§ 98 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3450,7 +3450,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "4",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał świetlny stały lub migający, nadawany przez sygnalizator S-7, oznacza nakaz opuszczenia pasa ruchu, nad\nktórym sygnalizator jest umieszczony, i wjazdu na część jezdni znajdującą się po stronie wskazanej strzałką.",
       "citation": "§ 98 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3460,7 +3460,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "5",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał czerwony migający lub dwa na przemian migające sygnały czerwone oznaczają zakaz wjazdu za sygnalizator\nlub inne urządzenie nadające te sygnały.",
       "citation": "§ 98 ust. 5 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3470,7 +3470,7 @@
       "kind": "par",
       "number": "98",
       "paragraph": "6",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Migający lub stały sygnał żółty umieszczony na przeszkodzie albo migający sygnał żółty nadawany przez sygnalizator\nostrzegają o występującym niebezpieczeństwie lub utrudnieniu ruchu oraz nakazują zachowanie szczególnej ostrożności.",
       "citation": "§ 98 ust. 6 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3480,7 +3480,7 @@
       "kind": "par",
       "number": "99",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Zatrzymanie pojazdu wynikające z nadawanego sygnału powinno nastąpić przed linią zatrzymania, a w razie jej\nbraku – przed sygnalizatorem.",
       "citation": "§ 99 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3490,7 +3490,7 @@
       "kind": "par",
       "number": "99",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Jeżeli sygnalizator jest umieszczony nad jezdnią, to zatrzymanie pojazdu wynikające z nadawanego sygnału powinno\nnastąpić przed linią zatrzymania, a w razie jej braku – przed jezdnią, nad którą sygnalizator został umieszczony.",
       "citation": "§ 99 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3499,7 +3499,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "100",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne, o których mowa w § 95–97 i § 98 ust. 1, 4 i 5, dotyczą także kolumn pieszych, jeźdźców i poganiaczy.",
       "citation": "§ 100 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3508,7 +3508,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "101",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał świetlny w postaci białych cyfr na tablicy lub sygnalizatorze oznacza wjazd na odcinek jezdni, na którym\nzaleca się jazdę z prędkością wyrażoną w kilometrach na godzinę.\nSygnały świetlne dla kierujących pojazdami wykonującymi odpłatny przewóz osób\nna regularnych liniach",
       "citation": "§ 101 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3518,7 +3518,7 @@
       "kind": "par",
       "number": "102",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne dla kierujących autobusami oraz innymi pojazdami wykonującymi odpłatny przewóz osób na\nregularnych liniach, poruszającymi się po wydzielonych dla nich pasach ruchu, są barwy białej.",
       "citation": "§ 102 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3528,7 +3528,7 @@
       "kind": "par",
       "number": "102",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne, o których mowa w ust. 1, nadawane przez sygnalizator SB oznaczają:\n1) sygnał w kształcie kreski pionowej – zezwolenie na wjazd za sygnalizator;\n2) sygnał w kształcie dwóch kropek – zakaz wjazdu za sygnalizator; zakaz nie dotyczy kierujących pojazdami, które\nw chwili zapalenia się tego sygnału znajdują się tak blisko sygnalizatora, że nie mogą być zatrzymane przed nim bez\ngwałtownego hamowania; sygnał ten oznacza jednocześnie, że za chwilę zapali się sygnał w kształcie kreski poziomej;\n3) sygnał w kształcie kreski poziomej – zakaz wjazdu za sygnalizator; takie samo znaczenie mają wyświetlane jednocześnie sygnały w kształcie kreski poziomej i dwóch kropek oznaczające także, że za chwilę zapali się sygnał w kształcie kreski pionowej.",
       "citation": "§ 102 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3538,7 +3538,7 @@
       "kind": "par",
       "number": "102",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał w kształcie kreski pionowej nie zezwala na wjazd za sygnalizator, jeżeli:\n1) ruch pojazdu utrudniłby opuszczenie jezdni pieszym lub rowerzystom;\n2) ze względu na warunki ruchu na skrzyżowaniu lub za nim opuszczenie skrzyżowania nie byłoby możliwe przed zakończeniem nadawania sygnału zezwalającego na wjazd za sygnalizator.",
       "citation": "§ 102 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3548,7 +3548,7 @@
       "kind": "par",
       "number": "102",
       "paragraph": "4",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepis § 99 stosuje się odpowiednio.",
       "citation": "§ 102 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3557,7 +3557,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "103",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne dla kierujących tramwajami są barwy białej.",
       "citation": "§ 103 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3567,7 +3567,7 @@
       "kind": "par",
       "number": "104",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne dla kierujących tramwajami nadawane przez sygnalizator ST oznaczają:\n1) sygnał w kształcie kreski pionowej – zezwolenie na wjazd za sygnalizator;\n2) sygnał w kształcie kreski pionowej migający – zakaz wjazdu za sygnalizator; zakaz nie dotyczy kierujących tramwajami, które w chwili zapalenia się tego sygnału znajdują się tak blisko sygnalizatora, że nie mogą być zatrzymane\nprzed nim bez gwałtownego hamowania; sygnał ten oznacza jednocześnie, że za chwilę zapali się sygnał w kształcie\nkreski poziomej;\n3) sygnał w kształcie kreski poziomej – zakaz wjazdu za sygnalizator.\nDziennik Ustaw – 27 – Poz. 2310",
       "citation": "§ 104 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3577,7 +3577,7 @@
       "kind": "par",
       "number": "104",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnał w kształcie kreski pionowej nie zezwala na wjazd za sygnalizator, jeżeli:\n1) ruch tramwaju utrudniłby opuszczenie jezdni pieszym lub rowerzystom;\n2) ze względu na warunki ruchu na skrzyżowaniu lub za nim opuszczenie skrzyżowania nie byłoby możliwe przed zakończeniem nadawania sygnału zezwalającego na wjazd za sygnalizator.",
       "citation": "§ 104 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3586,7 +3586,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "105",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały świetlne nadawane przez sygnalizator SB, o którym mowa w § 102 ust. 2 i 3, bez tabliczki z napisem\nBUS, dotyczą kierujących tramwajami.",
       "citation": "§ 105 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3596,7 +3596,7 @@
       "kind": "par",
       "number": "106",
       "paragraph": "1",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały nadawane przez sygnalizatory kierunkowe STK dotyczą tramwajów jadących w kierunkach wskazanych przez strzałki umieszczone na tabliczce nad sygnalizatorem; przepis § 104 ust. 1 pkt 1 i 3 stosuje się odpowiednio.",
       "citation": "§ 106 ust. 1 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3606,7 +3606,7 @@
       "kind": "par",
       "number": "106",
       "paragraph": "2",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Sygnały kierunkowe dla kierujących tramwajami nadawane przez sygnalizator STT oznaczają:\n1) STT-1 – zakaz wjazdu za sygnalizator;\n2) STT-2 – zezwolenie na jazdę we wskazanym kierunku (kierunkach); kierunki są oznaczone kropkami wyświetlanymi\nw górnej części sygnalizatora wraz z wyświetlaną kropką w górnej jego części; lewa górna kropka oznacza kierunek\nw lewo, środkowa górna kropka kierunek na wprost, a prawa górna kropka – w prawo.",
       "citation": "§ 106 ust. 2 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3616,7 +3616,7 @@
       "kind": "par",
       "number": "106",
       "paragraph": "3",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Nadawany przez sygnalizatory kierunkowe STK i STT sygnał zezwalający na wjazd oznacza, że przejazd nie ma\nkolizji z innymi kierunkami ruchu.",
       "citation": "§ 106 ust. 3 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3626,7 +3626,7 @@
       "kind": "par",
       "number": "106",
       "paragraph": "4",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepisy § 104 ust. 2 stosuje się do sygnałów nadawanych przez sygnalizatory kierunkowe STK i STT.",
       "citation": "§ 106 ust. 4 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },
@@ -3635,7 +3635,7 @@
       "sourceId": "znaki",
       "kind": "par",
       "number": "107",
-      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze",
+      "chapter": "Rozdział 5 Sygnały świetlne nadawane przez urządzenia umieszczone na drodze Sygnały świetlne dla kierujących i pieszych",
       "text": "Przepis § 95 ust. 4 i § 99 stosuje się odpowiednio do sygnałów świetlnych dla kierujących tramwajami.",
       "citation": "§ 107 rozporządzenia w sprawie znaków i sygnałów drogowych"
     },

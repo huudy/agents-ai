@@ -1,8 +1,8 @@
 #!/usr/bin/env bun
 /**
  * legal-kb CLI
- *   bun run packages/legal-kb/src/cli.ts sync [--only ukp,prd] [--data dir]
- *   bun run packages/legal-kb/src/cli.ts search "<question>" [--limit 5]
+ *   bun run packages/legal-kb/src/cli.ts sync [--pack driving,tax] [--only ukp,pit] [--data dir]
+ *   bun run packages/legal-kb/src/cli.ts search "<question>" [--pack tax] [--limit 5]
  *   bun run packages/legal-kb/src/cli.ts verify claims.json --out verdicts.json
  *
  * `sync` exits 0 and prints a changelog line per act; GitHub Actions turns changes into a PR.
@@ -10,8 +10,14 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { EliClient } from './eli.js'
-import { DRIVING_SOURCES } from './sources.js'
-import { DEFAULT_DATA_DIR, loadKnowledgeBase, readActIndex, writeActIndex } from './store.js'
+import { PACKS } from './packs/index.js'
+import {
+  DEFAULT_DATA_DIR,
+  loadKnowledgeBase,
+  packDir,
+  readActIndex,
+  writeActIndex,
+} from './store.js'
 import { buildActIndex, diffIndex } from './sync.js'
 import { type CitationClaim, verifyCitations } from './verify.js'
 
@@ -20,19 +26,30 @@ function flag(name: string): string | undefined {
   return i >= 0 ? process.argv[i + 1] : undefined
 }
 
+function selectedPacks() {
+  const ids = flag('pack')?.split(',')
+  const unknown = ids?.filter((id) => !PACKS.some((p) => p.id === id)) ?? []
+  if (unknown.length > 0) throw new Error(`Unknown pack(s): ${unknown.join(', ')}`)
+  return PACKS.filter((p) => !ids || ids.includes(p.id))
+}
+
 async function sync(dataDir: string): Promise<void> {
   const only = flag('only')?.split(',')
-  const sources = DRIVING_SOURCES.filter((s) => !only || only.includes(s.id))
+  const packs = selectedPacks()
+  const targets = packs.flatMap((pack) =>
+    pack.sources.filter((s) => !only || only.includes(s.id)).map((source) => ({ pack, source })),
+  )
   const client = new EliClient()
   const changes: string[] = []
   let failures = 0
 
-  for (const source of sources) {
+  for (const { pack, source } of targets) {
+    const dir = packDir(dataDir, pack.id)
     try {
       const next = await buildActIndex(client, source)
-      const change = diffIndex(readActIndex(dataDir, source.id), next)
+      const change = diffIndex(readActIndex(dir, source.id), next)
       // Rewrite only on a real change so unchanged syncs produce an empty git diff.
-      if (change.kind !== 'unchanged') writeActIndex(dataDir, next)
+      if (change.kind !== 'unchanged') writeActIndex(dir, next)
       console.log(
         `${change.summary} [${next.chunks.length} chunks, ${next.pendingAmendments.length} pending amendments]`,
       )
@@ -63,7 +80,7 @@ async function sync(dataDir: string): Promise<void> {
 function search(dataDir: string): void {
   const query = process.argv[3]
   if (!query) throw new Error('Usage: cli.ts search "<question>"')
-  const { index, acts } = loadKnowledgeBase(dataDir)
+  const { index, acts } = loadKnowledgeBase(dataDir, { packs: selectedPacks().map((p) => p.id) })
   const limit = Number(flag('limit') ?? 5)
   for (const hit of index.search(query, { limit })) {
     const act = acts.find((a) => a.act.sourceId === hit.chunk.sourceId)
@@ -84,8 +101,8 @@ function verify(dataDir: string): void {
   const out = flag('out')
   if (!input || !out) throw new Error('Usage: cli.ts verify <claims.json> --out <verdicts.json>')
   const claims = JSON.parse(fs.readFileSync(input, 'utf8')) as CitationClaim[]
-  const { index } = loadKnowledgeBase(dataDir)
-  const verdicts = claims.flatMap((claim) => verifyCitations(index, DRIVING_SOURCES, claim))
+  const { index, sources } = loadKnowledgeBase(dataDir, { packs: selectedPacks().map((p) => p.id) })
+  const verdicts = claims.flatMap((claim) => verifyCitations(index, sources, claim))
   fs.writeFileSync(out, `${JSON.stringify(verdicts, null, 1)}\n`)
 
   const counts = new Map<string, number>()
@@ -102,7 +119,7 @@ else if (command === 'search') search(dataDir)
 else if (command === 'verify') verify(dataDir)
 else {
   console.error(
-    'Usage: cli.ts sync [--only ids] | search "<question>" | verify <claims.json> --out <file>',
+    'Usage: cli.ts sync [--pack ids] [--only ids] | search "<question>" [--pack ids] | verify <claims.json> --out <file>',
   )
   process.exitCode = 2
 }

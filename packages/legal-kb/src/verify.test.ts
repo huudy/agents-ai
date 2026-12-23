@@ -1,7 +1,14 @@
 import { describe, expect, test } from 'bun:test'
+import { sourcesOf } from './packs/index.js'
 import { LegalSearchIndex } from './search.js'
 import type { LegalChunk, LegalSource } from './types.js'
-import { missingNumbers, parseBases, quoteSimilarity, verifyCitations } from './verify.js'
+import {
+  missingNumbers,
+  parseBases,
+  quoteSimilarity,
+  resolveSourceId,
+  verifyCitations,
+} from './verify.js'
 
 const sources: LegalSource[] = [
   {
@@ -10,6 +17,7 @@ const sources: LegalSource[] = [
     title: 'u',
     citeName: 'ustawy o kierujących pojazdami',
     unit: 'art',
+    aliases: [/kieruj[aą]c\w* pojazdami/i],
   },
   {
     id: 'prd',
@@ -17,6 +25,7 @@ const sources: LegalSource[] = [
     title: 'p',
     citeName: 'ustawy – Prawo o ruchu drogowym',
     unit: 'art',
+    aliases: [/ruchu drogowym/i],
   },
   {
     id: 'egzaminowanie',
@@ -24,6 +33,7 @@ const sources: LegalSource[] = [
     title: 'e',
     citeName: 'rozporządzenia w sprawie egzaminowania',
     unit: 'par',
+    aliases: [/egzaminowani/i],
   },
 ]
 
@@ -165,6 +175,27 @@ describe('verifyCitations', () => {
     )
     expect(verify('Podstawa prawna : Art. 162. Kodeks karny')[0]?.status).toBe('unsupported-act')
     expect(verify('Źródło: raport policji')[0]?.status).toBe('unparsed')
+  })
+})
+
+describe('resolveSourceId and code paragraphs', () => {
+  test('resolves act names through real pack aliases, preferring the most specific match', () => {
+    const all = sourcesOf()
+    expect(resolveSourceId('Ustawa prawo o ruchu drogowym', all)).toBe('prd')
+    expect(resolveSourceId('Rozporządzenie w sprawie znaków i sygnałów drogowych', all)).toBe(
+      'znaki',
+    )
+    expect(resolveSourceId('ustawa o podatku dochodowym od osób fizycznych', all)).toBe('pit')
+    expect(resolveSourceId('Ordynacja podatkowa', all)).toBe('op')
+    expect(resolveSourceId('Kodeks karny', all)).toBeUndefined()
+  })
+
+  test('parses a code citation with a § paragraph', () => {
+    expect(parseBases('Podstawa prawna : Art. 70. § 1. Ordynacja podatkowa')[0]).toMatchObject({
+      number: '70',
+      paragraph: '1',
+      actHint: 'Ordynacja podatkowa',
+    })
   })
 })
 

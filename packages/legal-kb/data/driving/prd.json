@@ -8,7 +8,7 @@
     "textKind": "consolidated",
     "legalStateDate": "2024-06-20",
     "sourceUrl": "https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf",
-    "fetchedAt": "2026-12-21T09:04:31.976Z"
+    "fetchedAt": "2026-12-23T07:52:51.068Z"
   },
   "pendingAmendments": [
     {
@@ -1965,22 +1965,12 @@
       "citation": "art. 32 ust. 6a ustawy – Prawo o ruchu drogowym"
     },
     {
-      "id": "prd-art-32-ust7",
-      "sourceId": "prd",
-      "kind": "art",
-      "number": "32",
-      "paragraph": "7",
-      "chapter": "Oddział 10 Ruch pojazdów w kolumnie",
-      "text": "(uchylony)\nmotorowerów oraz pojazdów zaprzęgowych",
-      "citation": "art. 32 ust. 7 ustawy – Prawo o ruchu drogowym"
-    },
-    {
       "id": "prd-art-33-ust1",
       "sourceId": "prd",
       "kind": "art",
       "number": "33",
       "paragraph": "1",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący rowerem lub hulajnogą elektryczną jest obowiązany korzystać z drogi dla rowerów, drogi dla\npieszych i rowerów lub pasa ruchu dla rowerów, jeżeli są one wyznaczone dla kierunku, w którym się porusza lub zamierza\nskręcić. Kierujący rowerem lub hulajnogą elektryczną, korzystając z drogi dla pieszych i rowerów, jest obowiązany zachować szczególną ostrożność i ustępować pierwszeństwa pieszemu.",
       "citation": "art. 33 ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -1990,7 +1980,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "1a",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący rowerem lub hulajnogą elektryczną może zatrzymać się w śluzie dla rowerów obok innych kierujących\ntymi pojazdami. Jest obowiązany opuścić ją, kiedy zaistnieje możliwość kontynuowania jazdy w zamierzonym kierunku\ni zająć miejsce na jezdni zgodnie z odpowiednio art. 33 ust. 1 lub art. 16 ust. 4 i 5.",
       "citation": "art. 33 ust. 1a ustawy – Prawo o ruchu drogowym"
     },
@@ -2000,7 +1990,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "2",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Dziecko w wieku do 7 lat może być przewożone na rowerze, pod warunkiem że jest ono umieszczone na dodatkowym siodełku zapewniającym bezpieczną jazdę.",
       "citation": "art. 33 ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -2010,7 +2000,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "3",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierującemu rowerem, hulajnogą elektryczną lub motorowerem zabrania się:\n1) jazdy po jezdni obok innego uczestnika ruchu, z zastrzeżeniem ust. 3a;\n2) jazdy bez trzymania co najmniej jednej ręki na kierownicy oraz nóg na pedałach lub podnóżkach;\n3) czepiania się pojazdów.",
       "citation": "art. 33 ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -2020,7 +2010,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "3a",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Dopuszcza się wyjątkowo jazdę po jezdni kierującego rowerem obok innego roweru lub motoroweru, jeżeli nie\nutrudnia to poruszania się innym uczestnikom ruchu albo w inny sposób nie zagraża bezpieczeństwu ruchu drogowego.",
       "citation": "art. 33 ust. 3a ustawy – Prawo o ruchu drogowym"
     },
@@ -2030,7 +2020,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "5",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Korzystanie z drogi dla pieszych przez kierującego rowerem jest dozwolone wyjątkowo, gdy:\n1) opiekuje się on osobą w wieku do lat 10 kierującą rowerem;\n2) szerokość chodnika wzdłuż drogi, po której ruch pojazdów jest dozwolony z prędkością większą niż 50 km/h, wynosi\nco najmniej 2 m i brakuje drogi dla rowerów, drogi dla pieszych i rowerów lub pasa ruchu dla rowerów;\n3) warunki pogodowe zagrażają bezpieczeństwu rowerzysty na jezdni (śnieg, silny wiatr, ulewa, gołoledź, gęsta mgła),\nz zastrzeżeniem ust. 6.",
       "citation": "art. 33 ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -2040,7 +2030,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "6",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący rowerem, korzystając z drogi dla pieszych, jest obowiązany jechać z prędkością zbliżoną do prędkości\npieszego, zachować szczególną ostrożność, ustępować pierwszeństwa pieszemu oraz nie utrudniać jego ruchu.",
       "citation": "art. 33 ust. 6 ustawy – Prawo o ruchu drogowym"
     },
@@ -2050,7 +2040,7 @@
       "kind": "art",
       "number": "33",
       "paragraph": "7",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący rowerem może jechać lewą stroną jezdni na zasadach określonych dla ruchu pieszych w przepisach\nart. 11 ust. 1–3, jeżeli opiekuje się on osobą kierującą rowerem w wieku do lat 10.",
       "citation": "art. 33 ust. 7 ustawy – Prawo o ruchu drogowym"
     },
@@ -2060,7 +2050,7 @@
       "kind": "art",
       "number": "33a",
       "paragraph": "1",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący hulajnogą elektryczną jest obowiązany korzystać z jezdni, po której ruch pojazdów jest dozwolony z prędkością nie większą niż 30 km/h, w przypadku gdy brakuje drogi dla rowerów, drogi dla pieszych i rowerów oraz\npasa ruchu dla rowerów.",
       "citation": "art. 33a ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -2070,7 +2060,7 @@
       "kind": "art",
       "number": "33a",
       "paragraph": "2",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Korzystanie z drogi dla pieszych przez kierującego hulajnogą elektryczną jest dozwolone wyjątkowo, gdy droga dla\npieszych jest usytuowana wzdłuż jezdni, po której ruch pojazdów jest dozwolony z prędkością większą niż 30 km/h, i brakuje\ndrogi dla rowerów, drogi dla pieszych i rowerów oraz pasa ruchu dla rowerów.",
       "citation": "art. 33a ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -2080,7 +2070,7 @@
       "kind": "art",
       "number": "33a",
       "paragraph": "3",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierującemu hulajnogą elektryczną zabrania się:\n1) ciągnięcia lub holowania innego pojazdu;\n2) przewożenia innej osoby, zwierzęcia lub ładunku;\n3) jazdy po jezdni, z wyjątkiem korzystania z:\na) pasa ruchu dla rowerów,\nb) przejazdu dla rowerów,\nc) jezdni, po której ruch pojazdów jest dozwolony z prędkością nie większą niż 30 km/h, w przypadku gdy brakuje\ndrogi dla rowerów, drogi dla pieszych i rowerów oraz pasa ruchu dla rowerów.",
       "citation": "art. 33a ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -2090,7 +2080,7 @@
       "kind": "art",
       "number": "33b",
       "paragraph": "1",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący urządzeniem transportu osobistego jest obowiązany korzystać z drogi dla rowerów lub drogi dla\npieszych i rowerów, jeżeli jest ona wyznaczona dla kierunku, w którym się porusza lub zamierza skręcić. Kierujący urządzeniem transportu osobistego, korzystając z drogi dla pieszych i rowerów, jest obowiązany zachować szczególną ostrożność i ustępować pierwszeństwa pieszemu.",
       "citation": "art. 33b ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -2100,7 +2090,7 @@
       "kind": "art",
       "number": "33b",
       "paragraph": "2",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Korzystanie z drogi dla pieszych przez kierującego urządzeniem transportu osobistego jest dozwolone wyjątkowo,\ngdy brakuje drogi dla rowerów oraz drogi dla pieszych i rowerów.",
       "citation": "art. 33b ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -2110,7 +2100,7 @@
       "kind": "art",
       "number": "33b",
       "paragraph": "3",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierującemu urządzeniem transportu osobistego zabrania się:\n1) ciągnięcia lub holowania innego pojazdu;\n2) przewożenia innej osoby, zwierzęcia lub ładunku;\n3) czepiania się pojazdów;\n4) jazdy po jezdni, z wyjątkiem korzystania z przejazdu dla rowerów.",
       "citation": "art. 33b ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -2119,7 +2109,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "33c",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący hulajnogą elektryczną lub urządzeniem transportu osobistego, korzystając z drogi dla pieszych,\njest obowiązany jechać z prędkością zbliżoną do prędkości pieszego, zachować szczególną ostrożność, ustępować pierwszeństwa pieszemu oraz nie utrudniać jego ruchu.",
       "citation": "art. 33c ustawy – Prawo o ruchu drogowym"
     },
@@ -2129,7 +2119,7 @@
       "kind": "art",
       "number": "33d",
       "paragraph": "1",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Zabrania się dopuszczania dziecka w wieku do 10 lat do kierowania hulajnogą elektryczną lub urządzeniem transportu osobistego na drodze.",
       "citation": "art. 33d ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -2139,7 +2129,7 @@
       "kind": "art",
       "number": "33d",
       "paragraph": "2",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "W strefie zamieszkania dopuszcza się kierowanie hulajnogą elektryczną lub urządzeniem transportu osobistego\nprzez dziecko w wieku do 10 lat wyłącznie pod opieką osoby dorosłej.",
       "citation": "art. 33d ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -2149,7 +2139,7 @@
       "kind": "art",
       "number": "34",
       "paragraph": "1",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Do zaprzęgu może być używane tylko zwierzę niepłochliwe, odpowiednio sprawne fizycznie i dające sobą\nkierować.",
       "citation": "art. 34 ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -2159,7 +2149,7 @@
       "kind": "art",
       "number": "34",
       "paragraph": "2",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący pojazdem zaprzęgowym jest obowiązany utrzymywać pojazd i zaprzęg w takim stanie, aby mógł nad nimi\npanować.",
       "citation": "art. 34 ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -2169,7 +2159,7 @@
       "kind": "art",
       "number": "34",
       "paragraph": "3",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Bezpośrednio jeden za drugim może jechać nie więcej niż 5 pojazdów zaprzęgowych. Odległość między piątym\npojazdem a następnym nie może być mniejsza niż 200 m.",
       "citation": "art. 34 ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -2179,7 +2169,7 @@
       "kind": "art",
       "number": "34",
       "paragraph": "4",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierujący pojazdem zaprzęgowym przy wjeżdżaniu na drogę o nawierzchni twardej w miejscu, gdzie nie ma dostatecznej widoczności drogi, jest obowiązany prowadzić zwierzę za uzdę.",
       "citation": "art. 34 ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -2189,7 +2179,7 @@
       "kind": "art",
       "number": "34",
       "paragraph": "5",
-      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego,",
+      "chapter": "Oddział 11 Przepisy dodatkowe o ruchu rowerów, hulajnóg elektrycznych, urządzeń transportu osobistego, motorowerów oraz pojazdów zaprzęgowych",
       "text": "Kierującemu pojazdem zaprzęgowym zabrania się:\n1) przeciążania zwierzęcia;\n2) jazdy obok innego uczestnika ruchu na jezdni;\n3) pozostawiania pojazdu niezabezpieczonego przed ruszeniem;\n4) jazdy pojazdem na płozach bez dzwonków lub grzechotek.",
       "citation": "art. 34 ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -11889,21 +11879,12 @@
       "citation": "art. 139 ust. 5 ustawy – Prawo o ruchu drogowym"
     },
     {
-      "id": "prd-art-140a",
-      "sourceId": "prd",
-      "kind": "art",
-      "number": "140a",
-      "chapter": "Rozdział 3 Zatrzymywanie praw jazdy i pozwoleń oraz cofanie i przywracanie uprawnień do kierowania pojazdami",
-      "text": "(uchylony)\nokreślonymi w zezwoleniu",
-      "citation": "art. 140a ustawy – Prawo o ruchu drogowym"
-    },
-    {
       "id": "prd-art-140aa-ust1",
       "sourceId": "prd",
       "kind": "art",
       "number": "140aa",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Za przejazd po drogach publicznych pojazdów nienormatywnych bez zezwolenia, o którym mowa\nw art. 64 ust. 1 pkt 1, lub niezgodnie z warunkami określonymi dla tego zezwolenia nakłada się karę pieniężną, w drodze\ndecyzji administracyjnej.",
       "citation": "art. 140aa ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -11913,7 +11894,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "1a",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku braku:\n1) wymaganej liczby pojazdów wykonujących pilotowanie,\n2) wymaganego wyposażenia lub oznakowania pojazdu wykonującego pilotowanie,\n3) wymaganego szkolenia, o którym mowa w art. 6 ust. 3a, przez pilota\n– nakłada się karę pieniężną, w drodze decyzji administracyjnej.",
       "citation": "art. 140aa ust. 1a ustawy – Prawo o ruchu drogowym"
     },
@@ -11923,7 +11904,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Decyzję administracyjną o nałożeniu kary pieniężnej, o której mowa w ust. 1 i 1a, wydaje właściwy ze względu na\nmiejsce przeprowadzanej kontroli organ Policji, Inspekcji Transportu Drogowego, Straży Granicznej, naczelnik urzędu\ncelno-skarbowego lub zarządca drogi.",
       "citation": "art. 140aa ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -11933,7 +11914,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Karę pieniężną, o której mowa w ust. 1, nakłada się na:\n1) podmiot wykonujący przejazd;\n2) podmiot wykonujący czynności ładunkowe, jeżeli wykonał te czynności w sposób powodujący przekroczenie któregokolwiek z wymiarów, nacisków osi lub masy całkowitej pojazdu lub zespołu pojazdów, w stosunku do wartości dopuszczalnych lub wartości określonych w zezwoleniu, o którym mowa w art. 64 ust. 1 pkt 1, jeżeli okoliczności lub\ndowody wskazują, że podmiot ten miał wpływ lub godził się na powstanie naruszenia określonego w ust. 1;\n3) podmiot wykonujący inne niż wymienione w pkt 2 czynności związane z przejazdem pojazdu nienormatywnego,\nw szczególności na organizatora transportu, nadawcę, odbiorcę lub spedytora, jeżeli okoliczności lub dowody wskazują, że podmiot ten miał wpływ lub godził się na powstanie naruszenia określonego w ust. 1.",
       "citation": "art. 140aa ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -11943,7 +11924,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "3a",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Karę pieniężną, o której mowa w ust. 1a, nakłada się na:\n1) podmiot wykonujący przejazd – w przypadku, o którym mowa w ust. 1a pkt 1;\n2) podmiot wykonujący pilotowanie – w przypadku, o którym mowa w ust. 1a pkt 2 i 3.",
       "citation": "art. 140aa ust. 3a ustawy – Prawo o ruchu drogowym"
     },
@@ -11953,7 +11934,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "3b",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kary, o której mowa w ust. 1, za przejazd pojazdu nienormatywnego bez zezwolenia kategorii V albo z przekroczonymi parametrami technicznymi pojazdu wskazanymi w tym zezwoleniu, w zakresie dopuszczalnego nacisku pojedynczej osi napędowej nie nakłada się, w przypadku gdy kontrolujący stwierdził jednoczesne naruszenie zakazu, o którym mowa\nw art. 41 ust. 2 albo art. 41a ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych, albo przekroczenie dopuszczalnego\nnacisku pojedynczej osi napędowej, o którym mowa w art. 41b ust. 1 albo 3 tej ustawy.",
       "citation": "art. 140aa ust. 3b ustawy – Prawo o ruchu drogowym"
     },
@@ -11963,7 +11944,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Nie wszczyna się postępowania w sprawie nałożenia kary pieniężnej, o której mowa w ust. 1 i ust. 1a pkt 1, wobec\npodmiotu wykonującego przejazd, a postępowanie wszczęte w tej sprawie umarza się, jeżeli:\n1) okoliczności sprawy i dowody wskazują, że ten podmiot:\na) dochował należytej staranności w realizacji czynności związanych z przejazdem,\nb) nie miał wpływu na powstanie naruszenia, lub\n2) rzeczywista masa całkowita pojazdu nienormatywnego nie przekracza dopuszczalnej wielkości lub wielkości określonej w zezwoleniu, o którym mowa w art. 64 ust. 1 pkt 1, a przekroczenie dotyczy wyłącznie nacisku osi pojazdu\nw przypadku przewozu ładunków sypkich oraz drewna.",
       "citation": "art. 140aa ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -11973,7 +11954,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Nie wszczyna się postępowania w sprawie nałożenia kary pieniężnej, o której mowa w ust. 1, wobec podmiotu wykonującego przejazd oraz inne czynności związane z przejazdem drogowym pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej.",
       "citation": "art. 140aa ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -11983,7 +11964,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "6",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku stwierdzenia przejazdu po drogach publicznych pojazdów nienormatywnych należących do Sił Zbrojnych Rzeczypospolitej Polskiej bez zezwolenia lub niezgodnie z warunkami określonymi dla tego zezwolenia organ kontroli, o którym mowa w ust. 2, powiadamia właściwy terytorialnie ze względu na miejsce przeprowadzenia kontroli organ\nŻandarmerii Wojskowej.",
       "citation": "art. 140aa ust. 6 ustawy – Prawo o ruchu drogowym"
     },
@@ -11993,7 +11974,7 @@
       "kind": "art",
       "number": "140aa",
       "paragraph": "7",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Organ Żandarmerii Wojskowej, o którym mowa w ust. 6, występuje do dowódcy jednostki wojskowej organizującej\nprzejazd drogowy lub do jego przełożonego z wnioskiem o wszczęcie postępowania dyscyplinarnego, na zasadach określonych w ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248 i 834).",
       "citation": "art. 140aa ust. 7 ustawy – Prawo o ruchu drogowym"
     },
@@ -12003,7 +11984,7 @@
       "kind": "art",
       "number": "140ab",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Karę pieniężną, o której mowa w art. 140aa ust. 1, ustala się w wysokości:\n1) 1500 zł – za brak zezwolenia kategorii I;\n2) 5000 zł – za brak zezwolenia kategorii II–IV;\n3) za brak zezwolenia kategorii V:\na) 6000 zł – gdy nacisk jednej lub wielu osi, rzeczywista masa całkowita lub wymiary pojazdu przekraczają dopuszczalne wartości nie więcej niż o 10 %,\nb) 10 000 zł – gdy nacisk jednej lub wielu osi, rzeczywista masa całkowita lub wymiary pojazdu przekraczają dopuszczalne wartości o więcej niż 10 % i nie więcej niż 20 %,\nc) 15 000 zł – w pozostałych przypadkach;\n4) 5000 zł – za przejazd pojazdu nienormatywnego przez most lub wiadukt bez potwierdzonego zawiadomienia zarządcy\ndrogi, o którym mowa w art. 64c ust. 9;\n5) 3000 zł – za przejazd pojazdu nienormatywnego przez most lub wiadukt niezgodnie z warunkami określonymi przez\nzarządcę drogi, o którym mowa w art. 64c ust. 9;\n6) 6000 zł – za przejazd pojazdu nienormatywnego przez most lub wiadukt przy zgłoszonym przez zarządcę drogi sprzeciwie, o którym mowa w art. 64c ust. 10;\n7) 2000 zł – za niedotrzymanie warunków przejazdu określonych dla zezwolenia kategorii V lub podanych w tym dokumencie, innych niż parametry techniczne pojazdu lub zespołu pojazdów.",
       "citation": "art. 140ab ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12013,7 +11994,7 @@
       "kind": "art",
       "number": "140ab",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku naruszeń zakazu, o którym mowa w art. 64 ust. 2, za przejazd pojazdem nienormatywnym nakłada się\nkarę jak za przejazd bez zezwolenia.",
       "citation": "art. 140ab ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12023,7 +12004,7 @@
       "kind": "art",
       "number": "140ab",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Karę pieniężną, o której mowa w art. 140aa ust. 1a, ustala się w wysokości:\n1) 3000 zł – za brak wymaganej liczby pojazdów wykonujących pilotowanie;\n2) 2000 zł – za brak wymaganego wyposażenia lub oznakowania pojazdu wykonującego pilotowanie;\n3) 2000 zł – za brak wymaganego szkolenia, o którym mowa w art. 6 ust. 3a.",
       "citation": "art. 140ab ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12033,7 +12014,7 @@
       "kind": "art",
       "number": "140ac",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Od decyzji o wymierzeniu kary pieniężnej, o której mowa w art. 140aa ust. 1 i 1a, przysługuje odwołanie\ndo organu nadrzędnego w stosunku do organu, który tę karę wymierzył, w terminie 14 dni od dnia doręczenia decyzji.",
       "citation": "art. 140ac ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12043,7 +12024,7 @@
       "kind": "art",
       "number": "140ac",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Decyzja ostateczna podlega wykonaniu po upływie 30 dni od jej doręczenia, chyba że wstrzymano jej wykonanie.\nOrgan kontroli, który wydał decyzję ostateczną, z urzędu wstrzymuje jej wykonanie, w drodze postanowienia, na które nie\nprzysługuje zażalenie, w razie wniesienia skargi do sądu administracyjnego.",
       "citation": "art. 140ac ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12053,7 +12034,7 @@
       "kind": "art",
       "number": "140ac",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Karę pieniężną uiszcza się w formie przekazu na wskazany w decyzji rachunek bankowy. Koszty związane z jej\nprzekazaniem pokrywa obowiązany podmiot.",
       "citation": "art. 140ac ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12063,7 +12044,7 @@
       "kind": "art",
       "number": "140ac",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kara pieniężna, o której mowa w ust. 2, podlega przymusowemu ściągnięciu w trybie określonym w przepisach\nustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.",
       "citation": "art. 140ac ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -12073,7 +12054,7 @@
       "kind": "art",
       "number": "140ac",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Obowiązek uiszczenia kary pieniężnej, o której mowa w ust. 2, przedawnia się z upływem 5 lat, licząc od końca roku\nkalendarzowego, w którym kara powinna zostać uiszczona.",
       "citation": "art. 140ac ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -12083,7 +12064,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku gdy podczas kontroli zostanie stwierdzone naruszenie, o którym mowa w art. 140aa ust. 1,\nprzez zagraniczny podmiot mający siedzibę w państwie, z którym Rzeczpospolita Polska nie jest związana umową o wzajemnej\negzekucji kar pieniężnych, osoba przeprowadzająca kontrolę pobiera kaucję w wysokości odpowiadającej przewidywanej\nkarze pieniężnej.",
       "citation": "art. 140ad ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12093,7 +12074,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kaucję pobiera się:\n1) podczas kontroli na drodze – w formie gotówkowej, za pokwitowaniem na druku ścisłego zarachowania, lub za pomocą\nkarty płatniczej;\n2) w terminie późniejszym – w formie przelewu na wyodrębniony rachunek bankowy organu prowadzącego postępowanie\nadministracyjne w sprawie o nałożenie kary, a w przypadku poboru kaucji przez naczelnika urzędu celno-skarbowego – na\nwyodrębniony rachunek bankowy urzędu skarbowego określony w przepisach odrębnych, przy czym koszty przelewów\nponosi obowiązany podmiot.",
       "citation": "art. 140ad ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12103,7 +12084,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kaucja przechowywana jest na nieoprocentowanym rachunku bankowym, o którym mowa w ust. 2 pkt 2. Koszty\nzwiązane z uiszczeniem kaucji w formie przelewu na rachunek bankowy lub za pomocą karty płatniczej – związane z autoryzacją transakcji i przekazem środków na właściwy rachunek bankowy – pokrywa obowiązany podmiot.",
       "citation": "art. 140ad ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12113,7 +12094,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kaucję przekazuje się:\n1) na rachunek bankowy określony w decyzji o nałożeniu kary, w terminie, o którym mowa w art. 140ac ust. 2, albo\n2) na rachunek bankowy podmiotu, który ją wpłacił, w terminie 7 dni od dnia uprawomocnienia się decyzji lub orzeczenia\nuchylającego decyzję o nałożeniu kary pieniężnej.",
       "citation": "art. 140ad ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -12123,7 +12104,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku gdy wysokość nałożonej kary jest mniejsza od wysokości pobranej kaucji, do powstałej różnicy stosuje\nsię odpowiednio przepis ust. 4 pkt 2.",
       "citation": "art. 140ad ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -12133,7 +12114,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "6",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Odpowiedzialność za szkody spowodowane ruchem pojazdów nienormatywnych ponosi wykonujący przejazd\npojazdem nienormatywnym.",
       "citation": "art. 140ad ust. 6 ustawy – Prawo o ruchu drogowym"
     },
@@ -12143,7 +12124,7 @@
       "kind": "art",
       "number": "140ad",
       "paragraph": "7",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "W przypadku gdy podczas kontroli zostanie stwierdzone naruszenie, o którym mowa w art. 140aa ust. 1 lub 1a, przez\npodmiot, o którym mowa w ust. 1, osoba przeprowadzająca kontrolę na drodze zatrzymuje, za pokwitowaniem, dokumenty\ndotyczące przejazdu pojazdu nienormatywnego oraz dowód rejestracyjny (pozwolenie czasowe) pojazdu i usuwa pojazd, na\nkoszt podmiotu wykonującego przejazd pojazdem nienormatywnym, na parking strzeżony, o którym mowa w art. 130a\nust. 5c, a jeżeli ze względu na wymiary lub masę pojazdu umieszczenie pojazdu na tym parkingu jest niemożliwe – na inny,\nw miarę możliwości najbliższy parking strzeżony, jeżeli:\n1) nie pobrano kaucji lub\n2) nie usunięto stwierdzonego naruszenia.",
       "citation": "art. 140ad ust. 7 ustawy – Prawo o ruchu drogowym"
     },
@@ -12153,7 +12134,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kary pieniężne, o których mowa w art. 140aa ust. 1 i 1a, są przekazywane odpowiednio do budżetów\njednostek samorządu terytorialnego lub na wyodrębniony rachunek bankowy Generalnej Dyrekcji Dróg Krajowych i Autostrad.",
       "citation": "art. 140ae ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12163,7 +12144,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Środki z tytułu kar gromadzone na wyodrębnionym rachunku bankowym Generalnej Dyrekcji Dróg Krajowych\ni Autostrad są przekazywane w terminie pierwszych 2 dni roboczych po upływie tygodnia, w którym wpłynęły, na rachunek\nKrajowego Funduszu Drogowego, z przeznaczeniem na budowę lub przebudowę dróg krajowych, drogowych obiektów\ninżynierskich i przepraw promowych oraz na zakup urządzeń do ważenia pojazdów.",
       "citation": "art. 140ae ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12173,7 +12154,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Urzędy celno-skarbowe otrzymują prowizję od pobranych kar pieniężnych w wysokości 12 % nałożonej kary.",
       "citation": "art. 140ae ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12183,7 +12164,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Prowizja, o której mowa w ust. 3, stanowi dochód budżetu państwa.",
       "citation": "art. 140ae ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -12193,7 +12174,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "4a",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Wojewódzkie inspektoraty transportu drogowego otrzymują prowizję od pobranych kar pieniężnych w wysokości\n12 % nałożonej kary. Prowizja stanowi wpływ Funduszu rozwoju przewozów autobusowych, o którym mowa w ustawie\nz dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2024 r.\npoz. 402).",
       "citation": "art. 140ae ust. 4a ustawy – Prawo o ruchu drogowym"
     },
@@ -12203,7 +12184,7 @@
       "kind": "art",
       "number": "140ae",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Od kar pieniężnych urzędy celno-skarbowe i wojewódzkie inspektoraty transportu drogowego odliczają prowizję,\na pozostałą część kary, w terminie 4 dni po upływie każdych kolejnych 10 dni miesiąca, przekazują odpowiednio do podmiotów wymienionych w ust. 1.",
       "citation": "art. 140ae ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -12213,7 +12194,7 @@
       "kind": "art",
       "number": "140af",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Grzywny, o których mowa w art. 96 § 3 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, pobierane\nprzez organy Inspekcji Transportu Drogowego, nakładane na właściciela lub posiadacza pojazdu, o których mowa w art. 78\nust. 4 i 5 ustawy, stanowią wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej,\no którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności\npublicznej.",
       "citation": "art. 140af ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12223,7 +12204,7 @@
       "kind": "art",
       "number": "140af",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Kary porządkowe, o których mowa w art. 49 § 1 i 2 ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania\nw sprawach o wykroczenia, pobierane przez organy Inspekcji Transportu Drogowego, nakładane na osoby, o których mowa\nw art. 78 ust. 4 i 5 ustawy, stanowią wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności\npublicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze\nużyteczności publicznej.",
       "citation": "art. 140af ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12233,7 +12214,7 @@
       "kind": "art",
       "number": "140ag",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
       "text": "Grzywny, o których mowa w art. 86, art. 86b, art. 87, art. 90, art. 92, art. 92a § 2, art. 92b, art. 94 § 1–2,\nart. 96 § 1 pkt 2 i 3 oraz art. 97a ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, stanowią wpływy Krajowego Funduszu\nDrogowego.",
       "citation": "art. 140ag ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12243,8 +12224,8 @@
       "kind": "art",
       "number": "140ag",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
-      "text": "Właściwy naczelnik urzędu skarbowego oraz Główny Inspektor Transportu Drogowego przekazują kwoty z grzywien, o których mowa w ust. 1, w terminie pierwszych dwóch dni roboczych po zakończeniu tygodnia, w którym wpłynęły,\nna rachunek Krajowego Funduszu Drogowego z przeznaczeniem na finansowanie:\n1) zadań inwestycyjnych związanych z poprawą bezpieczeństwa ruchu drogowego na drogach krajowych;\n2) budowy lub przebudowy dróg krajowych.\nDZIAŁ VA\nDziałania na rzecz bezpieczeństwa ruchu drogowego",
+      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu",
+      "text": "Właściwy naczelnik urzędu skarbowego oraz Główny Inspektor Transportu Drogowego przekazują kwoty z grzywien, o których mowa w ust. 1, w terminie pierwszych dwóch dni roboczych po zakończeniu tygodnia, w którym wpłynęły,\nna rachunek Krajowego Funduszu Drogowego z przeznaczeniem na finansowanie:\n1) zadań inwestycyjnych związanych z poprawą bezpieczeństwa ruchu drogowego na drogach krajowych;\n2) budowy lub przebudowy dróg krajowych.",
       "citation": "art. 140ag ust. 2 ustawy – Prawo o ruchu drogowym"
     },
     {
@@ -12253,7 +12234,7 @@
       "kind": "art",
       "number": "140b",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Tworzy się Krajową Radę Bezpieczeństwa Ruchu Drogowego, zwaną dalej „Krajową Radą”.",
       "citation": "art. 140b ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12263,7 +12244,7 @@
       "kind": "art",
       "number": "140b",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Krajowa Rada działa przy ministrze właściwym do spraw transportu jako międzyresortowy organ pomocniczy Rady\nMinistrów w sprawach bezpieczeństwa ruchu drogowego.",
       "citation": "art. 140b ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12273,7 +12254,7 @@
       "kind": "art",
       "number": "140c",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Krajowa Rada określa kierunki i koordynuje działania administracji rządowej w sprawach bezpieczeństwa ruchu drogowego.",
       "citation": "art. 140c ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12283,7 +12264,7 @@
       "kind": "art",
       "number": "140c",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Do zadań Krajowej Rady w zakresie poprawy bezpieczeństwa ruchu drogowego należy w szczególności:\n1) proponowanie kierunków polityki państwa;\n2) opracowywanie programów poprawy bezpieczeństwa ruchu drogowego w oparciu o propozycje przedstawiane przez\nwłaściwych ministrów i ocena ich realizacji;\n3) inicjowanie badań naukowych;\n4) inicjowanie i opiniowanie projektów aktów prawnych oraz umów międzynarodowych;\n5) inicjowanie kształcenia kadr administracji publicznej;\n6) inicjowanie współpracy zagranicznej;\n7) współpraca z właściwymi organizacjami społecznymi i instytucjami pozarządowymi;\n8) inicjowanie działalności edukacyjno-informacyjnej;\n9) analizowanie i ocena podejmowanych działań;\n10) ustalanie, co najmniej raz na trzy lata, średniego kosztu społeczno-ekonomicznego wypadku drogowego, w którym jest\nzabity, oraz średniego kosztu społeczno-ekonomicznego wypadku drogowego, w którym osoba doznała obrażeń ciała\nw rozumieniu art. 156 § 1 albo art. 157 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r.\npoz. 17), powstałego na drogach, o których mowa w art. 24ga ust. 1 pkt 1 i 2 ustawy z dnia 21 marca 1985 r. o drogach\npublicznych.",
       "citation": "art. 140c ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12293,7 +12274,7 @@
       "kind": "art",
       "number": "140c",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przy ustalaniu średniego kosztu społeczno-ekonomicznego wypadków drogowych, o których mowa w ust. 2 pkt 10,\nuwzględnia się:\n1) utratę produktywności zabitych i rannych w wypadkach drogowych;\n2) koszty leczenia i rehabilitacji poszkodowanych w wypadkach drogowych;\n3) koszty administracyjne wypadków drogowych;\n4) straty materialne powstałe w wyniku wypadków drogowych.",
       "citation": "art. 140c ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12302,7 +12283,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "140d",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "W skład Krajowej Rady wchodzą:\n1) Przewodniczący – minister właściwy do spraw transportu;\n2) zastępcy Przewodniczącego:\na) sekretarz lub podsekretarz stanu w ministerstwie właściwym do spraw wewnętrznych,\nb) sekretarz lub podsekretarz stanu w ministerstwie właściwym do spraw transportu;\n3) sekretarz Krajowej Rady wskazany przez ministra właściwego do spraw transportu;\n4) członkowie Krajowej Rady wskazani przez: Prezesa Rady Ministrów spośród wojewodów, Ministra Obrony Narodowej, Ministra Sprawiedliwości oraz ministrów właściwych do spraw: administracji publicznej, budżetu, finansów publicznych, gospodarki, budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, klimatu,\noświaty i wychowania, środowiska, transportu, wewnętrznych, pracy oraz Komendanta Głównego Policji, Komendanta\nGłównego Straży Pożarnej, Generalnego Dyrektora Dróg Krajowych i Autostrad.",
       "citation": "art. 140d ustawy – Prawo o ruchu drogowym"
     },
@@ -12312,7 +12293,7 @@
       "kind": "art",
       "number": "140e",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Krajowej Rady kieruje jej pracami i reprezentuje ją na zewnątrz.",
       "citation": "art. 140e ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12322,7 +12303,7 @@
       "kind": "art",
       "number": "140e",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Krajowej Rady otrzymuje od ministrów i innych organów, których przedstawiciele są członkami\nKrajowej Rady:\n1) sprawozdania i informacje dotyczące realizacji zadań określonych w programach bezpieczeństwa ruchu drogowego;\n2) informacje dotyczące stanu bezpieczeństwa ruchu drogowego, w szczególności informacje umożliwiające ustalanie\nśredniego kosztu społeczno-ekonomicznego wypadków, o których mowa w art. 140c ust. 2 pkt 10.",
       "citation": "art. 140e ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12332,7 +12313,7 @@
       "kind": "art",
       "number": "140e",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Krajowej Rady składa Radzie Ministrów corocznie, do końca marca, sprawozdanie dotyczące stanu\nbezpieczeństwa ruchu drogowego oraz działań realizowanych w tym zakresie.",
       "citation": "art. 140e ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12342,7 +12323,7 @@
       "kind": "art",
       "number": "140e",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Prezes Rady Ministrów składa Sejmowi, Senatowi i Prezydentowi corocznie, do końca kwietnia, sprawozdanie dotyczące stanu bezpieczeństwa ruchu drogowego oraz działań realizowanych w tym zakresie.",
       "citation": "art. 140e ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -12352,7 +12333,7 @@
       "kind": "art",
       "number": "140f",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Krajowa Rada wykonuje swoje zadania przy pomocy Sekretariatu Krajowej Rady.",
       "citation": "art. 140f ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12362,7 +12343,7 @@
       "kind": "art",
       "number": "140f",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Sekretariat Krajowej Rady działa jako wewnętrzna jednostka organizacyjna ministra właściwego do spraw transportu.",
       "citation": "art. 140f ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12372,7 +12353,7 @@
       "kind": "art",
       "number": "140f",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Szczegółową organizację i tryb prac Krajowej Rady określa regulamin przyjęty w drodze uchwały na pierwszym\nposiedzeniu Krajowej Rady.",
       "citation": "art. 140f ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12382,7 +12363,7 @@
       "kind": "art",
       "number": "140g",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Tworzy się Wojewódzką Radę Bezpieczeństwa Ruchu Drogowego, zwaną dalej „Wojewódzką Radą”.",
       "citation": "art. 140g ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12392,7 +12373,7 @@
       "kind": "art",
       "number": "140g",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Wojewódzka Rada działa przy marszałku województwa jako wojewódzki zespół koordynacyjny w sprawach bezpieczeństwa ruchu drogowego.",
       "citation": "art. 140g ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12402,7 +12383,7 @@
       "kind": "art",
       "number": "140h",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Wojewódzka Rada koordynuje i określa kierunki działań administracji publicznej w sprawach bezpieczeństwa ruchu drogowego.",
       "citation": "art. 140h ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12412,7 +12393,7 @@
       "kind": "art",
       "number": "140h",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Do zadań Wojewódzkiej Rady w zakresie, o którym mowa w ust. 1, należy w szczególności:\n1) opracowywanie regionalnych programów poprawy bezpieczeństwa ruchu drogowego;\n2) opiniowanie projektów aktów prawa miejscowego w zakresie bezpieczeństwa ruchu drogowego;\n3) zatwierdzanie planu wydatków wojewódzkich ośrodków ruchu drogowego w części przeznaczonej na poprawę bezpieczeństwa ruchu drogowego;\n4) inicjowanie kształcenia kadr administracji publicznej i szkolenie w zakresie bezpieczeństwa ruchu drogowego;\n5) inicjowanie współpracy międzywojewódzkiej;\n6) współpraca z właściwymi organizacjami społecznymi i instytucjami pozarządowymi;\n7) inicjowanie działalności edukacyjno-informacyjnej;\n8) analizowanie i ocena podejmowanych działań.",
       "citation": "art. 140h ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12422,7 +12403,7 @@
       "kind": "art",
       "number": "140h",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Szczegółową organizację i tryb pracy Wojewódzkiej Rady określa regulamin przyjęty przez radę w drodze uchwały.",
       "citation": "art. 140h ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12431,7 +12412,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "140i",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "W skład Wojewódzkiej Rady wchodzą:\n1) przewodniczący – marszałek województwa;\n2) zastępcy przewodniczącego:\na) wojewoda,\nb) wojewódzki komendant Policji;\n3) sekretarz – wskazany przez marszałka województwa;\n4) członkowie Wojewódzkiej Rady:\na) wojewódzki inspektor transportu drogowego,\nb) dyrektor właściwego terenowo oddziału Generalnej Dyrekcji Dróg Krajowych i Autostrad,\nc) przedstawiciel wojewody,\nd) przedstawiciel Szefa Centralnego Wojskowego Centrum Rekrutacji,\ne) przedstawiciel kuratora oświaty,\nf) przedstawiciel zarządu województwa,\ng) przedstawiciel zarządów powiatu,\nh) przedstawiciel wójtów, burmistrzów lub prezydentów miast,\ni) przedstawiciel komendanta wojewódzkiego Policji,\nj) przedstawiciel komendanta wojewódzkiego Państwowej Straży Pożarnej,\nk) przedstawiciel zarządu dróg wojewódzkich,\nl) przedstawiciel wojewódzkich ośrodków ruchu drogowego,\nm) przedstawiciel zarządów dróg powiatowych,\nn) osoby wskazane przez marszałka województwa w szczególności reprezentujące działające na terenie województwa organizacje pozarządowe, których celem statutowym jest problematyka bezpieczeństwa ruchu drogowego,\nprzy czym marszałek województwa może wskazać nie więcej niż 12 osób.",
       "citation": "art. 140i ustawy – Prawo o ruchu drogowym"
     },
@@ -12441,7 +12422,7 @@
       "kind": "art",
       "number": "140j",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Wojewódzkiej Rady kieruje jej pracami i reprezentuje ją na zewnątrz.",
       "citation": "art. 140j ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12451,7 +12432,7 @@
       "kind": "art",
       "number": "140j",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Wojewódzkiej Rady otrzymuje od organów, których przedstawiciele są członkami Wojewódzkiej\nRady:\n1) sprawozdania i informacje dotyczące realizacji zadań określonych w programach bezpieczeństwa ruchu drogowego;\n2) informacje dotyczące stanu bezpieczeństwa ruchu drogowego.",
       "citation": "art. 140j ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12461,7 +12442,7 @@
       "kind": "art",
       "number": "140j",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Przewodniczący Wojewódzkiej Rady składa Przewodniczącemu Krajowej Rady corocznie, do końca stycznia,\nsprawozdanie dotyczące stanu bezpieczeństwa ruchu drogowego na terenie województwa oraz działań realizowanych w tym\nzakresie.",
       "citation": "art. 140j ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12470,7 +12451,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "140k",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
       "text": "Obsługę Wojewódzkiej Rady zapewnia wyznaczony przez marszałka województwa wojewódzki ośrodek\nruchu drogowego.",
       "citation": "art. 140k ustawy – Prawo o ruchu drogowym"
     },
@@ -12479,8 +12460,8 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "140l",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
-      "text": "W pracach Krajowej Rady i Wojewódzkiej Rady mogą brać udział z głosem doradczym:\n1) przedstawiciele organizacji pozarządowych, których statutowy zakres działalności obejmuje zagadnienia bezpieczeństwa ruchu drogowego;\n2) pracownicy naukowi wyższych uczelni lub jednostek badawczo-rozwojowych;\n3) niezależni eksperci.\nDZIAŁ VB\nKary pieniężne",
+      "chapter": "DZIAŁ VA Działania na rzecz bezpieczeństwa ruchu drogowego",
+      "text": "W pracach Krajowej Rady i Wojewódzkiej Rady mogą brać udział z głosem doradczym:\n1) przedstawiciele organizacji pozarządowych, których statutowy zakres działalności obejmuje zagadnienia bezpieczeństwa ruchu drogowego;\n2) pracownicy naukowi wyższych uczelni lub jednostek badawczo-rozwojowych;\n3) niezależni eksperci.",
       "citation": "art. 140l ustawy – Prawo o ruchu drogowym"
     },
     {
@@ -12489,7 +12470,7 @@
       "kind": "art",
       "number": "140ma",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Podmiot uprawniony, który:\n1) nie zwrócił staroście w terminie, o którym mowa w art. 80y ust. 1, blankietów profesjonalnych dowodów rejestracyjnych, profesjonalnych dowodów rejestracyjnych oraz profesjonalnych tablic (tablicy) rejestracyjnych, podlega karze\npieniężnej w wysokości 3000 zł;\n2) nie prowadzi wykazu, o którym mowa w art. 80x ust. 1, podlega karze pieniężnej w wysokości 5000 zł.",
       "citation": "art. 140ma ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12499,7 +12480,7 @@
       "kind": "art",
       "number": "140ma",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Podmiot uprawniony, któremu trzykrotnie w ciągu danego roku kalendarzowego zatrzymano profesjonalny dowód\nrejestracyjny, podlega karze pieniężnej w wysokości 2000 zł.",
       "citation": "art. 140ma ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12509,7 +12490,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kto będąc właścicielem pojazdu obowiązanym do złożenia wniosku o rejestrację pojazdu w terminie, o którym mowa w art. 73aa ust. 1, nie złoży tego wniosku w terminie, podlega karze pieniężnej w wysokości 500 zł.",
       "citation": "art. 140mb ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12519,7 +12500,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kto będąc właścicielem pojazdu obowiązanym do złożenia wniosku o rejestrację pojazdu w terminie, o którym\nmowa w art. 73aa ust. 3, nie złoży tego wniosku w terminie, podlega karze pieniężnej w wysokości 1000 zł.",
       "citation": "art. 140mb ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12529,7 +12510,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kto będąc właścicielem pojazdu obowiązanym do złożenia wniosku o rejestrację pojazdu pomimo wezwania nie\nuzupełnia braków złożonego wniosku w wyznaczonym terminie, podlega karze pieniężnej, o której mowa odpowiednio\nw ust. 1 albo 2.",
       "citation": "art. 140mb ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12539,7 +12520,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "4",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężnej, o której mowa w ust. 3, nie nakłada się, jeżeli termin na uzupełnienie braków złożonego wniosku\no rejestrację pojazdu upływa odpowiednio przed upływem terminu, o którym mowa w art. 73aa ust. 1 albo 3.",
       "citation": "art. 140mb ust. 4 ustawy – Prawo o ruchu drogowym"
     },
@@ -12549,7 +12530,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "W przypadku niezłożenia wniosku o rejestrację pojazdu w terminie 180 dni od dnia, o którym mowa odpowiednio\nw art. 73aa ust. 1 albo 2, karę pieniężną, o której mowa:\n1) w ust. 1, nakłada się w wysokości 1000 zł;\n2) w ust. 2, nakłada się w wysokości 2000 zł.",
       "citation": "art. 140mb ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -12559,7 +12540,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "6",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kto będąc właścicielem pojazdu zarejestrowanego na terytorium Rzeczypospolitej Polskiej wbrew przepisowi\nart. 78 ust. 2 pkt 1 nie zawiadamia starosty o zbyciu pojazdu w terminie, podlega karze pieniężnej w wysokości 250 zł.",
       "citation": "art. 140mb ust. 6 ustawy – Prawo o ruchu drogowym"
     },
@@ -12569,7 +12550,7 @@
       "kind": "art",
       "number": "140mb",
       "paragraph": "7",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężne współwłaściciele pojazdu ponoszą solidarnie.",
       "citation": "art. 140mb ust. 7 ustawy – Prawo o ruchu drogowym"
     },
@@ -12579,7 +12560,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "1",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężne, w sprawach określonych w art. 140ma i art. 140mb, są nakładane w drodze decyzji\nadministracyjnej.",
       "citation": "art. 140n ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12589,7 +12570,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "2",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężne, o których mowa w art. 140ma i art. 140mb, nakłada starosta.",
       "citation": "art. 140n ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12599,7 +12580,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "3",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężne, o których mowa w art. 140ma i art. 140mb, stanowią dochód powiatu.",
       "citation": "art. 140n ust. 3 ustawy – Prawo o ruchu drogowym"
     },
@@ -12609,7 +12590,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "5",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Kary pieniężne są wnoszone na odrębny rachunek bankowy starostwa, w terminie 14 dni od dnia, w którym decyzja\no nałożeniu kary pieniężnej stała się ostateczna.",
       "citation": "art. 140n ust. 5 ustawy – Prawo o ruchu drogowym"
     },
@@ -12619,7 +12600,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "6",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Do kar pieniężnych, o których mowa w art. 140ma i art. 140mb, przepisów art. 189d‒189f ustawy z dnia 14 czerwca\n1960 r. ‒ Kodeks postępowania administracyjnego nie stosuje się.",
       "citation": "art. 140n ust. 6 ustawy – Prawo o ruchu drogowym"
     },
@@ -12629,7 +12610,7 @@
       "kind": "art",
       "number": "140n",
       "paragraph": "7",
-      "chapter": "Rozdział 4 Kary pieniężne za przejazd pojazdów nienormatywnych bez zezwolenia lub niezgodnie z warunkami",
+      "chapter": "DZIAŁ VB Kary pieniężne",
       "text": "Jeżeli czyn będący naruszeniem, o którym mowa w art. 140mb, wyczerpuje jednocześnie znamiona wykroczenia,\nw stosunku do podmiotu będącego osobą fizyczną stosuje się wyłącznie przepisy o odpowiedzialności administracyjnej.",
       "citation": "art. 140n ust. 7 ustawy – Prawo o ruchu drogowym"
     },
@@ -12639,17 +12620,8 @@
       "kind": "art",
       "number": "140o",
       "chapter": "DZIAŁ VC Przetwarzanie danych osobowych",
-      "text": "Wystąpienie z żądaniem, o którym mowa w art. 18 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady\n(UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie\no ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), nie wpływa na przebieg i wynik kontroli, o których\nmowa w art. 129 ust. 1, 4 i 4a, art. 129a ust. 1, art. 129b ust. 1, art. 129c ust. 1 oraz art. 129d ust. 1, ani na uprawnienie właściwego organu do nałożenia kary.\nArt. 141–143. (pominięte)",
+      "text": "Wystąpienie z żądaniem, o którym mowa w art. 18 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady\n(UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie\no ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), nie wpływa na przebieg i wynik kontroli, o których\nmowa w art. 129 ust. 1, 4 i 4a, art. 129a ust. 1, art. 129b ust. 1, art. 129c ust. 1 oraz art. 129d ust. 1, ani na uprawnienie właściwego organu do nałożenia kary.",
       "citation": "art. 140o ustawy – Prawo o ruchu drogowym"
-    },
-    {
-      "id": "prd-art-144",
-      "sourceId": "prd",
-      "kind": "art",
-      "number": "144",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
-      "text": "(uchylony)\nArt. 145–148. (pominięte)",
-      "citation": "art. 144 ustawy – Prawo o ruchu drogowym"
     },
     {
       "id": "prd-art-148a-ust1",
@@ -12657,7 +12629,7 @@
       "kind": "art",
       "number": "148a",
       "paragraph": "1",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Do dnia 1 stycznia 2026 r. dopuszcza się poruszanie się pojazdów elektrycznych, o których mowa w art. 2\npkt 12 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych, oraz pojazdów napędzanych wodorem, o których mowa w art. 2 pkt 15 tej ustawy, po wyznaczonych przez zarządcę drogi pasach ruchu dla autobusów.",
       "citation": "art. 148a ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12667,7 +12639,7 @@
       "kind": "art",
       "number": "148a",
       "paragraph": "2",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Zarządca drogi może uzależnić poruszanie się pojazdów elektrycznych po wyznaczonych pasach ruchu dla autobusów\nod liczby osób poruszających się tymi pojazdami.",
       "citation": "art. 148a ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12677,7 +12649,7 @@
       "kind": "art",
       "number": "148b",
       "paragraph": "1",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Od dnia 1 lipca 2018 r. do dnia 31 grudnia 2019 r. pojazdy elektryczne i pojazdy napędzane wodorem\noznacza się nalepką wskazującą na rodzaj paliwa wykorzystywanego do ich napędu umieszczaną na przedniej szybie\npojazdu według wzoru określonego w przepisach wydanych na podstawie art. 76 ust. 1 pkt 1.",
       "citation": "art. 148b ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12687,7 +12659,7 @@
       "kind": "art",
       "number": "148b",
       "paragraph": "2",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Nalepkę, o której mowa w ust. 1, wydaje wójt, burmistrz albo prezydent miasta właściwy ze względu na miejsce\nzamieszkania albo siedziby właściciela pojazdu.",
       "citation": "art. 148b ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12696,7 +12668,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "149",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Minister właściwy do spraw transportu w porozumieniu z Ministrem Obrony Narodowej, ministrem właściwym do spraw wewnętrznych oraz Ministrem Sprawiedliwości, kierując się potrzebą zapewnienia stabilnego obrotu pojazdami samochodowymi, może określić, w drodze rozporządzenia:\n1) obowiązek uzyskania karty pojazdu przez właścicieli pojazdów zarejestrowanych przed dniem, o którym mowa\nw art. 152 pkt 3;\n2) warunki, terminy i tryb uzyskiwania karty pojazdu przez osoby, o których mowa w pkt 1, organy właściwe do ich\nwydania, dokumenty stosowane w tych sprawach oraz wysokość opłaty za wydanie karty pojazdu.",
       "citation": "art. 149 ustawy – Prawo o ruchu drogowym"
     },
@@ -12706,7 +12678,7 @@
       "kind": "art",
       "number": "150",
       "paragraph": "1",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Prawa jazdy i inne dokumenty uprawniające do kierowania pojazdami lub potwierdzające dodatkowe\nkwalifikacje i wymagania w stosunku do kierujących pojazdami, wydane na podstawie dotychczasowych przepisów, zachowują\nważność do czasu ich wymiany dokonywanej na koszt osoby uprawnionej w zakresie, na jaki zostały wydane.",
       "citation": "art. 150 ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12716,7 +12688,7 @@
       "kind": "art",
       "number": "150",
       "paragraph": "2",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Minister właściwy do spraw transportu, uwzględniając wszystkie wydawane przed dniem wejścia w życie ustawy\ndokumenty uprawniające do kierowania pojazdem oraz koszty związane z ich wymianą, określi, w drodze rozporządzenia,\nwarunki i terminy wymiany praw jazdy i innych dokumentów uprawniających do kierowania pojazdami lub potwierdzających dodatkowe kwalifikacje kierujących pojazdami oraz wysokość opłat za ich wymianę.",
       "citation": "art. 150 ust. 2 ustawy – Prawo o ruchu drogowym"
     },
@@ -12726,7 +12698,7 @@
       "kind": "art",
       "number": "151",
       "paragraph": "1",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Traci moc ustawa z dnia 1 lutego 1983 r. – Prawo o ruchu drogowym (Dz. U. z 1992 r. poz. 41 i 114 oraz\nz 1995 r. poz. 515), z wyjątkiem art. 60, 69–70 i 72–82, które tracą moc z dniem 30 czerwca 1999 r.",
       "citation": "art. 151 ust. 1 ustawy – Prawo o ruchu drogowym"
     },
@@ -12735,7 +12707,7 @@
       "sourceId": "prd",
       "kind": "art",
       "number": "152",
-      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe",
+      "chapter": "DZIAŁ VI Zmiany w przepisach obowiązujących, przepisy epizodyczne, przejściowe i końcowe Art. 141–143. (pominięte)",
       "text": "Ustawa wchodzi w życie z dniem 1 stycznia 1998 r., z wyjątkiem:\n1) art. 49 ust. 2 pkt 5, art. 80, 99 i 109 ust. 4, które wchodzą w życie z dniem 1 lipca 1998 r.;\n2) art. 39 ust. 3 i art. 85, które wchodzą w życie z dniem 1 stycznia 1999 r.;\n3) art. 74 ust. 2 pkt 2 lit. a, art. 77, 87, 88, 90–98 i 100–108, które wchodzą w życie z dniem 1 lipca 1999 r.",
       "citation": "art. 152 ustawy – Prawo o ruchu drogowym"
     },
@@ -12745,7 +12717,7 @@
       "kind": "annex",
       "number": "1",
       "part": 1,
-      "text": "Załączniki do ustawy z dnia 20 czerwca 1997 r.\n(Dz. U. z 2024 r. poz. 1251)\nZałącznik nr 1\nKATEGORIE ZEZWOLEŃ NA PRZEJAZD POJAZDU NIENORMATYWNEGO\nZezwolenie Pojazdy nienormatywne Drogi\nKategoria I o długości, wysokości, naciskach osi oraz rzeczywistej masie\ncałkowitej nie większych od dopuszczalnych,\no szerokości nieprzekraczającej 3,5 m;\npubliczne,\nz wyjątkiem\nekspresowych\ni autostrad\nKategoria II o naciskach osi i rzeczywistej masie całkowitej nie większych\nod dopuszczalnych,\no szerokości nieprzekraczającej 3,2 m,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\no wysokości nieprzekraczającej 4,3 m;\npubliczne\nKategoria III o rzeczywistej masie całkowitej oraz naciskach osi nie większych\nod dopuszczalnych,\no szerokości nieprzekraczającej 3,4 m,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\n30 m dla zespołu pojazdów o skrętnych osiach,\no wysokości nieprzekraczającej 4,3 m;\nkrajowe\nKategoria IV o szerokości nieprzekraczającej:\n3,4 m dla drogi jednojezdniowej,\n4 m dla drogi dwujezdniowej klasy A i S,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\n30 m dla zespołu pojazdów o skrętnych osiach,\no wysokości nieprzekraczającej 4,3 m,\no rzeczywistej masie całkowitej nieprzekraczającej 60 t,\no naciskach osi nie większych od dopuszczalnych;\npubliczne\nKategoria V o wymiarach oraz rzeczywistej masie całkowitej większych\nod wymienionych w kategoriach I–IV,",
+      "text": "Załącznik nr 1\nKATEGORIE ZEZWOLEŃ NA PRZEJAZD POJAZDU NIENORMATYWNEGO\nZezwolenie Pojazdy nienormatywne Drogi\nKategoria I o długości, wysokości, naciskach osi oraz rzeczywistej masie\ncałkowitej nie większych od dopuszczalnych,\no szerokości nieprzekraczającej 3,5 m;\npubliczne,\nz wyjątkiem\nekspresowych\ni autostrad\nKategoria II o naciskach osi i rzeczywistej masie całkowitej nie większych\nod dopuszczalnych,\no szerokości nieprzekraczającej 3,2 m,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\no wysokości nieprzekraczającej 4,3 m;\npubliczne\nKategoria III o rzeczywistej masie całkowitej oraz naciskach osi nie większych\nod dopuszczalnych,\no szerokości nieprzekraczającej 3,4 m,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\n30 m dla zespołu pojazdów o skrętnych osiach,\no wysokości nieprzekraczającej 4,3 m;\nkrajowe\nKategoria IV o szerokości nieprzekraczającej:\n3,4 m dla drogi jednojezdniowej,\n4 m dla drogi dwujezdniowej klasy A i S,\no długości nieprzekraczającej:\n15 m dla pojedynczego pojazdu,\n23 m dla zespołu pojazdów,\n30 m dla zespołu pojazdów o skrętnych osiach,\no wysokości nieprzekraczającej 4,3 m,\no rzeczywistej masie całkowitej nieprzekraczającej 60 t,\no naciskach osi nie większych od dopuszczalnych;\npubliczne\nKategoria V o wymiarach oraz rzeczywistej masie całkowitej większych\nod wymienionych w kategoriach I–IV,\no naciskach osi przekraczających wielkości dopuszczalne.\nwyznaczona trasa\nwskazana",
       "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
     },
     {
@@ -12754,44 +12726,53 @@
       "kind": "annex",
       "number": "1",
       "part": 2,
-      "text": "o naciskach osi przekraczających wielkości dopuszczalne.\nwyznaczona trasa\nwskazana\nw zezwoleniu\nZałącznik nr 2\nKATEGORIE POJAZDÓW OKREŚLONE W DYREKTYWIE 2002/24/WE PARLAMENTU EUROPEJSKIEGO\nI RADY Z DNIA 18 MARCA 2002 R. W SPRAWIE HOMOLOGACJI TYPU DWU- LUB TRZYKOŁOWYCH\nPOJAZDÓW MECHANICZNYCH I UCHYLAJĄCEJ DYREKTYWĘ RADY 92/61/EWG (DZ. URZ. WE L 124\nZ 09.05.2002, STR. 1, Z PÓŹN. ZM.\n– DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 29,\nSTR. 399, Z PÓŹN. ZM.), DYREKTYWIE 2003/37/WE PARLAMENTU EUROPEJSKIEGO I RADY\nZ DNIA 26 MAJA 2003 R. W SPRAWIE HOMOLOGACJI TYPU CIĄGNIKÓW ROLNICZYCH\nLUB LEŚNYCH, ICH PRZYCZEP I WYMIENNYCH HOLOWANYCH MASZYN, ŁĄCZNIE Z ICH\nUKŁADAMI, CZĘŚCIAMI I ODDZIELNYMI ZESPOŁAMI TECHNICZNYMI ORAZ UCHYLAJĄCEJ\nDYREKTYWĘ 74/150/EWG (DZ. URZ. UE L 171 Z 09.07.2003, STR. 1, Z PÓŹN. ZM.\n– DZ. URZ. UE\nPOLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 31, STR. 311) ORAZ DYREKTYWIE 2007/46/WE\nPARLAMENTU EUROPEJSKIEGO I RADY Z DNIA 5 WRZEŚNIA 2007 R. USTANAWIAJĄCEJ RAMY\nDLA HOMOLOGACJI POJAZDÓW SILNIKOWYCH I ICH PRZYCZEP ORAZ UKŁADÓW, CZĘŚCI\nI ODDZIELNYCH ZESPOŁÓW TECHNICZNYCH PRZEZNACZONYCH DO TYCH POJAZDÓW\n(„DYREKTYWA RAMOWA”) (DZ. URZ. UE L 263 Z 09.10.2007, STR. 1, Z PÓŹN. ZM.)\n1. Kategoria M: pojazdy samochodowe przeznaczone do przewozu osób mające co najmniej cztery koła, w tym:\n1) kategoria M\n1\n: pojazdy do przewozu osób, mające nie więcej niż osiem miejsc oprócz siedzenia kierowcy;\n2) kategoria M\n2",
+      "text": "w zezwoleniu",
       "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
     },
     {
-      "id": "prd-annex-1-p3",
+      "id": "prd-annex-2-p1",
       "sourceId": "prd",
       "kind": "annex",
-      "number": "1",
+      "number": "2",
+      "part": 1,
+      "text": "Załącznik nr 2\nKATEGORIE POJAZDÓW OKREŚLONE W DYREKTYWIE 2002/24/WE PARLAMENTU EUROPEJSKIEGO\nI RADY Z DNIA 18 MARCA 2002 R. W SPRAWIE HOMOLOGACJI TYPU DWU- LUB TRZYKOŁOWYCH\nPOJAZDÓW MECHANICZNYCH I UCHYLAJĄCEJ DYREKTYWĘ RADY 92/61/EWG (DZ. URZ. WE L 124\nZ 09.05.2002, STR. 1, Z PÓŹN. ZM.\n– DZ. URZ. UE POLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 29,\nSTR. 399, Z PÓŹN. ZM.), DYREKTYWIE 2003/37/WE PARLAMENTU EUROPEJSKIEGO I RADY\nZ DNIA 26 MAJA 2003 R. W SPRAWIE HOMOLOGACJI TYPU CIĄGNIKÓW ROLNICZYCH\nLUB LEŚNYCH, ICH PRZYCZEP I WYMIENNYCH HOLOWANYCH MASZYN, ŁĄCZNIE Z ICH\nUKŁADAMI, CZĘŚCIAMI I ODDZIELNYMI ZESPOŁAMI TECHNICZNYMI ORAZ UCHYLAJĄCEJ\nDYREKTYWĘ 74/150/EWG (DZ. URZ. UE L 171 Z 09.07.2003, STR. 1, Z PÓŹN. ZM.\n– DZ. URZ. UE\nPOLSKIE WYDANIE SPECJALNE, ROZDZ. 13, T. 31, STR. 311) ORAZ DYREKTYWIE 2007/46/WE\nPARLAMENTU EUROPEJSKIEGO I RADY Z DNIA 5 WRZEŚNIA 2007 R. USTANAWIAJĄCEJ RAMY\nDLA HOMOLOGACJI POJAZDÓW SILNIKOWYCH I ICH PRZYCZEP ORAZ UKŁADÓW, CZĘŚCI\nI ODDZIELNYCH ZESPOŁÓW TECHNICZNYCH PRZEZNACZONYCH DO TYCH POJAZDÓW\n(„DYREKTYWA RAMOWA”) (DZ. URZ. UE L 263 Z 09.10.2007, STR. 1, Z PÓŹN. ZM.)\n1. Kategoria M: pojazdy samochodowe przeznaczone do przewozu osób mające co najmniej cztery koła, w tym:\n1) kategoria M\n1\n: pojazdy do przewozu osób, mające nie więcej niż osiem miejsc oprócz siedzenia kierowcy;\n2) kategoria M\n2\n: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia",
+      "citation": "załącznik nr 2 do ustawy – Prawo o ruchu drogowym"
+    },
+    {
+      "id": "prd-annex-2-p2",
+      "sourceId": "prd",
+      "kind": "annex",
+      "number": "2",
+      "part": 2,
+      "text": "kierowcy i mające maksymalną masę całkowitą nieprzekraczającą 5 t;\n3) kategoria M\n3\n: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą przekraczającą 5 t.\n2. Kategoria N: pojazdy samochodowe mające co najmniej cztery koła i zaprojektowane i wykonane do przewozu\nładunków, w tym:\n1) kategoria N\n1\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą nieprzekraczającą 3,5 t;\n2) kategoria N\n2\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 3,5 t, ale nieprzekraczającą 12 t;\n3) kategoria N\n3\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 12 t.\n3. Kategoria O: przyczepy, w tym:\n1) kategoria O\n1\n: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;\n2) kategoria O\n2\n: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;\n3) kategoria O\n3\n: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;\n4) kategoria O\n4\n: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.\n4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:\n1) kategoria L1e – motorowery dwukołowe;\n2) kategoria L2e – motorowery trójkołowe;\n3) kategoria L3e – motocykle dwukołowe bez bocznego wózka;",
+      "citation": "załącznik nr 2 do ustawy – Prawo o ruchu drogowym"
+    },
+    {
+      "id": "prd-annex-2-p3",
+      "sourceId": "prd",
+      "kind": "annex",
+      "number": "2",
       "part": 3,
-      "text": ": pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą nieprzekraczającą 5 t;\n3) kategoria M\n3\n: pojazdy zaprojektowane i wykonane do przewozu osób, mające więcej niż osiem miejsc oprócz siedzenia\nkierowcy i mające maksymalną masę całkowitą przekraczającą 5 t.\n2. Kategoria N: pojazdy samochodowe mające co najmniej cztery koła i zaprojektowane i wykonane do przewozu\nładunków, w tym:\n1) kategoria N\n1\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą nieprzekraczającą 3,5 t;\n2) kategoria N\n2\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 3,5 t, ale nieprzekraczającą 12 t;\n3) kategoria N\n3\n: pojazdy zaprojektowane i wykonane do przewozu ładunków i mające maksymalną masę całkowitą przekraczającą 12 t.\n3. Kategoria O: przyczepy, w tym:\n1) kategoria O\n1\n: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 750 kg;\n2) kategoria O\n2\n: przyczepy o maksymalnej masie całkowitej przekraczającej 750 kg, ale nieprzekraczającej 3,5 t;\n3) kategoria O\n3\n: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 10 t;\n4) kategoria O\n4\n: przyczepy o maksymalnej masie całkowitej przekraczającej 10 t.\n4. Kategoria L: pojazdy dwukołowe lub trójkołowe, niektóre pojazdy czterokołowe, w tym:\n1) kategoria L1e – motorowery dwukołowe;\n2) kategoria L2e – motorowery trójkołowe;",
-      "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
+      "text": "4) kategoria L4e – motocykle dwukołowe z bocznym wózkiem;\n5) kategoria L5e – motocykle trójkołowe;\n6) kategoria L6e – czterokołowce lekkie;\n7) kategoria L7e – czterokołowce.\nDo kategorii L nie mogą być zaliczone pojazdy:\na) których maksymalna prędkość konstrukcyjna nie przekracza 6 km/h,\nb) przeznaczone do kierowania przez osobę pieszą,\nc) ciągniki i maszyny używane do celów rolniczych lub podobnych,\nd) rowery i wózki rowerowe.\n5. Kategoria T: ciągniki rolnicze, w tym:\n1) kategoria T\n1\n: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające oś położoną najbliżej kierowcy, o minimalnym rozstawie kół nie mniejszym niż 1150 mm, masę własną, w stanie gotowości\ndo jazdy, przekraczającą 600 kg i prześwit nie większy niż 1000 mm. W przypadku ciągników ze zmianą pozycji\nkierowcy (zmiana położenia siedzenia i koła kierownicy), osią położoną najbliżej kierowcy musi być oś z zamontowanymi oponami o największej średnicy;\n2) kategoria T\n2\n: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające minimalny\nrozstaw kół mniejszy niż 1150 mm, masę własną, w stanie gotowości do jazdy, przekraczającą 600 kg i prześwit nie\nwiększy niż 600 mm. W przypadku gdy wysokość środka ciężkości ciągnika (mierzona względem podłoża) podzielona\nprzez minimalny rozstaw kół każdej osi przekracza 0,90, maksymalna prędkość konstrukcyjna jest ograniczona do\n30 km/h;\n3) kategoria T\n3",
+      "citation": "załącznik nr 2 do ustawy – Prawo o ruchu drogowym"
     },
     {
-      "id": "prd-annex-1-p4",
+      "id": "prd-annex-2-p4",
       "sourceId": "prd",
       "kind": "annex",
-      "number": "1",
+      "number": "2",
       "part": 4,
-      "text": "3) kategoria L3e – motocykle dwukołowe bez bocznego wózka;\n4) kategoria L4e – motocykle dwukołowe z bocznym wózkiem;\n5) kategoria L5e – motocykle trójkołowe;\n6) kategoria L6e – czterokołowce lekkie;\n7) kategoria L7e – czterokołowce.\nDo kategorii L nie mogą być zaliczone pojazdy:\na) których maksymalna prędkość konstrukcyjna nie przekracza 6 km/h,\nb) przeznaczone do kierowania przez osobę pieszą,\nc) ciągniki i maszyny używane do celów rolniczych lub podobnych,\nd) rowery i wózki rowerowe.\n5. Kategoria T: ciągniki rolnicze, w tym:\n1) kategoria T\n1\n: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające oś położoną najbliżej kierowcy, o minimalnym rozstawie kół nie mniejszym niż 1150 mm, masę własną, w stanie gotowości\ndo jazdy, przekraczającą 600 kg i prześwit nie większy niż 1000 mm. W przypadku ciągników ze zmianą pozycji\nkierowcy (zmiana położenia siedzenia i koła kierownicy), osią położoną najbliżej kierowcy musi być oś z zamontowanymi oponami o największej średnicy;\n2) kategoria T\n2\n: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h, mające minimalny\nrozstaw kół mniejszy niż 1150 mm, masę własną, w stanie gotowości do jazdy, przekraczającą 600 kg i prześwit nie\nwiększy niż 600 mm. W przypadku gdy wysokość środka ciężkości ciągnika (mierzona względem podłoża) podzielona\nprzez minimalny rozstaw kół każdej osi przekracza 0,90, maksymalna prędkość konstrukcyjna jest ograniczona do\n30 km/h;\n3) kategoria T\n3",
-      "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
-    },
-    {
-      "id": "prd-annex-1-p5",
-      "sourceId": "prd",
-      "kind": "annex",
-      "number": "1",
-      "part": 5,
       "text": ": ciągniki kołowe o maksymalnej prędkości konstrukcyjnej nieprzekraczającej 40 km/h i masie własnej,\nw stanie gotowości do jazdy, nieprzekraczającej 600 kg;\n4) kategoria T\n4\n: ciągniki kołowe specjalnej konstrukcji o maksymalnej prędkości konstrukcyjnej nieprzekraczającej\n40 km/h, w ramach której ze względu na prześwit i szerokość wyróżnia się kategorie T\n4.1, T\n4.2,\noraz T\n4.3;\n5) kategoria T\n5\n: ciągniki kołowe o maksymalnej prędkości konstrukcyjnej przekraczającej 40 km/h.\n6. Kategoria C: ciągniki gąsienicowe, w tym ciągniki kategorii C\n1, C\n2, C\n3, C\n4, C\n5\n– według kryteriów podziału jak dla kategorii T. W ramach kategorii C\n4\nwyróżnia się kategorie C\n4.1, C\n4.2,\noraz C\n4.3\nwedług podziału jak dla kategorii T\n4.1, T\n4.2,\noraz T\n4.3.\n7. Kategoria R: przyczepy rolnicze, w tym:\n1) kategoria R\n1\n: przyczepy o maksymalnej masie całkowitej nieprzekraczającej 1,5 t;\n2) kategoria R\n2\n: przyczepy o maksymalnej masie całkowitej przekraczającej 1,5 t, ale nieprzekraczającej 3,5 t;\n3) kategoria R\n3\n: przyczepy o maksymalnej masie całkowitej przekraczającej 3,5 t, ale nieprzekraczającej 21 t;\n4) kategoria R\n4\n: przyczepy o maksymalnej masie całkowitej przekraczającej 21 t.\nKażda kategoria przyczep oznaczona jest także indeksem „a” lub „b”, zależnie od jej konstrukcyjnej prędkości:\n– „a” dla przyczep o maksymalnej prędkości konstrukcyjnej mniejszej lub równej 40 km/h,\n– „b” dla przyczep o maksymalnej prędkości konstrukcyjnej większej niż 40 km/h.\n–",
-      "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
+      "citation": "załącznik nr 2 do ustawy – Prawo o ruchu drogowym"
     },
     {
-      "id": "prd-annex-1-p6",
+      "id": "prd-annex-2-p5",
       "sourceId": "prd",
       "kind": "annex",
-      "number": "1",
-      "part": 6,
+      "number": "2",
+      "part": 5,
       "text": "kategorie pojazdów według wymagań homologacyjnych określają przepisy rozporządzenia 2018/858, rozporządzenia\n168/2013 oraz rozporządzenia 167/2013.",
-      "citation": "załącznik nr 1 do ustawy – Prawo o ruchu drogowym"
+      "citation": "załącznik nr 2 do ustawy – Prawo o ruchu drogowym"
     }
   ]
 }

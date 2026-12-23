@@ -1,8 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { PACKS } from './packs/index.js'
 import { LegalSearchIndex } from './search.js'
-import type { ActIndex } from './types.js'
+import type { ActIndex, LegalSource } from './types.js'
 
 /** Default location of the versioned index files shipped with the package. */
 export const DEFAULT_DATA_DIR = path.join(
@@ -29,18 +30,37 @@ export function writeActIndex(dataDir: string, index: ActIndex): void {
   fs.writeFileSync(indexPath(dataDir, index.act.sourceId), `${JSON.stringify(index, null, 1)}\n`)
 }
 
-/** Everything a consumer (agent, MCP server) needs: acts metadata plus a search index. */
+/** Index files of one pack live in `<dataDir>/<packId>/`. */
+export function packDir(dataDir: string, packId: string): string {
+  return path.join(dataDir, packId)
+}
+
+/** Everything a consumer (agent, MCP server) needs: acts metadata, their sources and a search index. */
 export interface LegalKnowledgeBase {
   acts: ActIndex[]
+  sources: LegalSource[]
   index: LegalSearchIndex
 }
 
-export function loadKnowledgeBase(dataDir: string = DEFAULT_DATA_DIR): LegalKnowledgeBase {
-  const files = fs.existsSync(dataDir)
-    ? fs.readdirSync(dataDir).filter((f) => f.endsWith('.json'))
-    : []
-  const acts = files
-    .map((file) => readActIndex(dataDir, path.basename(file, '.json')))
-    .filter((act): act is ActIndex => act !== undefined)
-  return { acts, index: new LegalSearchIndex(acts.flatMap((act) => act.chunks)) }
+export interface LoadOptions {
+  /** Limit to these packs (default: all packs) */
+  packs?: string[]
+}
+
+/** Load the indexed acts of the selected packs. Acts not synced yet are skipped. */
+export function loadKnowledgeBase(
+  dataDir: string = DEFAULT_DATA_DIR,
+  options: LoadOptions = {},
+): LegalKnowledgeBase {
+  const packs = PACKS.filter((p) => !options.packs || options.packs.includes(p.id))
+  const acts = packs.flatMap((pack) =>
+    pack.sources
+      .map((source) => readActIndex(packDir(dataDir, pack.id), source.id))
+      .filter((act): act is ActIndex => act !== undefined),
+  )
+  return {
+    acts,
+    sources: packs.flatMap((p) => p.sources),
+    index: new LegalSearchIndex(acts.flatMap((act) => act.chunks)),
+  }
 }

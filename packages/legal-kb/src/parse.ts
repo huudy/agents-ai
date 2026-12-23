@@ -1,4 +1,4 @@
-import type { LegalChunk, LegalSource } from './types.js'
+import type { LegalChunk, LegalSource, ParagraphStyle } from './types.js'
 
 /** "Dziennik Ustaw – 4 – Poz. 1226": running header on every page of a Dz.U. PDF. */
 const PAGE_HEADER = /^\s*Dziennik Ustaw\s+[–-]\s+\d+\s+[–-]\s+Poz\.\s+\d+\s*$/
@@ -7,7 +7,9 @@ const FOOTNOTE_MARKER = /^\d+\)\s*$/
 /** A structural label left alone on a line: "Art. 16a. 1.", "§ 3.", "3.", "2)", "b)". */
 const BARE_LABEL =
   /^(?:(?:Art\.|§) ?\d+[a-z]*\.(?: \d+[a-z]*\.)?|\d+[a-z]*\.|\d+[a-z]*\)|[a-z]{1,2}\))$/
-const CHAPTER = /^(Rozdział|DZIAŁ|Dział|Oddział)\s+([0-9IVXLC]+[a-z]*)\s*$/
+const CHAPTER = /^(Rozdział|DZIAŁ|Dział|Oddział)\s+([0-9IVXLC]+[a-zA-Z]*)\s*$/
+/** "Art. 46–51. (pominięte)": a range of repealed or omitted units on one line. */
+const REPEALED_RANGE = /^(?:Art\.|§)\s*\d+[a-z]*\s*[–-]\s*\d+[a-z]*\.\s*\((?:uchyl|pomin)/
 /** "Załącznik nr 2" alone on a line, or "Załącznik (nr 2) do rozporządzenia/ustawy …". */
 const ANNEX = /^Załącznik(?: nr (\d+[a-z]*))?(?:\s*$| do (?:rozporządzenia|ustawy))/
 /** "Załączniki do rozporządzenia …": a heading above several annexes, not an annex itself. */
@@ -17,6 +19,8 @@ const UNIT_START = {
   par: /^§\s*(\d+[a-z]*)\.\s*(.*)$/,
 } as const
 const USTEP_START = /^(\d+[a-z]*)\.\s+(.*)$/
+/** Codes (kodeksy, Ordynacja) divide articles into paragraphs: "Art. 2. § 1. …". */
+const ART_PARAGRAPH_START = /^§\s*(\d+[a-z]*)\.\s+(.*)$/
 const POINT_START = /^\d+[a-z]*\)\s/
 const REPEALED = /^\((uchylony|uchylona|uchylone|pominięty|pominięta|pominięte)\)\.?$/
 
@@ -134,16 +138,17 @@ export function parseAct(cleanText: string, source: LegalSource): LegalChunk[] {
       continue
     }
     const body = unit.lines.join('\n').trim()
-    if (body === '' || REPEALED.test(body)) continue
+    // A unit repealed as a whole starts with "(uchylony)"; anything after it is a stray heading.
+    if (body === '' || REPEALED.test(unit.lines[0]?.trim() ?? '')) continue
 
-    const ustepy = splitUstepy(unit.lines)
-    if (ustepy.length === 0) {
-      chunks.push(...sized(unit, source, undefined, body))
+    const { style, parts } = splitParagraphs(unit)
+    if (parts.length === 0) {
+      chunks.push(...sized(unit, source, undefined, undefined, body))
       continue
     }
-    for (const ustep of ustepy) {
-      if (REPEALED.test(ustep.text)) continue
-      chunks.push(...sized(unit, source, ustep.number, ustep.text))
+    for (const part of parts) {
+      if (REPEALED.test(part.text)) continue
+      chunks.push(...sized(unit, source, part.number, style, part.text))
     }
   }
   return chunks
@@ -196,12 +201,19 @@ function splitUnits(lines: string[], source: LegalSource): RawUnit[] {
       continue
     }
 
+    if (REPEALED_RANGE.test(line)) continue
+
     const chapterMatch = CHAPTER.exec(line)
     if (chapterMatch) {
-      const title = lines[i + 1] ?? ''
-      const titleIsHeading = title !== '' && !UNIT_START[source.unit].test(title)
-      chapter = `${chapterMatch[1]} ${chapterMatch[2]}${titleIsHeading ? ` ${title}` : ''}`
-      if (titleIsHeading) i++
+      // Titles may wrap over several lines; they end where the next unit or heading starts.
+      const title: string[] = []
+      while (title.length < 4) {
+        const next = lines[i + 1] ?? ''
+        if (next === '' || UNIT_START[source.unit].test(next) || CHAPTER.test(next)) break
+        title.push(next)
+        i++
+      }
+      chapter = [chapterMatch[1], chapterMatch[2], ...title].join(' ')
       continue
     }
 
@@ -222,12 +234,29 @@ function splitUnits(lines: string[], source: LegalSource): RawUnit[] {
   return units
 }
 
-function splitUstepy(lines: string[]): { number: string; text: string }[] {
+/**
+ * Split a unit into ustępy ("1.") or, for articles of codes, into paragraphs ("§ 1.").
+ * The style is decided by how the unit's text starts.
+ */
+function splitParagraphs(unit: RawUnit): {
+  style: ParagraphStyle
+  parts: { number: string; text: string }[]
+} {
+  const first = unit.lines.find((l) => l.trim() !== '') ?? ''
+  const style: ParagraphStyle =
+    unit.kind === 'art' && ART_PARAGRAPH_START.test(first) ? 'par' : 'ust'
+  return {
+    style,
+    parts: splitNumbered(unit.lines, style === 'par' ? ART_PARAGRAPH_START : USTEP_START),
+  }
+}
+
+function splitNumbered(lines: string[], marker: RegExp): { number: string; text: string }[] {
   const ustepy: { number: string; lines: string[] }[] = []
   let last: string | undefined
 
   for (const line of lines) {
-    const match = USTEP_START.exec(line)
+    const match = marker.exec(line)
     const number = match?.[1]
     const isNext =
       number !== undefined &&
@@ -250,6 +279,7 @@ function sized(
   unit: RawUnit,
   source: LegalSource,
   paragraph: string | undefined,
+  paragraphStyle: ParagraphStyle | undefined,
   text: string,
 ): LegalChunk[] {
   const parts = splitAtPoints(text, MAX_CHUNK_CHARS)
@@ -258,6 +288,7 @@ function sized(
       kind: unit.kind,
       number: unit.number,
       paragraph,
+      paragraphStyle,
       part: parts.length > 1 ? index + 1 : undefined,
       chapter: unit.chapter,
       text: part,
@@ -304,6 +335,7 @@ function annexChunks(unit: RawUnit, source: LegalSource): LegalChunk[] {
       kind: 'annex',
       number: unit.number,
       paragraph: undefined,
+      paragraphStyle: undefined,
       part: parts.length > 1 ? index + 1 : undefined,
       chapter: undefined,
       text,
@@ -317,17 +349,24 @@ function makeChunk(
     kind: LegalChunk['kind']
     number: string
     paragraph: string | undefined
+    paragraphStyle: ParagraphStyle | undefined
     part: number | undefined
     chapter: string | undefined
     text: string
   },
 ): LegalChunk {
-  const citation = formatCitation(source, unit.kind, unit.number, unit.paragraph)
+  const citation = formatCitation(
+    source,
+    unit.kind,
+    unit.number,
+    unit.paragraph,
+    unit.paragraphStyle,
+  )
   const id = [
     source.id,
     unit.kind,
     unit.number,
-    unit.paragraph && `ust${unit.paragraph}`,
+    unit.paragraph && `${unit.paragraphStyle === 'par' ? 'par' : 'ust'}${unit.paragraph}`,
     unit.part && `p${unit.part}`,
   ]
     .filter(Boolean)
@@ -338,6 +377,7 @@ function makeChunk(
     kind: unit.kind,
     number: unit.number,
     ...(unit.paragraph !== undefined && { paragraph: unit.paragraph }),
+    ...(unit.paragraphStyle === 'par' && { paragraphStyle: 'par' as const }),
     ...(unit.part !== undefined && { part: unit.part }),
     ...(unit.chapter !== undefined && { chapter: unit.chapter }),
     text: unit.text,
@@ -350,6 +390,7 @@ export function formatCitation(
   kind: LegalChunk['kind'],
   number: string,
   paragraph?: string,
+  paragraphStyle?: ParagraphStyle,
 ): string {
   const head =
     kind === 'annex'
@@ -357,6 +398,6 @@ export function formatCitation(
       : kind === 'art'
         ? `art. ${number}`
         : `§ ${number}`
-  const ust = paragraph ? ` ust. ${paragraph}` : ''
+  const ust = paragraph ? (paragraphStyle === 'par' ? ` § ${paragraph}` : ` ust. ${paragraph}`) : ''
   return kind === 'annex' ? `${head} ${source.citeName}` : `${head}${ust} ${source.citeName}`
 }
