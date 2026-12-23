@@ -1,0 +1,20 @@
+{
+  "name": "@agents/law-agent",
+  "version": "0.1.0",
+  "description": "Explains exam questions and answers follow-ups from current Polish law, with verified citations",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "batch": "bun run src/cli.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@agents/legal-kb": "workspace:*",
+    "@anthropic-ai/sdk": "^1.23.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.14",
+    "typescript": "^5.7.2"
+  }
+}
