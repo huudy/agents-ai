@@ -10,6 +10,15 @@ export interface LegalSource {
   citeName: string
   /** Top-level unit: articles ("Art.") in statutes, paragraphs ("§") in regulations */
   unit: 'art' | 'par'
+  /** How people refer to the act in free text, used to resolve citations ("Ustawa prawo o ruchu drogowym") */
+  aliases?: RegExp[]
+}
+
+/** A domain pack: a named set of acts answered together (driving, tax, …). */
+export interface LegalPack {
+  id: string
+  title: string
+  sources: LegalSource[]
 }
 
 /** Which text of the act was indexed and what legal state it reflects. */
@@ -43,8 +52,10 @@ export interface LegalChunk {
   kind: 'art' | 'par' | 'annex'
   /** Article / paragraph / annex number, e.g. "33", "5a" */
   number: string
-  /** Ustęp number when the unit is split into ustępy */
+  /** Ustęp number ("ust. 2"), or paragraph number ("§ 2") in articles of codes */
   paragraph?: string
+  /** "par" when `paragraph` is a § of a code's article; absent for ustępy */
+  paragraphStyle?: ParagraphStyle
   /** Part index when a long ustęp was split (1-based) */
   part?: number
   chapter?: string
@@ -52,6 +63,9 @@ export interface LegalChunk {
   /** Ready-to-quote citation, e.g. "art. 33 ust. 1 ustawy o kierujących pojazdami" */
   citation: string
 }
+
+/** How an article is subdivided: ustępy ("ust. 1") or code paragraphs ("§ 1"). */
+export type ParagraphStyle = 'ust' | 'par'
 
 export interface ActIndex {
   schemaVersion: 1

@@ -1,5 +1,9 @@
 # Legal index changelog
 
+## 2026-12-23
+- tax: new pack, indexed pit DU/2026/592, cit DU/2026/554, vat DU/2026/1263, op DU/2026/622, ryczalt DU/2025/843, sus DU/2026/1474
+- driving: index files moved to data/driving/, re-parsed (code § paragraphs, repealed units without stray headings)
+
 ## 2026-12-22
 - znaki: indexed DU/2019/2310 (rozporządzenie w sprawie znaków i sygnałów drogowych)
 - warunki-techniczne: indexed DU/2024/502 (rozporządzenie w sprawie warunków technicznych pojazdów)

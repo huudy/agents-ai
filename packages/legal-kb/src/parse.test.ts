@@ -145,6 +145,51 @@ describe('parseAct', () => {
     expect(parsed[1]?.text).toContain('Zadania egzaminacyjne i kryteria oceny')
   })
 
+  test('splits articles of codes into § paragraphs with "art. N § M" citations', () => {
+    const code: LegalSource = { ...statute, id: 'op', citeName: 'ustawy – Ordynacja podatkowa' }
+    const text = [
+      'DZIAŁ I',
+      'Przepisy ogólne',
+      'Art. 1. Ustawa normuje zobowiązania podatkowe.',
+      'Art. 2. § 1. Przepisy ustawy stosuje się do podatków.',
+      '§ 2. Przepisy działu III stosuje się także do opłat.',
+      '§ 3. (uchylony)',
+      'Art. 3. 1. Ustęp w artykule kodeksu bez paragrafów.',
+    ].join('\n')
+    const parsed = parseAct(text, code)
+    expect(parsed.map((c) => c.id)).toEqual([
+      'op-art-1',
+      'op-art-2-par1',
+      'op-art-2-par2',
+      'op-art-3-ust1',
+    ])
+    expect(parsed[1]).toMatchObject({
+      paragraph: '1',
+      paragraphStyle: 'par',
+      chapter: 'DZIAŁ I Przepisy ogólne',
+    })
+    expect(parsed[2]?.citation).toBe('art. 2 § 2 ustawy – Ordynacja podatkowa')
+    expect(parsed[3]?.citation).toBe('art. 3 ust. 1 ustawy – Ordynacja podatkowa')
+  })
+
+  test('skips repealed units, repealed ranges and letter-suffixed headings', () => {
+    const text = [
+      'Art. 1. Treść.',
+      'Art. 25a. (uchylony)',
+      'Rozdział 5b',
+      'Opodatkowanie dochodów nieznajdujących pokrycia w ujawnionych źródłach',
+      'lub pochodzących ze źródeł nieujawnionych',
+      'Art. 45d. (uchylony)',
+      'Art. 46–51. (pominięte)',
+      'DZIAŁ XA',
+      'Odpowiedzialność podatkowa nabywcy',
+      'Art. 105a. 1. Nabywca odpowiada solidarnie.',
+    ].join('\n')
+    const parsed = parseAct(text, statute)
+    expect(parsed.map((c) => c.id)).toEqual(['ukp-art-1', 'ukp-art-105a-ust1'])
+    expect(parsed[1]?.chapter).toBe('DZIAŁ XA Odpowiedzialność podatkowa nabywcy')
+  })
+
   test('splits long ustępy only at point boundaries', () => {
     const points = Array.from({ length: 40 }, (_, i) => `${i + 1}) ${'warunek '.repeat(12)}`)
     const text = ['Art. 1. 1. Wymagania:', ...points].join('\n')

@@ -58,20 +58,20 @@ const SIMILARITY_MINOR = 0.6
 /** Minimum similarity for pointing at the closest current provision. */
 const SUGGESTION_MIN = 0.5
 
-/** Act names as written by humans → source ids. Order matters: specific before generic. */
-const ACT_PATTERNS: [RegExp, string][] = [
-  [/kieruj[aą]c\w* pojazdami/i, 'ukp'],
-  [/znak[óo]w i sygna[łl][óo]w/i, 'znaki'],
-  [/warunk[óo]w technicznych pojazd[óo]w/i, 'warunki-techniczne'],
-  [/egzaminowani/i, 'egzaminowanie'],
-  [/uzyskiwania uprawnie[ńn] przez instruktor/i, 'instruktorzy'],
-  [/szkoleni\w* os[óo]b ubiegaj/i, 'szkolenie'],
-  [/prawo? o ruchu drogowym|ruchu drogowym/i, 'prd'],
-]
-
+/**
+ * Resolve a free-text act name ("Ustawa prawo o ruchu drogowym") to a source id using each
+ * source's aliases. When several match, the longest match wins (the most specific name).
+ */
 export function resolveSourceId(actHint: string, sources: LegalSource[]): string | undefined {
-  const known = new Set(sources.map((s) => s.id))
-  return ACT_PATTERNS.find(([pattern, id]) => known.has(id) && pattern.test(actHint))?.[1]
+  let best: { id: string; length: number } | undefined
+  for (const source of sources) {
+    for (const alias of source.aliases ?? []) {
+      const match = alias.exec(actHint)
+      if (match && (!best || match[0].length > best.length))
+        best = { id: source.id, length: match[0].length }
+    }
+  }
+  return best?.id
 }
 
 /**
@@ -104,10 +104,13 @@ function parseBlock(block: string): ParsedBasis | undefined {
   }
 
   // "Art. 17. 1. Ustawa …" or "ustawa …, art. 8 ust. 1 pkt 3"
+  // Also a code's "Art. 22. § 1." / "art. 22 § 1".
   const unit =
-    /(?:Art\.|art\.|§)\s*(\d+[a-z]*)\.?(?:\s+(\d+[a-z]*)\.|\s+ust\.\s*(\d+[a-z]*))?/.exec(head)
+    /(?:Art\.|art\.|§)\s*(\d+[a-z]*)\.?(?:\s+(\d+[a-z]*)\.|\s+ust\.\s*(\d+[a-z]*)|\s+§\s*(\d+[a-z]*))?/.exec(
+      head,
+    )
   if (!unit?.[1]) return undefined
-  const paragraph = unit[2] ?? unit[3]
+  const paragraph = unit[2] ?? unit[3] ?? unit[4]
   // The act name may come before or after the unit, so the whole head serves as the hint.
   const actHint = `${head.slice(0, unit.index)} ${head.slice((unit.index ?? 0) + unit[0].length)}`
     .replace(/\s+/g, ' ')
@@ -193,10 +196,11 @@ function verifyParsed(
 
   // Reference text: the whole cited unit (quotes may span ustępy) plus any other units the
   // quote itself labels, e.g. "Art. 22. 6. … Art. 23. 2. …".
+  const unitKind = sources.find((s) => s.id === sourceId)?.unit ?? 'art'
   const otherUnits =
     parsed.kind === 'annex'
       ? []
-      : quotedUnitNumbers(parsed.quote).filter((n) => n !== parsed.number)
+      : quotedUnitNumbers(parsed.quote, unitKind).filter((n) => n !== parsed.number)
   const reference = [...unitChunks, ...otherUnits.flatMap(unitOf)].map((c) => c.text).join('\n')
   const similarity = quoteSimilarity(parsed.quote, reference)
   // The cited unit's own number often appears in loosely written labels ("Art 33.", "Art. 6 1.").
@@ -257,16 +261,20 @@ export function locateQuote(
     consider(citation, hit.chunk.text)
     const unit = index.getUnit(sourceId, number, kind)
     if (unit.length > 1) {
-      const unitCitation = kind === 'annex' ? citation : citation.replace(/ ust\. \S+/, '')
+      const unitCitation = kind === 'annex' ? citation : citation.replace(/ (?:ust\.|§) \S+/, '')
       consider(unitCitation, unit.map((c) => c.text).join('\n'))
     }
   }
   return best
 }
 
-/** Unit labels written inside a quote: "Art. 23. 2." -> "23". */
-function quotedUnitNumbers(quote: string): string[] {
-  return [...new Set([...quote.matchAll(UNIT_LABEL)].map((m) => m[1] ?? ''))].filter(Boolean)
+/**
+ * Top-level unit labels written inside a quote: "Art. 23. 2." -> "23". Only the act's own
+ * unit kind counts, so a code's "§ 1" inside an article is not mistaken for another unit.
+ */
+function quotedUnitNumbers(quote: string, unit: 'art' | 'par'): string[] {
+  const label = unit === 'art' ? /[Aa]rt\.\s*(\d+[a-z]*)\./g : /§\s*(\d+[a-z]*)\./g
+  return [...new Set([...quote.matchAll(label)].map((m) => m[1] ?? ''))].filter(Boolean)
 }
 
 function pickParagraph(chunks: LegalChunk[], paragraph: string | undefined): LegalChunk[] {
