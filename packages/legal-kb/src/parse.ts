@@ -2,6 +2,19 @@ import type { LegalChunk, LegalSource, ParagraphStyle } from './types.js'
 
 /** "Dziennik Ustaw – 4 – Poz. 1226": running header on every page of a Dz.U. PDF. */
 const PAGE_HEADER = /^\s*Dziennik Ustaw\s+[–-]\s+\d+\s+[–-]\s+Poz\.\s+\d+\s*$/
+/** "©Kancelaria Sejmu s. 2/323": running header of a unified text (tekst ujednolicony) from ISAP. */
+const UNIFIED_PAGE_HEADER = /^\s*©\s*Kancelaria Sejmu\s+s\.\s*\d+\/\d+\s*$/
+/** The preparation date printed right under every unified-text page header. */
+const UNIFIED_PAGE_DATE = /^\s*\d{4}-\d{2}-\d{2}\s*$/
+/** Start of the unified text's "Opracowano na podstawie: t.j. Dz. U. …" side note (page 1 only). */
+const UNIFIED_BASIS_START = /^\s*Opracowano\s+na\b/
+/** A number alone on a line, possibly ending the sentence: "1.", "12a;", "3)". */
+const WRAPPED_NUMBER = /^\d+[a-z]*[.;,)]?$/
+/** A line ending with a word that must be followed by a number: "w pkt", "w ust.", "art.", "lit.", "§". */
+const REFERENCE_END = /(?:\b(?:pkt|ust\.|art\.|lit\.|poz\.|nr)|§)$/
+/** Wording only Kancelaria Sejmu's footnotes use: "W tym brzmieniu obowiązuje…", "Wejdzie w życie z dniem…", "odnośniku 10". */
+const UNIFIED_FOOTNOTE_TEXT =
+  /^\s*(?:W\s+tym\s+brzmieniu\s+obowiązuje|Wejd(?:zie|ą)\s+w\s+życie\s+z\s+dniem)|\bodnośnik(?:u|a|iem)?\s+\d+/
 /** A footnote reference or footnote start rendered on its own line, e.g. "50)". */
 const FOOTNOTE_MARKER = /^\d+\)\s*$/
 /** A structural label left alone on a line: "Art. 16a. 1.", "§ 3.", "3.", "2)", "b)". */
@@ -51,14 +64,47 @@ export function cleanPdfText(raw: string): string {
   const lines = raw.replace(/\r\n?/g, '\n').split('\n')
   const kept: string[] = []
   let inFootnote = false
+  let inBasisNote = false
+  let afterUnifiedHeader = false
+  let unified = false
+  /** kept.length at the last blank line of the current page: where a footnote area may begin */
+  let keptAtBlank = 0
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i] ?? ''
-    if (PAGE_HEADER.test(line)) {
+    if (PAGE_HEADER.test(line) || UNIFIED_PAGE_HEADER.test(line)) {
       inFootnote = false
+      inBasisNote = false
+      afterUnifiedHeader = UNIFIED_PAGE_HEADER.test(line)
+      unified ||= afterUnifiedHeader
+      keptAtBlank = kept.length
       continue
     }
-    if (inFootnote || line.trim() === '') continue
+    if (line.trim() === '') {
+      if (!inFootnote) keptAtBlank = kept.length
+      continue
+    }
+    if (afterUnifiedHeader) {
+      afterUnifiedHeader = false
+      if (UNIFIED_PAGE_DATE.test(line)) continue
+    }
+    if (unified && !inFootnote) {
+      const noteEnd = marginNoteEnd(lines, i)
+      if (noteEnd !== undefined) {
+        i = noteEnd
+        continue
+      }
+      // A footnote continued from the previous page has no "N)" marker. Its wording gives it away;
+      // everything since the blank line above it belongs to the footnote area.
+      if (UNIFIED_FOOTNOTE_TEXT.test(line)) {
+        kept.length = keptAtBlank
+        inFootnote = true
+        continue
+      }
+    }
+    // The basis note runs until the next page header; it is metadata, read by parseUnifiedHeader.
+    if (UNIFIED_BASIS_START.test(line)) inBasisNote = true
+    if (inFootnote || inBasisNote) continue
 
     const previous = kept[kept.length - 1]
     if (FOOTNOTE_MARKER.test(line)) {
@@ -77,6 +123,13 @@ export function cleanPdfText(raw: string): string {
     const normalized = line.replace(/[ \t ]+/g, ' ').trim()
     if (previous !== undefined && /\p{L}-$/u.test(previous) && /^\p{Ll}/u.test(normalized)) {
       kept[kept.length - 1] = previous.slice(0, -1) + normalized
+    } else if (
+      previous !== undefined &&
+      WRAPPED_NUMBER.test(normalized) &&
+      REFERENCE_END.test(previous)
+    ) {
+      // "… niewymienionym w pkt" / "1.": a reference wrapped to the next line, not a new ustęp.
+      kept[kept.length - 1] = `${previous} ${normalized}`
     } else if (
       previous !== undefined &&
       (BARE_LABEL.test(previous) || /^[;,.)]/.test(normalized))
@@ -102,6 +155,118 @@ export function parseLegalStateDate(text: string): string | undefined {
   const month = MONTHS[monthName?.toLowerCase() ?? '']
   if (!day || !month || !year) return undefined
   return `${year}-${month}-${day.padStart(2, '0')}`
+}
+
+/** Longest line of a margin note; the note column is narrow, provisions use the full width. */
+const MARGIN_NOTE_LINE = 30
+const MARGIN_NOTE_MAX_LINES = 14
+/** First line of an article, §, ustęp or point: where a unit's own wording begins. */
+/** Nothing but an optional article/§ label: "", "Art. 91. " */
+const LABEL_ONLY = /^\s*(?:(?:Art\.|§)\s*\d+[a-z]*\.\s*)?$/
+const UNIT_LINE =
+  /^\s*(?:Art\.\s*\d+[a-z]*\.|§\s*\d+[a-z]*\.|\d+[a-z]*\.\s|\d+[a-z]*\)\s|[a-z]{1,2}\)\s)/
+/** "Nowe brzmienie …", "Dodany ust. …", "Przepis uchylający …", "Zmiana w pkt …", "Uchylenie …" */
+const MARGIN_NOTE_START = /^\s*(?:Nowe\s+brzmienie|Dodan[aeyi]|Przepis|Zmian[ay]|Uchyl)/
+
+/**
+ * A unified text announces changes not yet in force in a narrow margin column:
+ * "Nowe brzmienie / pkt 12 w ust. 1 w / art. 53 wejdzie w / życie z dn. / 1.01.2027 r. (Dz. / U. z 2026 r. poz. / 875)."
+ * Returns the index of the note's last line when a note starts at `start`.
+ */
+function marginNoteEnd(lines: string[], start: number): number | undefined {
+  if (!MARGIN_NOTE_START.test(lines[start] ?? '')) return undefined
+  const parts: string[] = []
+  for (let i = start; i < lines.length && i < start + MARGIN_NOTE_MAX_LINES; i++) {
+    const line = (lines[i] ?? '').trim()
+    if (line === '' || line.length > MARGIN_NOTE_LINE) return undefined
+    parts.push(line)
+    if (/\d\)\.?$/.test(line)) {
+      const note = parts.join(' ').replace(/\s+/g, ' ')
+      return /w\s+życie\s+z\s+(?:dn\.|dniem)/.test(note) && /poz\.\s*\d+\)/.test(note)
+        ? i
+        : undefined
+    }
+  }
+  return undefined
+}
+
+/**
+ * Text in force on the unified text's date. Kancelaria Sejmu marks a pending change by keeping
+ * the current wording in [square brackets] next to the future wording in <angle brackets>.
+ */
+export function currentWording(text: string): string {
+  const paired = text.replace(/<[^<>]*>/g, '').replace(/\[([^[\]]*)\]/g, '$1')
+  const lines = dropUnpairedClosers(paired.split('\n'))
+    .join('\n')
+    .replace(/[<>]/g, '')
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line !== '')
+  return joinBareLabels(lines).join('\n')
+}
+
+/**
+ * PDF extraction sometimes loses an opening "<". A ">" that ends a unit closes future wording of
+ * that whole unit: blank it from the unit's first line. A ">" right after a label ("Art. 91. >1. …")
+ * closes wording that ended before this unit: drop just the character.
+ */
+function dropUnpairedClosers(lines: string[]): string[] {
+  const out = [...lines]
+  for (let i = 0; i < out.length; i++) {
+    const line = out[i] ?? ''
+    const marker = line.indexOf('>')
+    if (marker < 0) continue
+    if (LABEL_ONLY.test(line.slice(0, marker))) {
+      out[i] = line.slice(0, marker) + line.slice(marker + 1).trimStart()
+      continue
+    }
+    let start = i
+    while (start > 0 && !UNIT_LINE.test(out[start] ?? '')) start--
+    out.fill('', start, i + 1)
+  }
+  return out
+}
+
+/** "[3." then a footnote reference then the text: once the bracket is gone, join the lone label with its text. */
+function joinBareLabels(lines: string[]): string[] {
+  const joined: string[] = []
+  for (const line of lines) {
+    const previous = joined[joined.length - 1]
+    if (previous !== undefined && BARE_LABEL.test(previous))
+      joined[joined.length - 1] = `${previous} ${line}`
+    else joined.push(line)
+  }
+  return joined
+}
+
+export interface UnifiedHeader {
+  /** Date the unified text was prepared (ISO), printed under the first page header */
+  stateDate: string
+  /** ELIs the text is based on: the consolidated text first, then every amending act merged into it */
+  basis: string[]
+}
+
+/**
+ * Read the header of a unified text (tekst ujednolicony) prepared by Kancelaria Sejmu:
+ * "©Kancelaria Sejmu s. 1/323 / 2026-12-22" and the side note
+ * "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, …".
+ * Works on raw PDF text (before cleanPdfText, which drops both).
+ */
+export function parseUnifiedHeader(raw: string): UnifiedHeader | undefined {
+  const date = /©\s*Kancelaria Sejmu\s+s\.\s*1\/\d+\s*\n\s*(\d{4}-\d{2}-\d{2})/.exec(raw)?.[1]
+  const note = /Opracowano\s+na\s+podstawie:\s*([\s\S]*?)\n\s*\n/.exec(raw)?.[1]
+  if (!date || !note) return undefined
+  const flat = note.replace(/\s+/g, ' ')
+  const basis: string[] = []
+  for (const [, year, positions] of flat.matchAll(/z (\d{4}) r\. poz\. ([\d, ]+)/g)) {
+    for (const pos of (positions ?? '')
+      .split(',')
+      .map((p) => p.trim())
+      .filter(Boolean)) {
+      basis.push(`DU/${year}/${pos}`)
+    }
+  }
+  return basis.length > 0 ? { stateDate: date, basis } : undefined
 }
 
 /**

@@ -26,9 +26,10 @@ export interface ActVersion {
   sourceId: string
   baseEli: string
   title: string
-  /** ELI of the indexed text: the latest consolidated text, or the base act when none exists */
+  /** ELI of the indexed text: the latest consolidated text, or the base act when none exists or the text is unified */
   textEli: string
-  textKind: 'consolidated' | 'original'
+  /** unified: tekst ujednolicony from ISAP – not an official text, but has every amendment in force merged in */
+  textKind: 'consolidated' | 'unified' | 'original'
   /** Amendments published on or after this date are NOT reflected in the text (ISO date) */
   legalStateDate: string
   /** Direct link to the indexed PDF */
