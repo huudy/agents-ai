@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "instruktorzy",
+  "baseTextEli": "DU/2019/1200",
+  "amendments": [
+    {
+      "eli": "DU/2024/1025",
+      "entryIntoForce": "2024-07-12",
+      "changes": [
+        { "op": "replaceAnnex", "annex": "4", "from": "1" },
+        { "op": "replaceAnnex", "annex": "5", "from": "2" }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 import { describe, expect, test } from 'bun:test'
-import { cleanPdfText, compareUnitNumbers, parseAct, parseLegalStateDate } from './parse.js'
+import {
+  cleanPdfText,
+  compareUnitNumbers,
+  currentWording,
+  parseAct,
+  parseLegalStateDate,
+  parseUnifiedHeader,
+  selectCurrentVersions,
+} from './parse.js'
 import type { LegalSource } from './types.js'
 
 const statute: LegalSource = {
@@ -216,5 +224,107 @@ describe('helpers', () => {
     const order = ['80', '80b', '80c', '80ca', '80cc', '80d', '81']
     const shuffled = [...order].reverse().sort(compareUnitNumbers)
     expect(shuffled).toEqual(order)
+  })
+})
+
+describe('unified text (tekst ujednolicony)', () => {
+  test('currentWording keeps [current] wording and drops <future> wording, also when "<" was lost', () => {
+    const text = [
+      'Art. 53. 1. Pojazdem uprzywilejowanym może być:',
+      '[12) jednostki – na podstawie zezwolenia.]',
+      '<12) jednostki – na podstawie nowego zezwolenia.>',
+      'Art. 53a. Dopuszcza się poruszanie po pasach',
+      'dla autobusów.>',
+      'Art. 54. 1. Pojazd wysyła sygnały.',
+      'Art. 91.',
+      '>1. Okres próbny trwa 2 lata.',
+      'Art. 92. >1. Kierowca ma obowiązek.',
+      '[3.',
+      'System zapewnia funkcje.]',
+    ].join('\n')
+    expect(currentWording(text)).toBe(
+      [
+        'Art. 53. 1. Pojazdem uprzywilejowanym może być:',
+        '12) jednostki – na podstawie zezwolenia.',
+        'Art. 54. 1. Pojazd wysyła sygnały.',
+        'Art. 91. 1. Okres próbny trwa 2 lata.',
+        'Art. 92. 1. Kierowca ma obowiązek.',
+        '3. System zapewnia funkcje.',
+      ].join('\n'),
+    )
+  })
+
+  test('cleanPdfText drops a footnote continued from the previous page', () => {
+    const raw = [
+      '©Kancelaria Sejmu  s. 7/9 ',
+      '2026-12-22 ',
+      '1) zasady współpracy w zakresie: ',
+      ' ',
+      'porozumieniu  z  ministrem  na  podstawie  art.  12  ustawy ',
+      'wymienionej jako pierwsza w odnośniku 10 ogłasza komunikat. ',
+      '13)',
+      ' W tym brzmieniu obowiązuje do wejścia w życie zmiany. ',
+      '',
+      '©Kancelaria Sejmu  s. 8/9 ',
+      '2026-12-22 ',
+      'a) wydawania dowodów, ',
+    ].join('\n')
+    expect(cleanPdfText(raw)).toBe('1) zasady współpracy w zakresie:\na) wydawania dowodów,')
+  })
+
+  test('parseUnifiedHeader reads the edition date and the acts merged into the text', () => {
+    const raw =
+      '©Kancelaria Sejmu  s. 1/9 \n \n2026-12-22 \nArt. 1.\nOpracowano    na \npodstawie: t.j. \nDz.  U.  z  2024  r. \npoz.  1251,  z  2025 \nr.  poz.  820,  1006. \n\n©Kancelaria Sejmu  s. 2/9 '
+    expect(parseUnifiedHeader(raw)).toEqual({
+      stateDate: '2026-12-22',
+      basis: ['DU/2024/1251', 'DU/2025/820', 'DU/2025/1006'],
+    })
+    expect(parseUnifiedHeader('Art. 1. Bez nagłówka.')).toBeUndefined()
+  })
+
+  test('a reference number wrapped to its own line does not start a new ustęp', () => {
+    const raw = [
+      '2) 80 m – jeżeli kieruje pojazdem niewymienionym w pkt ',
+      '1. ',
+      '5. Organ zarządzający ruchem może zmienić odstęp. ',
+    ].join('\n')
+    expect(cleanPdfText(raw)).toBe(
+      '2) 80 m – jeżeli kieruje pojazdem niewymienionym w pkt 1.\n5. Organ zarządzający ruchem może zmienić odstęp.',
+    )
+  })
+
+  test('selectCurrentVersions keeps the wording in force and drops footnote bodies', () => {
+    const lines = [
+      '§ 6. 1.',
+      '7)',
+      ' Osoba informuje ośrodek o numerze w systemie teleinformatycznym.',
+      '1.',
+      '8)',
+      ' Osoba informuje ośrodek o numerze w centralnej ewidencji kierowców.',
+      '2. Ośrodek sprawdza warunki.',
+      '3.',
+      '9)',
+      ' Karty niszczy się po 5 latach.',
+      '4)',
+      '   Przez § 1 pkt 1 rozporządzenia zmieniającego, które wejdzie w życie z dniem wdrożenia rozwiązań technicznych.',
+      '7)',
+      '  W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 8.',
+      '8)',
+      '  Ze zmianą wprowadzoną przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 4.',
+      '9)',
+      '  Dodany przez § 1 pkt 9 rozporządzenia, o którym mowa w odnośniku 4; wszedł w życie z dniem 31 paździer-',
+      'nika 2016 r.',
+    ]
+    // Footnote 7: current wording. Footnote 8: future wording (via footnote 4, not in force yet).
+    // Footnote 9: in force since 2016 despite pointing at footnote 4 (and its date is hyphenated).
+    expect(selectCurrentVersions(lines, new Date('2026-12-24'))).toEqual([
+      '§ 6. 1.',
+      '7)',
+      ' Osoba informuje ośrodek o numerze w systemie teleinformatycznym.',
+      '2. Ośrodek sprawdza warunki.',
+      '3.',
+      '9)',
+      ' Karty niszczy się po 5 latach.',
+    ])
   })
 })

@@ -120,6 +120,122 @@ describe('buildActIndex', () => {
       'DU/2026/982',
     ])
   })
+
+  test('prefers the unified text and lists only amendments it has not merged or that are not in force', async () => {
+    const acts: Record<string, EliAct> = {
+      'DU/1997/602': {
+        ELI: 'DU/1997/602',
+        title: 'Prawo o ruchu drogowym',
+        status: 'akt posiada tekst jednolity',
+        announcementDate: '1997-08-12',
+        texts: [
+          { type: 'O', fileName: 'D19970602.pdf' },
+          { type: 'U', fileName: 'D19970602Lj.pdf' },
+        ],
+        references: {
+          'Inf. o tekście jednolitym': [{ id: 'DU/2024/1251' }],
+          'Akty zmieniające': [
+            { id: 'DU/2023/1', date: '2023-05-01' }, // inside the consolidated text: not even fetched
+            { id: 'DU/2025/820', date: '2025-07-25' }, // merged
+            { id: 'DU/2026/875', date: '2027-01-01' }, // merged into the basis, but not in force yet
+            { id: 'DU/2026/1700', date: '2027-02-01' }, // published after the unified text
+          ],
+        },
+      },
+      'DU/2024/1251': {
+        ELI: 'DU/2024/1251',
+        title: 'Obwieszczenie',
+        status: 'obowiązujący',
+        announcementDate: '2024-07-25',
+      },
+      'DU/2025/820': {
+        ELI: 'DU/2025/820',
+        title: 'Zmiana 820',
+        status: 'obowiązujący',
+        announcementDate: '2025-06-20',
+      },
+      'DU/2026/875': {
+        ELI: 'DU/2026/875',
+        title: 'Zmiana 875',
+        status: 'obowiązujący',
+        announcementDate: '2026-06-01',
+        entryIntoForce: '2027-01-01',
+      },
+      'DU/2026/1700': {
+        ELI: 'DU/2026/1700',
+        title: 'Zmiana 1700',
+        status: 'obowiązujący',
+        announcementDate: '2026-12-30',
+        entryIntoForce: '2027-02-01',
+      },
+    }
+    const requested: string[] = []
+    const fetchImpl = (async (input: string | URL | Request) => {
+      const url = String(input)
+      requested.push(url)
+      if (url.endsWith('/text/U/D19970602Lj.pdf')) return new Response(new Uint8Array([85]))
+      if (url.endsWith('.pdf')) return new Response(new Uint8Array([1]))
+      const act = acts[/acts\/(.+)$/.exec(url)?.[1] ?? '']
+      return act ? Response.json(act) : new Response('not found', { status: 404 })
+    }) as typeof fetch
+    const unifiedRaw = [
+      '',
+      '©Kancelaria Sejmu  s. 1/323 ',
+      ' ',
+      '2026-12-22 ',
+      'Art. 1. 1. Ustawa określa zasady ruchu.',
+      '',
+      'Opracowano    na ',
+      'podstawie: t.j. ',
+      'Dz.  U.  z  2024  r. ',
+      'poz.  1251,  z  2025 ',
+      'r.  poz.  820,  z   2026   r. ',
+      'poz.  875. ',
+      '',
+      '©Kancelaria Sejmu  s. 2/323 ',
+      ' ',
+      '2026-12-22 ',
+      '2. Druga reguła.',
+      '[3. Wiek wynosi 21 lat.]',
+      '<3. Wiek wynosi 18 lat, o ile ',
+      'spełniono warunek.>',
+      'Nowe   brzmienie ',
+      'ust. 3 w art. 1 ',
+      'wejdzie w życie z ',
+      'dn.   1.01.2027   r. ',
+      '(Dz.  U.  z  2026  r. ',
+      'poz. 875). ',
+    ].join('\n')
+    const prd: LegalSource = {
+      id: 'prd',
+      eli: 'DU/1997/602',
+      title: 'PoRD',
+      citeName: 'ustawy – Prawo o ruchu drogowym',
+      unit: 'art',
+    }
+
+    const index = await buildActIndex(
+      new EliClient({ fetch: fetchImpl, retries: 0 }),
+      prd,
+      async (pdf) => (pdf[0] === 85 ? unifiedRaw : 'Art. 1. Stary tekst.'),
+    )
+
+    expect(index.act.textKind).toBe('unified')
+    expect(index.act.textEli).toBe('DU/1997/602')
+    expect(index.act.legalStateDate).toBe('2026-12-22')
+    expect(index.act.sourceUrl).toBe(
+      'https://api.sejm.gov.pl/eli/acts/DU/1997/602/text/U/D19970602Lj.pdf',
+    )
+    // Page headers, dates, the basis note and margin notes never leak into the provisions,
+    // and a pending change keeps its current [wording] instead of the future <wording>.
+    expect(index.chunks.map((c) => c.text)).toEqual([
+      'Ustawa określa zasady ruchu.',
+      'Druga reguła.',
+      'Wiek wynosi 21 lat.',
+    ])
+    expect(index.pendingAmendments.map((a) => a.eli)).toEqual(['DU/2026/875', 'DU/2026/1700'])
+    expect(requested.some((u) => u.endsWith('DU/2023/1'))).toBe(false)
+  })
 })
 
 describe('diffIndex', () => {
@@ -147,6 +263,12 @@ describe('diffIndex', () => {
     expect(diffIndex(base, { ...base, act: { ...base.act, textEli: 'DU/2026/1' } }).kind).toBe(
       'new-text',
     )
+    // A new edition of a unified text keeps the ELI and changes only the date.
+    const unified = { ...base, act: { ...base.act, textKind: 'unified' as const } }
+    expect(
+      diffIndex(unified, { ...unified, act: { ...unified.act, legalStateDate: '2026-12-22' } })
+        .kind,
+    ).toBe('new-text')
     const amendment = {
       eli: 'DU/2026/2',
       title: 'x',

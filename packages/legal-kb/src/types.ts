@@ -26,13 +26,16 @@ export interface ActVersion {
   sourceId: string
   baseEli: string
   title: string
-  /** ELI of the indexed text: the latest consolidated text, or the base act when none exists */
+  /** ELI of the indexed text: the latest consolidated text, or the base act when none exists or the text is unified */
   textEli: string
-  textKind: 'consolidated' | 'original'
+  /** unified: tekst ujednolicony from ISAP – not an official text, but has every amendment in force merged in */
+  textKind: 'consolidated' | 'unified' | 'original'
   /** Amendments published on or after this date are NOT reflected in the text (ISO date) */
   legalStateDate: string
   /** Direct link to the indexed PDF */
   sourceUrl: string
+  /** Amending acts merged into the text by an amendment file (ELI ids), oldest first */
+  appliedAmendments?: string[]
   fetchedAt: string
 }
 
@@ -62,6 +65,8 @@ export interface LegalChunk {
   text: string
   /** Ready-to-quote citation, e.g. "art. 33 ust. 1 ustawy o kierujących pojazdami" */
   citation: string
+  /** Amending acts merged into this provision by an amendment file (ELI ids) */
+  amendedBy?: string[]
 }
 
 /** How an article is subdivided: ustępy ("ust. 1") or code paragraphs ("§ 1"). */

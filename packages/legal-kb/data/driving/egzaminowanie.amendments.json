@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "egzaminowanie",
+  "baseTextEli": "DU/2023/2659",
+  "amendments": [
+    {
+      "eli": "DU/2024/56",
+      "entryIntoForce": "2024-01-18",
+      "changes": [
+        {
+          "op": "insert",
+          "chunk": "egzaminowanie-annex-1-p1",
+          "after": "Rysunek nr 5.\nAM",
+          "text": "*"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p4",
+          "find": "Dodatkowo dla kategorii C, C1, B+E, C1+E, C+E, D1+E, D+E, T:",
+          "replace": "Dodatkowo dla kategorii B+E, C1+E, C+E, D1+E, D+E, T:"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-12",
+          "find": "&ŽƌŵĂƚ͗\u0003ϭϬ͕ρ\u0003dž\u0003ϭκ͕Θ\u0003ŵŵ\u0003;\u0004ςͿ\u0003",
+          "replace": "Format: 105 × 148 mm (A6)"
+        }
+      ]
+    },
+    {
+      "eli": "DU/2025/696",
+      "entryIntoForce": "2025-06-30",
+      "changes": [
+        {
+          "op": "set",
+          "chunk": "egzaminowanie-par-12-ust2",
+          "text": "Części praktycznej egzaminu przeprowadzanej w ruchu drogowym nie można przeprowadzić w przypadku,\ngdy osoba egzaminowana podczas realizacji części praktycznej egzaminu na placu manewrowym:\n1) przejechała kołem przez linię wyznaczającą zewnętrzną krawędź stanowiska podczas wykonywania zadania;\n2) najechała albo potrąciła pachołek lub tyczkę podczas wykonywania zadania;\n3) dwukrotnie nieprawidłowo wykonała zadanie, o którym mowa w poz. 1–10 tabeli nr 1 załącznika nr 1 do rozporządzenia;\n4) w przypadku egzaminu w zakresie pozwolenia – ruszyła w sposób niekontrolowany w niewłaściwym kierunku\nlub dwukrotnie nieprawidłowo wykonała zadanie określone w tabeli nr 4 załącznika nr 1 do rozporządzenia;\n5) w przypadku egzaminu w zakresie prawa jazdy kategorii AM, A1, A2 lub A – nie panuje nad pojazdem, powodując upadek motocykla albo motoroweru;\n6) zachowuje się w sposób mogący skutkować uszkodzeniem pojazdu egzaminacyjnego, spowodowaniem kolizji\nlub wypadku drogowego."
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-par-23-ust1",
+          "find": "w przypadku egzaminu przeprowadzanego w zakresie prawa jazdy kategorii B1, B lub pozwolenia egzaminator może zakończyć egzamin po upływie 25 minut, jeżeli zostały wykonane wszystkie wymagane zadania egzaminacyjne, a wynik egzaminu jest pozytywny.",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "add",
+          "after": "egzaminowanie-par-23-ust1",
+          "unit": {
+            "kind": "par",
+            "number": "23",
+            "paragraph": "1a",
+            "text": "W przypadku egzaminu przeprowadzanego w zakresie prawa jazdy kategorii B1, B lub pozwolenia egzaminator może zakończyć część praktyczną egzaminu przeprowadzaną w ruchu drogowym po upływie 25 minut,\njeżeli zostały wykonane wszystkie wymagane zadania egzaminacyjne, a wynik egzaminu jest pozytywny."
+          }
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-par-27-p1",
+          "find": "2) w ruchu drogowym w zakresie prawa jazdy kategorii AM, A1, A2 lub A egzaminator ocenia wykonanie zadań egzaminacyjnych z innego pojazdu egzaminacyjnego, którego nie jest kierującym, jadącego za osobą egzaminowaną, mając zapewnioną możliwość porozumiewania się z nią drogą radiową – nie dotyczy osoby egzaminowanej w zakresie prawa jazdy kategorii AM w przypadku, gdy pojazd egzaminacyjny dla prawa jazdy kategorii AM umożliwia przebywanie egzaminatora w pojeździe; w przypadku głuchych lub niedosłyszących osób egzaminowanych dopuszcza się inne formy porozumiewania się egzaminatora z osobą egzaminowaną;",
+          "replace": "2) w ruchu drogowym w zakresie prawa jazdy kategorii AM, A1, A2 lub A egzaminator ocenia wykonanie zadań egzaminacyjnych z innego pojazdu egzaminacyjnego jadącego za osobą egzaminowaną, mając zapewnioną możliwość porozumiewania się z nią drogą radiową – nie dotyczy osoby egzaminowanej w zakresie prawa jazdy kategorii AM w przypadku, gdy pojazd egzaminacyjny dla prawa jazdy kategorii AM umożliwia przebywanie egzaminatora w pojeździe; w przypadku głuchych lub niedosłyszących osób egzaminowanych dopuszcza się inne formy porozumiewania się egzaminatora z osobą egzaminowaną;"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-par-27-p1",
+          "find": "5) w przypadku egzaminu w zakresie prawa jazdy kategorii AM, A1, A2 lub A zadania egzaminacyjne, określone w tabeli nr 1 załącznika nr 1 do rozporządzenia, przeprowadza się w następującej kolejności: poz. 1, poz. 11, poz. 10, poz. 7, poz. 8, poz. 9 i poz. 6;",
+          "replace": "5) w przypadku egzaminu w zakresie prawa jazdy kategorii AM, A1, A2 lub A zadania egzaminacyjne, określone w tabeli nr 1 załącznika nr 1 do rozporządzenia, przeprowadza się w następującej kolejności: poz. 1, poz. 10, poz. 7, poz. 8, poz. 9 i poz. 6;"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-par-28-ust1",
+          "find": "c) wystąpiły okoliczności określone w § 12 ust. 2.",
+          "replace": "c) wystąpiły okoliczności określone w § 12 ust. 2,"
+        },
+        {
+          "op": "append",
+          "chunk": "egzaminowanie-par-28-ust1",
+          "text": "d) wystąpiły okoliczności określone w tabeli nr 9 załącznika nr 1 do rozporządzenia."
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p1",
+          "find": "Zdjęcie pojazdu z podpórki i przemieszczenie go przy unieruchomionym silniku. Rysunek nr 10. AM**, A1, A2, A",
+          "replace": "(uchylona)"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p4",
+          "find": "Dodatkowo dla kategorii AM, A2, A1, A: 1) wykorzystanie odpowiedniego stroju określonego w § 13 ust. 1 pkt 1 lit. f oraz pkt 3 rozporządzenia; 2) sprawdzenie stanu łańcucha (w przypadku gdy pojazd jest wyposażony w łańcuch).",
+          "replace": "Dodatkowo dla kategorii AM, A2, A1, A:\n1) wykorzystanie odpowiedniego stroju określonego w § 13 ust. 1 pkt 1 lit. f oraz pkt 3 rozporządzenia;\n2) sprawdzenie stanu łańcucha (w przypadku gdy pojazd jest wyposażony w łańcuch);\n3) zdjęcie pojazdu z podpórki i przemieszczenie go przy unieruchomionym silniku, następnie podparcie pojazdu na podpórce – nie stosuje się w przypadku przeprowadzania egzaminu przy użyciu czterokołowca lekkiego lub motoroweru trójkołowego."
+        },
+        {
+          "op": "insert",
+          "chunk": "egzaminowanie-annex-1-p4",
+          "after": "nie stosuje się w przypadku przeprowadzania egzaminu przy użyciu czterokołowca lekkiego lub motoroweru trójkołowego.",
+          "text": "3.1\nSposób wykonania części zadania określonego w poz. 3:\n1) zdjęcie pojazdu z podpórki i przemieszczenie go z poz. 1 do poz. 2, oznaczonej na rysunku nr 10, w wyznaczonym stanowisku przy unieruchomionym silniku, następnie podparcie pojazdu na podpórce;\n2) nienajeżdżanie na linie ograniczające stanowisko;\n3) maksymalnie 3 zmiany kierunku ruchu (do tyłu, do przodu, do tyłu)."
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p9",
+          "find": "11 Zdjęcie pojazdu z podpórki i przemieszczenie go przy unieruchomionym silniku, następnie",
+          "replace": "(uchylona)"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p10",
+          "find": "podparcie pojazdu na podpórce (nie dotyczy egzaminu w zakresie prawa jazdy kategorii AM przeprowadzanego przy użyciu czterokołowca lekkiego lub motoroweru trójkołowego).",
+          "replace": ""
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-1-p10",
+          "find": "Sposób wykonania zadania określonego w poz. 14: 1) zdjęcie z podpórki i przemieszczenie pojazdu z poz. 1 do poz. 2 oznaczonej na rysunku nr 10 w wyznaczonym stanowisku przy unieruchomionym silniku; 2) nienajeżdżanie na linie ograniczające stanowisko; 3) maksymalnie 3 zmiany kierunku ruchu (do tyłu, do przodu, do tyłu).",
+          "replace": "(uchylona)"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-5",
+          "find": "format A4, układ pionowy",
+          "replace": ""
+        },
+        {
+          "op": "replaceAnnex",
+          "annex": "6",
+          "from": "1"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-11-p7",
+          "find": "dla prawa jazdy kategorii D i T:",
+          "replace": "dla prawa jazdy kategorii D:"
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-11-p8",
+          "find": "c) w przypadku egzaminu w zakresie prawa jazdy kategorii B+E, C1+E, C+E, D1+E, D, D+E, T dopuszcza się trzykrotne opuszczenie miejsca kierowcy i pojazdu w czasie wykonywania zadania.",
+          "replace": "c) w przypadku egzaminu w zakresie prawa jazdy kategorii D dopuszcza się jedno opuszczenie miejsca kierowcy i pojazdu w czasie wykonywania zadania."
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-11-p8",
+          "find": "Sposób wykonania zadania: 1) właściwe sygnalizowanie zamiaru zmiany kierunku jazdy; 2) pojazd nie może: a) wyjechać kołem poza określony obszar wjazdu, 31 b) naruszyć linii ograniczających stanowisko (najechać kołem lub wyjechać obrysem pojazdu nad linię), c) potrącić pachołków lub tyczek; 4) pozycja pojazdu na stanowisku – wewnątrz stanowiska; jeżeli infrastruktura placu manewrowego to umożliwia, to przy wykonywaniu zadania parkowanie prostopadłe wjazd tyłem – wyjazd przodem, kierunek wjazdu w lewo lub w prawo wybiera osoba egzaminowana.",
+          "replace": "Sposób wykonania zadania:\n1) właściwe sygnalizowanie zamiaru zmiany kierunku jazdy;\n2) pojazd nie może:\na) wyjechać kołem poza określony obszar wjazdu,\nb) naruszyć linii ograniczających stanowisko (najechać kołem lub wyjechać obrysem pojazdu nad linię),\nc) potrącić pachołków lub tyczek;\n3) pozycja pojazdu na stanowisku – wewnątrz stanowiska."
+        },
+        {
+          "op": "edit",
+          "chunk": "egzaminowanie-annex-11-p9",
+          "find": "nienajeżdżanie na linie wyznaczające zadanie egzaminacyjne.",
+          "replace": "(uchylony)"
+        }
+      ]
+    }
+  ]
+}

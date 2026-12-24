@@ -20,6 +20,13 @@ export interface EliAct {
   textPDF?: boolean
   textHTML?: boolean
   references?: Record<string, EliReference[]>
+  /** Text files of the act. Type "U" is the unified text (tekst ujednolicony) kept current by Kancelaria Sejmu. */
+  texts?: EliTextFile[]
+}
+
+export interface EliTextFile {
+  type: string
+  fileName: string
 }
 
 export interface EliClientOptions {
@@ -66,6 +73,16 @@ export class EliClient {
     return `${this.baseUrl}/acts/${assertEli(eli)}/text.pdf`
   }
 
+  /** One of the act's text files listed in `texts`, e.g. the unified text ("U"). */
+  async getTextFile(eli: string, file: EliTextFile): Promise<Uint8Array> {
+    const response = await this.request(textFilePath(eli, file))
+    return new Uint8Array(await response.arrayBuffer())
+  }
+
+  textFileUrl(eli: string, file: EliTextFile): string {
+    return `${this.baseUrl}${textFilePath(eli, file)}`
+  }
+
   private async request(path: string): Promise<Response> {
     let lastError: unknown
     for (let attempt = 0; attempt <= this.retries; attempt++) {
@@ -94,6 +111,12 @@ export class EliClient {
 export function eliOrder(eli: string): [number, number] {
   const [, year = '0', position = '0'] = /^[A-Z]+\/(\d+)\/(\d+)$/.exec(eli) ?? []
   return [Number(year), Number(position)]
+}
+
+function textFilePath(eli: string, file: EliTextFile): string {
+  if (!/^[A-Z]$/.test(file.type) || !/^[\w.-]+\.pdf$/.test(file.fileName))
+    throw new EliError(`Invalid text file: ${file.type}/${file.fileName}`)
+  return `/acts/${assertEli(eli)}/text/${file.type}/${file.fileName}`
 }
 
 function assertEli(eli: string): string {

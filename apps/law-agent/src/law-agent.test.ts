@@ -76,7 +76,10 @@ describe('explainQuestion', () => {
     expect(result.citations[0]).toMatchObject({
       citation: 'art. 33 ust. 1 ustawy o kierujących pojazdami',
     })
-    expect(result.citations[0]?.legalStateDate).toBe('2025-08-26')
+    // The date comes from the indexed act, so it moves with every legal-kb sync.
+    expect(result.citations[0]?.legalStateDate).toBe(
+      kb.acts.find((a) => a.act.sourceId === 'ukp')?.act.legalStateDate,
+    )
     // The system prompt is cacheable and the output is constrained by a JSON schema.
     const params = requests[0]
     expect(Array.isArray(params?.system) && params.system[0]?.cache_control).toEqual({

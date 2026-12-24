@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import type { AmendmentFile } from './amend.js'
 import { PACKS } from './packs/index.js'
 import { LegalSearchIndex } from './search.js'
 import type { ActIndex, LegalSource } from './types.js'
@@ -21,6 +22,16 @@ export function readActIndex(dataDir: string, sourceId: string): ActIndex | unde
   if (!fs.existsSync(file)) return undefined
   const parsed = JSON.parse(fs.readFileSync(file, 'utf8')) as ActIndex
   if (parsed.schemaVersion !== 1) throw new Error(`Unsupported index schema in ${file}`)
+  return parsed
+}
+
+/** Hand-checked amendments merged into an act that has no unified text: `<sourceId>.amendments.json`. */
+export function readAmendmentFile(dataDir: string, sourceId: string): AmendmentFile | undefined {
+  const file = path.join(dataDir, `${sourceId}.amendments.json`)
+  if (!fs.existsSync(file)) return undefined
+  const parsed = JSON.parse(fs.readFileSync(file, 'utf8')) as AmendmentFile
+  if (parsed.schemaVersion !== 1 || parsed.sourceId !== sourceId)
+    throw new Error(`Invalid amendment file ${file}`)
   return parsed
 }
 
