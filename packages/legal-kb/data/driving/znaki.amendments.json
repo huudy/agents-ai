@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "znaki",
+  "baseTextEli": "DU/2019/2310",
+  "amendments": [
+    {
+      "eli": "DU/2021/433",
+      "entryIntoForce": "2021-03-13",
+      "changes": [
+        {
+          "op": "set",
+          "chunk": "znaki-par-20-ust5",
+          "text": "Znak B-19 „zakaz wjazdu pojazdów o nacisku pojedynczej osi napędowej powyżej ..... t” oznacza zakaz ruchu pojazdów, których nacisk pojedynczej osi napędowej jest większy od dopuszczalnego nacisku odpowiadającego masie podanej na znaku; w przypadku grupy osi nacisk żadnej z osi składowych nie może odpowiadać masie większej niż 80% masy podanej na znaku."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-20-ust6",
+          "text": "Jeżeli na znaku B-19 podano wartość 8 t lub 10 t, oznacza to dopuszczalny nacisk pojedynczej osi napędowej odpowiadający masie do 8 t lub 10 t, a grupy osi – odpowiednio większej masie, zgodnie z przepisami określającymi warunki techniczne pojazdów poruszających się po drogach."
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-20-ust6",
+          "unit": {
+            "kind": "par",
+            "number": "20",
+            "paragraph": "7",
+            "text": "Znak B-19 nie dotyczy:\n1) autobusów;\n2) pojazdów biorących udział w akcjach ratowniczych oraz przy bezpośredniej likwidacji skutków klęsk żywiołowych;\n3) pojazdów zarządców dróg publicznych oraz podmiotów wykonujących obowiązki zarządcy drogi na jego rzecz z zakresu utrzymania dróg;\n4) pojazdów Policji, Inspekcji Transportu Drogowego, Służby Ochrony Państwa, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Więziennej, Krajowej Administracji Skarbowej wykorzystywanych przez Służbę Celno-Skarbową oraz jednostek ochrony przeciwpożarowej, wykonujących zadania tych służb lub podmiotów;\n5) pojazdów Sił Zbrojnych Rzeczypospolitej Polskiej i państw sojuszniczych;"
+          }
+        },
+        {
+          "op": "append",
+          "chunk": "znaki-par-20-ust7",
+          "text": "6) pojazdów Państwowego Gospodarstwa Wodnego Wody Polskie oraz podmiotów wykonujących na jego rzecz zadania wynikające z ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2020 r. poz. 310, 284, 695, 782, 875 i 1378);\n7) pojazdów dostarczających do szpitali wyposażenie i zaopatrzenie niezbędne do zwalczania zakażeń i chorób zakaźnych w okresie obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2020 r. poz. 1845, 2112 i 2401 oraz z 2021 r. poz. 159, 180 i 255)."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-65-ust1",
+          "text": "Znaki:\n1) E-15a „numer drogi krajowej”,\n2) E-15b „numer drogi wojewódzkiej”,\n3) E-15c „numer autostrady”,\n4) E-15d „numer drogi ekspresowej”,\n5) E-16 „numer szlaku międzynarodowego”\nwskazują numer i rodzaj (kategorię) drogi."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-65-ust2",
+          "text": "Umieszczona pod znakiem E-15a, E-15c, E-15d tabliczka T-34 oznacza, że za przejazd odcinkiem drogi publicznej tak oznaczonym pobiera się opłatę elektroniczną."
+        },
+        {
+          "op": "remove",
+          "chunk": "znaki-par-65-ust3"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p2",
+          "find": "21) B-19 „zakaz wjazdu pojazdów o nacisku osi większym niż ... t”;",
+          "replace": "21) B-19 „zakaz wjazdu pojazdów o nacisku pojedynczej osi napędowej powyżej ..... t”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "27) E-15a „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 11,5 t”;",
+          "replace": "27) E-15a „numer drogi krajowej”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "28) E-15b „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 8 t”;",
+          "replace": "28) E-15b „numer drogi wojewódzkiej”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "E-15e „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 10 t”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "E-15f „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 10 t”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "E-15g „numer drogi krajowej o dopuszczalnym nacisku osi pojazdu do 8 t”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "E-15h „numer drogi wojewódzkiej o dopuszczalnym nacisku osi pojazdu do 11,5 t”",
+          "replace": "(uchylony)"
+        }
+      ]
+    },
+    {
+      "eli": "DU/2021/2065",
+      "entryIntoForce": "2021-12-02",
+      "changes": [
+        {
+          "op": "remove",
+          "chunk": "znaki-par-47-ust4"
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-52-ust6",
+          "unit": {
+            "kind": "par",
+            "number": "52",
+            "paragraph": "7",
+            "text": "Umieszczona pod znakiem D-18, D-18a lub D-18b tabliczka z napisem:\n1) „EV” – oznacza miejsce przeznaczone na postój pojazdów elektrycznych;\n2) „EV ładowanie” – oznacza miejsce przeznaczone na postój pojazdów elektrycznych wyłącznie na czas ładowania;\n3) „CNG”, „LNG”, „wodór (H2)” – oznacza odpowiednio miejsce przeznaczone na postój pojazdów napędzanych: sprężonym gazem ziemnym (CNG), skroplonym gazem ziemnym (LNG) lub wodorem."
+          }
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-par-54-ust1",
+          "after": "5) D-23a „stacja paliwowa tylko z gazem do napędu pojazdów”,",
+          "text": "5a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych”,\n5b) D-23c „punkt ładowania pojazdów elektrycznych”,"
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-54-ust2",
+          "text": "Umieszczony w dolnej części znaku D-23 lub D-23b napis: „LPG”, „CNG”, „LNG”, „wodór (H2)” informuje o punkcie tankowania gazu płynnego (LPG), sprężonego gazu ziemnego (CNG), skroplonego gazu ziemnego (LNG) lub wodoru do napędu pojazdów."
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-54-ust5",
+          "unit": {
+            "kind": "par",
+            "number": "54",
+            "paragraph": "6",
+            "text": "Znak D-34b „zbiorcza tablica informacyjna” informuje o wskazanych na znaku obiektach znajdujących się przy drodze."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-54-ust6",
+          "unit": {
+            "kind": "par",
+            "number": "54",
+            "paragraph": "7",
+            "text": "Umieszczona pod znakiem D-34b tabliczka z odpowiednim symbolem ze znaków D-23, D-23b albo D-23c, miniaturą znaku E-15 z numerem drogi, napisem określającym odległość do kolejnej stacji paliwowej lub punktu ładowania pojazdów elektrycznych oraz strzałką wskazującą kierunek informuje o kolejnej lokalizacji stacji paliwowej lub punktu ładowania."
+          }
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-56-ust4",
+          "text": "Umieszczona pod znakiem D-37 tabliczka T-32 wskazuje minimalny odstęp od poprzedzającego pojazdu po zatrzymaniu."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-58-ust4",
+          "text": "Znak D-44 „strefa płatnego parkowania lub śródmiejska strefa płatnego parkowania” oznacza wjazd do strefy płatnego parkowania lub śródmiejskiej strefy płatnego parkowania, w której za postój pojazdu samochodowego jest pobierana opłata. Znak D-45 „koniec strefy płatnego parkowania lub śródmiejskiej strefy płatnego parkowania” oznacza wyjazd ze strefy płatnego parkowania lub ze śródmiejskiej strefy płatnego parkowania."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-60a-ust1",
+          "text": "Znak D-50 „zatoka” oznacza miejsce na drodze przeznaczone na zatrzymanie albo postój pojazdu w razie wystąpienia niebezpieczeństwa lub awarii."
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-74",
+          "unit": {
+            "kind": "par",
+            "number": "74",
+            "paragraph": "2",
+            "text": "Znaki:\n1) F-14d „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 300 m przed pasem wyłączania”,\n2) F-14e „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 200 m przed pasem wyłączania”,\n3) F-14f „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 100 m przed pasem wyłączania”\ninformują o zbliżaniu się do początku pasa prowadzącego do wyjazdu z drogi ekspresowej (pasa wyłączania)."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-90-ust5",
+          "unit": {
+            "kind": "par",
+            "number": "90",
+            "paragraph": "6",
+            "text": "Umieszczony wewnątrz znaku P-18 lub P-20 napis: „EV”, „CNG”, „LNG”, „H2” oznacza odpowiednio miejsce przeznaczone do postoju lub stanowisko postojowe przeznaczone do postoju pojazdów elektrycznych (EV), napędzanych sprężonym gazem ziemnym (CNG), skroplonym gazem ziemnym (LNG) lub wodorem (H2)."
+          }
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-106-ust2",
+          "find": "2) STT-2 – zezwolenie na jazdę we wskazanym kierunku (kierunkach); kierunki są oznaczone kropkami wyświetlanymi w górnej części sygnalizatora wraz z wyświetlaną kropką w górnej jego części; lewa górna kropka oznacza kierunek w lewo, środkowa górna kropka kierunek na wprost, a prawa górna kropka – w prawo.",
+          "replace": "2) STT-2 – zezwolenie na jazdę we wskazanym kierunku (kierunkach); kierunki są oznaczone kropkami wyświetlanymi w górnej części sygnalizatora wraz z wyświetlaną kropką w dolnej jego części; lewa górna kropka oznacza kierunek w lewo, środkowa górna kropka kierunek na wprost, a prawa górna kropka – w prawo."
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p5",
+          "after": "31) D-23a „stacja paliwowa tylko z gazem do napędu pojazdów”;",
+          "text": "31a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych”;\n31b) D-23c „punkt ładowania pojazdów elektrycznych”;"
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p5",
+          "after": "47) D-34a „informacja radiowa o ruchu drogowym”;",
+          "text": "47a) D-34b „zbiorcza tablica informacyjna”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p5",
+          "find": "59) D-44 „strefa płatnego parkowania”;\n60) D-45 „koniec strefy płatnego parkowania”;",
+          "replace": "59) D-44 „strefa płatnego parkowania lub śródmiejska strefa płatnego parkowania”;\n60) D-45 „koniec strefy płatnego parkowania lub śródmiejskiej strefy płatnego parkowania”;"
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p8",
+          "after": "16) F-14c „tablica wskaźnikowa na autostradzie umieszczana w odległości 100 m przed pasem wyłączania”;",
+          "text": "16a) F-14d „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 300 m przed pasem wyłączania”;\n16b) F-14e „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 200 m przed pasem wyłączania”;\n16c) F-14f „tablica wskaźnikowa na drodze ekspresowej umieszczana w odległości 100 m przed pasem wyłączania”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p8",
+          "find": "2) T-1a tabliczka wskazująca odległość znaku informacyjnego do początku (końca) drogi, odcinka drogi lub pasa ruchu;",
+          "replace": "2) T-1a tabliczka wskazująca odległość znaku informacyjnego do początku (końca) drogi, odcinka drogi, pasa ruchu lub obiektu;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p11",
+          "find": "48) T-32 tabliczka wskazująca minimalny odstęp od poprzedzającego pojazdu;",
+          "replace": "48) T-32 tabliczka wskazująca minimalny odstęp od poprzedzającego pojazdu po zatrzymaniu;"
+        }
+      ]
+    },
+    {
+      "eli": "DU/2022/2372",
+      "entryIntoForce": "2022-12-06",
+      "changes": [
+        {
+          "op": "set",
+          "chunk": "znaki-par-53-ust1",
+          "text": "Znak D-19 „postój taksówek” oznacza miejsce na drodze przeznaczone tylko dla postoju taksówek, z wyjątkiem taksówek zajętych; znak D-19 obowiązuje do miejsca umieszczenia znaku D-20 „koniec postoju taksówek”; jeżeli na postoju taksówek nie umieszczono znaku D-20, znak D-19 obowiązuje w odległości do 20 m od miejsca jego umieszczenia."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-53-ust2",
+          "text": "Znak D-20 „koniec postoju taksówek” oznacza miejsce, w którym kończy się odcinek drogi przeznaczony dla postoju taksówek."
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-63-ust5",
+          "unit": {
+            "kind": "par",
+            "number": "63",
+            "paragraph": "6",
+            "text": "Umieszczony na znaku E-9, E-10 lub E-11 symbol światowego dziedzictwa UNESCO wskazuje, że obiekty turystyczne znajdują się na liście światowego dziedzictwa UNESCO."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-67-ust3",
+          "unit": {
+            "kind": "par",
+            "number": "67",
+            "paragraph": "4",
+            "text": "Umieszczony na znaku E-22b lub E-22c symbol światowego dziedzictwa UNESCO wskazuje, że obiekty turystyczne znajdują się na liście światowego dziedzictwa UNESCO."
+          }
+        }
+      ]
+    },
+    {
+      "eli": "DU/2026/133",
+      "entryIntoForce": "2026-02-19",
+      "changes": [
+        {
+          "op": "edit",
+          "chunk": "znaki-par-54-ust1",
+          "find": "5a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych”,\n5b) D-23c „punkt ładowania pojazdów elektrycznych”,",
+          "replace": "5a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych lub hybrydowych”,\n5b) D-23c „punkt ładowania pojazdów elektrycznych lub hybrydowych”,"
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-62-ust2",
+          "unit": {
+            "kind": "par",
+            "number": "62",
+            "paragraph": "2a",
+            "text": "Znak E-1c „tablica przeddrogowskazowa na drodze ekspresowej” uprzedza o wyjeździe z drogi ekspresowej."
+          }
+        },
+        {
+          "op": "remove",
+          "chunk": "znaki-par-62-ust3"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-62-ust4",
+          "find": "ust. 1–3",
+          "replace": "ust. 1–2a"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-63-ust1",
+          "find": "E-2c „drogowskaz tablicowy umieszczany obok jezdni na autostradzie”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-63-ust1",
+          "find": "4) E-2d „drogowskaz tablicowy umieszczany nad jezdnią na autostradzie”,",
+          "replace": "4) E-2d „drogowskaz tablicowy umieszczany nad jezdnią na autostradzie lub na drodze ekspresowej”,"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-63-ust1",
+          "find": "E-2e „drogowskaz tablicowy umieszczany obok jezdni przed wjazdem na autostradę”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-63-ust1",
+          "find": "E-2f „drogowskaz tablicowy umieszczany nad jezdnią przed wjazdem na autostradę”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-64-ust2",
+          "text": "Znak E-14 „tablica szlaku drogowego” wskazuje numer drogi oraz odległości do głównych miejscowości położonych przy danym szlaku drogowym, a na autostradzie lub na drodze ekspresowej dodatkowo odległość do najbliższego węzła o określonym numerze."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-66-ust4",
+          "text": "Znak E-20 „tablica węzła drogowego” informuje o zbliżaniu się do wyjazdu z drogi. Liczba umieszczona na znaku z prawej strony wskazuje odległość tablicy do początku pasa wyłączania. Na autostradzie lub na drodze ekspresowej liczba umieszczona na znaku z lewej strony wskazuje numer węzła."
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-66-ust4",
+          "unit": {
+            "kind": "par",
+            "number": "66",
+            "paragraph": "4a",
+            "text": "Znak E-20a „numer węzła drogowego na autostradzie lub na drodze ekspresowej” jest stosowany w celu uzupełnienia informacji dla kierujących o zbliżaniu się do wyjazdu z autostrady lub z drogi ekspresowej na węźle o określonym numerze."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-67-ust4",
+          "unit": {
+            "kind": "par",
+            "number": "67a",
+            "text": "Znaki określone w § 62 ust. 1–2a, § 63 ust. 1 pkt 1, 2, 4, 7 i 8, § 64 ust. 2 oraz § 66 ust. 4 i 4a lub ich części:\n1) barwy niebieskiej – oznaczają kierunki lub miejscowości na autostradzie lub na dojeździe do autostrady;\n2) barwy zielonej – oznaczają kierunki lub miejscowości na drodze niebędącej autostradą lub dojazdem do autostrady."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-77-ust2",
+          "unit": {
+            "kind": "par",
+            "number": "77a",
+            "text": "Znak F-23 „środkowy pas wielofunkcyjny” informuje o rozpoczęciu odcinka drogi, na którym zabronione jest wyprzedzanie innych pojazdów, który posiada wyznaczony środkowy pas wielofunkcyjny przeznaczony dla pojazdów wyjeżdżających z drogi lub wjeżdżających na drogę."
+          }
+        },
+        {
+          "op": "add",
+          "after": "znaki-par-77a",
+          "unit": {
+            "kind": "par",
+            "number": "77b",
+            "text": "Znak F-24 „zły kierunek” informuje o wyborze nieprawidłowego kierunku jazdy."
+          }
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-par-84-ust1",
+          "find": "7) znak W-7 „wysokość skrajni pionowej na moście lub w tunelu”.",
+          "replace": "7) znak W-7 „wysokość skrajni jezdni”."
+        },
+        {
+          "op": "set",
+          "chunk": "znaki-par-86-ust4",
+          "text": "Znak P-3 „linia jednostronnie przekraczalna” oznacza zakaz przejeżdżania przez tę linię od strony linii ciągłej i najeżdżania na nią, z wyjątkiem powrotu po wyprzedzaniu na położony przy linii przerywanej pas ruchu zajmowany przed wyprzedzaniem na jezdni dwukierunkowej."
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p5",
+          "find": "31a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych”;\n31b) D-23c „punkt ładowania pojazdów elektrycznych”;",
+          "replace": "31a) D-23b „stacja paliwowa z punktem ładowania pojazdów elektrycznych lub hybrydowych”;\n31b) D-23c „punkt ładowania pojazdów elektrycznych lub hybrydowych”;"
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p6",
+          "after": "2) E-1a „tablica przeddrogowskazowa na autostradzie”;",
+          "text": "2a) E-1c „tablica przeddrogowskazowa na drodze ekspresowej”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p6",
+          "find": "E-1b „tablica przeddrogowskazowa przed wjazdem na autostradę”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p6",
+          "find": "E-2c „drogowskaz tablicowy umieszczany obok jezdni na autostradzie”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p6",
+          "find": "7) E-2d „drogowskaz tablicowy umieszczany nad jezdnią na autostradzie”;",
+          "replace": "7) E-2d „drogowskaz tablicowy umieszczany nad jezdnią na autostradzie lub na drodze ekspresowej”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p6",
+          "find": "E-2e „drogowskaz tablicowy umieszczany obok jezdni przed wjazdem na autostradę”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p6",
+          "find": "E-2f „drogowskaz tablicowy umieszczany nad jezdnią przed wjazdem na autostradę”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "E-14a „tablica szlaku drogowego na autostradzie”",
+          "replace": "(uchylony)"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p7",
+          "find": "36) E-20 „tablica węzła drogowego na autostradzie”;",
+          "replace": "36) E-20 „tablica węzła drogowego”;"
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p7",
+          "after": "36) E-20 „tablica węzła drogowego”;",
+          "text": "36a) E-20a „numer węzła drogowego na autostradzie lub na drodze ekspresowej”;"
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p8",
+          "find": "24) F-22 „ograniczenia na pasie ruchu”.",
+          "replace": "24) F-22 „ograniczenia na pasie ruchu”;"
+        },
+        {
+          "op": "insert",
+          "chunk": "znaki-annex-1-p8",
+          "after": "24) F-22 „ograniczenia na pasie ruchu”;",
+          "text": "25) F-23 „środkowy pas wielofunkcyjny”;\n26) F-24 „zły kierunek”."
+        },
+        {
+          "op": "edit",
+          "chunk": "znaki-annex-1-p13",
+          "find": "7) W-7 „wysokość skrajni pionowej na moście lub w tunelu”.",
+          "replace": "7) W-7 „wysokość skrajni jezdni”."
+        }
+      ]
+    }
+  ]
+}

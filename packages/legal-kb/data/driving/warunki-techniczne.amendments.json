@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "warunki-techniczne",
+  "baseTextEli": "DU/2024/502",
+  "amendments": [
+    {
+      "eli": "DU/2024/983",
+      "entryIntoForce": "2024-07-18",
+      "noTextChange": "Zmienia rozporządzenie zmieniające z 2019 r. (Dz.U. 2019 poz. 2560) – przedłuża terminy przejściowe; tekst rozporządzenia o warunkach technicznych się nie zmienia.",
+      "changes": []
+    },
+    {
+      "eli": "DU/2024/1417",
+      "entryIntoForce": "2024-09-27",
+      "changes": [
+        {
+          "op": "edit",
+          "chunk": "warunki-techniczne-par-1-ust1",
+          "find": "4) tramwaju i trolejbusu, dla których warunki techniczne określają odrębne przepisy.",
+          "replace": "4) tramwaju i trolejbusu, dla których warunki techniczne określają odrębne przepisy;"
+        },
+        {
+          "op": "append",
+          "chunk": "warunki-techniczne-par-1-ust1",
+          "text": "5) samochodu osobowego przeznaczonego do zawodów sportowych, który na podstawie odrębnych przepisów został wpisany do rejestru prowadzonego przez właściwy polski związek sportowy w rozumieniu przepisów ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2023 r. poz. 2048 oraz z 2024 r. poz. 1166)."
+        }
+      ]
+    }
+  ]
+}

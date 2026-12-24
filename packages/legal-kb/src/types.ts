@@ -34,6 +34,8 @@ export interface ActVersion {
   legalStateDate: string
   /** Direct link to the indexed PDF */
   sourceUrl: string
+  /** Amending acts merged into the text by an amendment file (ELI ids), oldest first */
+  appliedAmendments?: string[]
   fetchedAt: string
 }
 
@@ -63,6 +65,8 @@ export interface LegalChunk {
   text: string
   /** Ready-to-quote citation, e.g. "art. 33 ust. 1 ustawy o kierujących pojazdami" */
   citation: string
+  /** Amending acts merged into this provision by an amendment file (ELI ids) */
+  amendedBy?: string[]
 }
 
 /** How an article is subdivided: ustępy ("ust. 1") or code paragraphs ("§ 1"). */

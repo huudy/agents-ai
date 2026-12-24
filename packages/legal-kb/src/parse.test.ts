@@ -6,6 +6,7 @@ import {
   parseAct,
   parseLegalStateDate,
   parseUnifiedHeader,
+  selectCurrentVersions,
 } from './parse.js'
 import type { LegalSource } from './types.js'
 
@@ -290,5 +291,40 @@ describe('unified text (tekst ujednolicony)', () => {
     expect(cleanPdfText(raw)).toBe(
       '2) 80 m – jeżeli kieruje pojazdem niewymienionym w pkt 1.\n5. Organ zarządzający ruchem może zmienić odstęp.',
     )
+  })
+
+  test('selectCurrentVersions keeps the wording in force and drops footnote bodies', () => {
+    const lines = [
+      '§ 6. 1.',
+      '7)',
+      ' Osoba informuje ośrodek o numerze w systemie teleinformatycznym.',
+      '1.',
+      '8)',
+      ' Osoba informuje ośrodek o numerze w centralnej ewidencji kierowców.',
+      '2. Ośrodek sprawdza warunki.',
+      '3.',
+      '9)',
+      ' Karty niszczy się po 5 latach.',
+      '4)',
+      '   Przez § 1 pkt 1 rozporządzenia zmieniającego, które wejdzie w życie z dniem wdrożenia rozwiązań technicznych.',
+      '7)',
+      '  W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 8.',
+      '8)',
+      '  Ze zmianą wprowadzoną przez § 1 pkt 5 rozporządzenia, o którym mowa w odnośniku 4.',
+      '9)',
+      '  Dodany przez § 1 pkt 9 rozporządzenia, o którym mowa w odnośniku 4; wszedł w życie z dniem 31 paździer-',
+      'nika 2016 r.',
+    ]
+    // Footnote 7: current wording. Footnote 8: future wording (via footnote 4, not in force yet).
+    // Footnote 9: in force since 2016 despite pointing at footnote 4 (and its date is hyphenated).
+    expect(selectCurrentVersions(lines, new Date('2026-12-24'))).toEqual([
+      '§ 6. 1.',
+      '7)',
+      ' Osoba informuje ośrodek o numerze w systemie teleinformatycznym.',
+      '2. Ośrodek sprawdza warunki.',
+      '3.',
+      '9)',
+      ' Karty niszczy się po 5 latach.',
+    ])
   })
 })

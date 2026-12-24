@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "szkolenie",
+  "baseTextEli": "DU/2018/1885",
+  "amendments": [
+    {
+      "eli": "DU/2023/2317",
+      "entryIntoForce": "2023-11-10",
+      "changes": [
+        { "op": "add", "after": "szkolenie-par-6-ust1", "unit": { "kind": "par", "number": "6", "paragraph": "1a", "text": "Przepis ust. 1 nie dotyczy osoby szkolonej będącej żołnierzem dobrowolnej zasadniczej służby wojskowej, o której mowa w ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 2305 oraz z 2023 r. poz. 347, 641, 1615, 1834 i 1872), zwanym dalej „żołnierzem dzswˮ, który spełnia wymagany minimalny wiek, o którym mowa w art. 8 ust. 2 ustawy." } },
+        { "op": "add", "after": "szkolenie-par-6-ust1a", "unit": { "kind": "par", "number": "6", "paragraph": "1b", "text": "Jednostka wojskowa na potrzeby szkolenia żołnierza dzsw gromadzi i przetwarza jego dane osobowe, o których mowa w art. 71 ust. 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny." } },
+        { "op": "add", "after": "szkolenie-par-6-ust3", "unit": { "kind": "par", "number": "6", "paragraph": "3a", "text": "Przepis ust. 3 pkt 1 nie dotyczy żołnierza dzsw." } },
+        { "op": "add", "after": "szkolenie-par-14-ust3", "unit": { "kind": "par", "number": "14", "paragraph": "3a", "text": "Przepis ust. 3 nie dotyczy żołnierza dzsw." } },
+        { "op": "add", "after": "szkolenie-par-16-ust1", "unit": { "kind": "par", "number": "16", "paragraph": "1a", "text": "Przepis ust. 1 nie dotyczy żołnierza dzsw." } },
+        { "op": "add", "after": "szkolenie-par-16-ust1a", "unit": { "kind": "par", "number": "16", "paragraph": "1b", "text": "Dowódca jednostki wojskowej prowadzącej szkolenie żołnierza dzsw w celu wydania zaświadczenia o ukończeniu szkolenia, o którym mowa w art. 27 ust. 4 ustawy, weryfikuje dane szkolonego żołnierza dzsw zawarte w ewidencji wojskowej." } },
+        { "op": "add", "after": "szkolenie-par-16-ust1b", "unit": { "kind": "par", "number": "16", "paragraph": "1c", "text": "Wzór zaświadczenia o ukończeniu szkolenia przez żołnierza dzsw określa załącznik nr 4a do rozporządzenia." } }
+      ]
+    }
+  ]
+}

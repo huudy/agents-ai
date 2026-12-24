@@ -1,7 +1,7 @@
 import type { LegalChunk, LegalSource, ParagraphStyle } from './types.js'
 
 /** "Dziennik Ustaw – 4 – Poz. 1226": running header on every page of a Dz.U. PDF. */
-const PAGE_HEADER = /^\s*Dziennik Ustaw\s+[–-]\s+\d+\s+[–-]\s+Poz\.\s+\d+\s*$/
+const PAGE_HEADER = /^\s*Dziennik\s+Ustaw\s+[–-]\s+\d+\s+[–-]\s+Poz\.\s+\d+\s*$/
 /** "©Kancelaria Sejmu s. 2/323": running header of a unified text (tekst ujednolicony) from ISAP. */
 const UNIFIED_PAGE_HEADER = /^\s*©\s*Kancelaria Sejmu\s+s\.\s*\d+\/\d+\s*$/
 /** The preparation date printed right under every unified-text page header. */
@@ -60,8 +60,12 @@ const MONTHS: Record<string, string> = {
  * Remove PDF artefacts from Dziennik Ustaw text: page headers, footnotes, blank lines,
  * repeated spaces and words hyphenated across line breaks.
  */
-export function cleanPdfText(raw: string): string {
-  const lines = raw.replace(/\r\n?/g, '\n').split('\n')
+export function cleanPdfText(raw: string, asOf: Date = new Date()): string {
+  const rawLines = raw.replace(/\r\n?/g, '\n').split('\n')
+  // A unified text marks pending wording with brackets instead (see currentWording).
+  const lines = rawLines.some((l) => UNIFIED_PAGE_HEADER.test(l))
+    ? rawLines
+    : selectCurrentVersions(rawLines, asOf)
   const kept: string[] = []
   let inFootnote = false
   let inBasisNote = false
@@ -142,6 +146,185 @@ export function cleanPdfText(raw: string): string {
     }
   }
   return kept.join('\n')
+}
+
+/** First words of a footnote body in a consolidated text ("N)" on the line before). */
+const FOOTNOTE_BODY = new RegExp(
+  `^\\s*(?:${[
+    'W tym brzmieniu',
+    'W brzmieniu ustalonym',
+    'Ze zmian\\p{L}* wprowadzon',
+    'Dodan\\p{L}* przez',
+    'Uchylon\\p{L}* przez',
+    'Zmienion\\p{L}* przez',
+    'Przez (?:§|art\\.)',
+    'Wszed\\p{L}* w życie',
+    'Wesz\\p{L}* w życie',
+    'Utraci\\p{L}* moc',
+    'Zmiany (?:tekstu|wymienion)',
+    'Niniejsz\\p{L}* (?:ustaw|rozporządzeni)\\p{L}* (?:wdraża|zostało|został)',
+    'Minister \\p{L}+ kieruje',
+  ]
+    .map((phrase) => phrase.replace(/ /g, '\\s+'))
+    .join('|')})`,
+  'u',
+)
+/** Wording that gives away an indented footnote body whose first words vary ("Zdanie pierwsze w brzmieniu ustalonym przez …"). */
+const FOOTNOTE_HINT =
+  /\b(?:dodan\p{L}*|uchylon\p{L}*|zmienion\p{L}*|skreślon\p{L}*|w\s+brzmieniu\s+ustalonym)\s+przez\s+(?:§|art\.)|\bodnośnik\p{L}*\s+\d+/iu
+/** A label opening a unit's text, by level: § or article, ustęp, point, letter. */
+const VERSION_LEVELS = [
+  /^\s*(?:§|Art\.)\s*\d+[a-z]*\./,
+  /^\s*\d+[a-z]*\.(?:\s|$)/,
+  /^\s*\d+[a-z]*\)(?:\s|$)/,
+  /^\s*[a-z]{1,2}\)(?:\s|$)/,
+]
+const STRUCTURE_BREAK = /^\s*(?:Rozdział|DZIAŁ|Dział|Oddział|Załącznik)\b/
+
+function polishDate(text: string): string | undefined {
+  const m = /(\d{1,2})\s+(\p{L}+)\s+(\d{4})\s*r\./u.exec(text)
+  const month = m ? MONTHS[m[2]?.toLowerCase() ?? ''] : undefined
+  return m && month ? `${m[3]}-${month}-${(m[1] ?? '').padStart(2, '0')}` : undefined
+}
+
+interface Footnotes {
+  bodies: Map<string, string>
+  /** Indexes of the lines that hold footnote bodies (markers included) */
+  lines: Set<number>
+}
+
+const FOOTNOTE_MARKER_LINE = /^\s*(\d+)\)\s*$/
+
+function isFootnoteStart(next: string): boolean {
+  return FOOTNOTE_BODY.test(next) || (/^\s{2,}\S/.test(next) && FOOTNOTE_HINT.test(next))
+}
+
+/** The body of the footnote whose "N)" marker is at `marker`, and the index after it. */
+function readFootnoteBody(lines: string[], marker: number): { body: string; end: number } {
+  const parts: string[] = []
+  let j = marker + 1
+  for (; j < lines.length; j++) {
+    const line = lines[j] ?? ''
+    const nextMarker = j > marker + 1 && FOOTNOTE_MARKER_LINE.test(line)
+    if (line === '' || PAGE_HEADER.test(line) || nextMarker) break
+    parts.push(line.trim())
+  }
+  // Join words hyphenated across lines ("paździer- nika") so dates parse.
+  const body = parts
+    .join(' ')
+    .replace(/\s+/g, ' ')
+    .replace(/(\p{L})- (\p{Ll})/gu, '$1$2')
+  return { body: body.trim(), end: j }
+}
+
+/** Footnote bodies of a consolidated text by number: "N)" then text that only footnotes use. */
+function collectFootnotes(lines: string[]): Footnotes {
+  const bodies = new Map<string, string>()
+  const bodyLines = new Set<number>()
+  for (let i = 0; i < lines.length; i++) {
+    const number = FOOTNOTE_MARKER_LINE.exec(lines[i] ?? '')?.[1]
+    if (!number || !isFootnoteStart(lines[i + 1] ?? '')) continue
+    const { body, end } = readFootnoteBody(lines, i)
+    bodies.set(number, body)
+    for (let k = i; k < end; k++) bodyLines.add(k)
+  }
+  return { bodies, lines: bodyLines }
+}
+
+/** The date after `phrase` in a footnote, e.g. "wszedł w życie z dniem 31 października 2016 r.". */
+function dateAfter(body: string, phrase: RegExp): string | undefined {
+  const [, rest] = body.split(phrase)
+  return rest === undefined ? undefined : polishDate(rest)
+}
+
+const ENTERED = /(?:wszedł|weszła|weszło|weszły)\s+w\s+życie\s+z\s+dniem/
+const WILL_ENTER = /(?:wejdzie|wejdą)\s+w\s+życie\s+z\s+dniem/
+
+/**
+ * Whether the wording marked with footnote `n` is in force on `today`:
+ * "obowiązuje do dnia D" → until D; "obowiązuje do wejścia w życie zmiany z odnośnika M" → while M is not;
+ * "wszedł w życie z dniem D" / "wejdzie w życie z dniem D" → from D ("z dniem wdrożenia" → not yet);
+ * "Ze zmianą wprowadzoną przez …, o którym mowa w odnośniku M" → like M.
+ */
+function footnoteInForce(
+  bodies: Map<string, string>,
+  n: string,
+  today: string,
+  depth = 0,
+): boolean {
+  const body = bodies.get(n) ?? ''
+  if (depth > 5) return true
+  const until = dateAfter(body, /obowiązuje\s+do\s+dnia/)
+  if (until) return until >= today
+  const pending = /obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku (\d+)/.exec(
+    body,
+  )?.[1]
+  if (pending) return !footnoteInForce(bodies, pending, today, depth + 1)
+  const entered = dateAfter(body, ENTERED)
+  if (entered) return entered <= today
+  if (/(?:wejdzie|wejdą)\s+w\s+życie\s+z\s+dniem\s+wdrożenia/.test(body)) return false
+  const from = dateAfter(body, WILL_ENTER)
+  if (from) return from <= today
+  const via = /odnośnik\p{L}*\s+(\d+)/u.exec(body)?.[1]
+  if (via && via !== n && /Ze zmian|W brzmieniu ustalonym|Dodan|Przez/.test(body))
+    return footnoteInForce(bodies, via, today, depth + 1)
+  return true
+}
+
+/**
+ * Drop the label a reference follows. Returns the level whose wording is skipped next,
+ * or -1 when the reference does not follow a label.
+ */
+function dropVersionLabel(out: string[]): number {
+  let at = out.length - 1
+  while (at >= 0 && (out[at] ?? '').trim() === '') at--
+  const label = out[at] ?? ''
+  const level = VERSION_LEVELS.findIndex((re) => re.test(label))
+  if (level < 0) return -1
+  // "§ 6. 1." keeps "§ 6." when only its ustęp 1 is dropped.
+  const outer = /^(\s*(?:§|Art\.)\s*\d+[a-z]*\.)\s*\d+[a-z]*\.\s*$/.exec(label)?.[1]
+  if (outer) {
+    out[at] = outer
+    return 1
+  }
+  out.splice(at, 1)
+  return level
+}
+
+/** Whether `line` ends the skipped wording of a unit at `skipLevel`. */
+function endsSkippedUnit(line: string, skipLevel: number): boolean {
+  const level = VERSION_LEVELS.findIndex((re) => re.test(line))
+  return STRUCTURE_BREAK.test(line) || (level >= 0 && level <= skipLevel)
+}
+
+/**
+ * A consolidated text prints both wordings of a provision whose change is not in force yet, each
+ * with a footnote: "W tym brzmieniu obowiązuje do wejścia w życie zmiany, o której mowa w odnośniku 8"
+ * on the current one, "Ze zmianą wprowadzoną przez … (odnośnik 4)" on the future one, where footnote 4
+ * says the change "wejdzie w życie z dniem …". Keep the wording in force on `asOf`, and drop all
+ * footnote bodies.
+ */
+export function selectCurrentVersions(lines: string[], asOf: Date): string[] {
+  const today = asOf.toISOString().slice(0, 10)
+  const footnotes = collectFootnotes(lines)
+  if (footnotes.bodies.size === 0) return lines
+
+  const out: string[] = []
+  let skipLevel = -1
+  for (const [i, line] of lines.entries()) {
+    if (footnotes.lines.has(i)) continue
+    if (skipLevel >= 0) {
+      if (endsSkippedUnit(line, skipLevel)) skipLevel = -1
+      else if (!PAGE_HEADER.test(line)) continue
+    }
+    const ref = FOOTNOTE_MARKER_LINE.exec(line)?.[1]
+    if (ref && footnotes.bodies.has(ref) && !footnoteInForce(footnotes.bodies, ref, today)) {
+      skipLevel = dropVersionLabel(out)
+      continue
+    }
+    out.push(line)
+  }
+  return out
 }
 
 /**

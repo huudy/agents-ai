@@ -16,6 +16,7 @@ import {
   loadKnowledgeBase,
   packDir,
   readActIndex,
+  readAmendmentFile,
   writeActIndex,
 } from './store.js'
 import { buildActIndex, diffIndex } from './sync.js'
@@ -46,7 +47,13 @@ async function sync(dataDir: string): Promise<void> {
   for (const { pack, source } of targets) {
     const dir = packDir(dataDir, pack.id)
     try {
-      const next = await buildActIndex(client, source)
+      const next = await buildActIndex(
+        client,
+        source,
+        undefined,
+        undefined,
+        readAmendmentFile(dir, source.id),
+      )
       const change = diffIndex(readActIndex(dir, source.id), next)
       // Rewrite only on a real change so unchanged syncs produce an empty git diff.
       if (change.kind !== 'unchanged') writeActIndex(dir, next)

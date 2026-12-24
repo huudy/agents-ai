@@ -1,4 +1,5 @@
 import pdfParse from 'pdf-parse'
+import { type AmendmentFile, applyAmendments } from './amend.js'
 import { type EliAct, type EliClient, type EliReference, eliOrder } from './eli.js'
 import {
   type UnifiedHeader,
@@ -31,11 +32,33 @@ export async function buildActIndex(
   source: LegalSource,
   extract: PdfTextExtractor = extractPdfText,
   now: () => Date = () => new Date(),
+  amendments?: AmendmentFile,
 ): Promise<ActIndex> {
   const base = await client.getAct(source.eli)
   const unified = await buildUnifiedIndex(client, base, source, extract, now)
   if (unified) return unified
+  const index = await buildConsolidatedIndex(client, base, source, extract, now)
+  if (!amendments) return index
+  if (amendments.baseTextEli !== index.act.textEli) {
+    console.warn(
+      `${source.id}: amendment file targets ${amendments.baseTextEli}, indexed text is ${index.act.textEli}; not applied`,
+    )
+    return index
+  }
+  const texts = new Map<string, string>()
+  for (const a of amendments.amendments) {
+    if (!a.noTextChange) texts.set(a.eli, cleanPdfText(await extract(await client.getPdf(a.eli))))
+  }
+  return applyAmendments(index, amendments, { texts }, source)
+}
 
+async function buildConsolidatedIndex(
+  client: EliClient,
+  base: EliAct,
+  source: LegalSource,
+  extract: PdfTextExtractor,
+  now: () => Date,
+): Promise<ActIndex> {
   const consolidated = (base.references?.[CONSOLIDATED_REF] ?? [])
     .map((ref) => ref.id)
     .sort((a, b) => compareEli(a, b))
@@ -199,7 +222,7 @@ export function diffIndex(previous: ActIndex | undefined, next: ActIndex): Index
   if (
     previous.act.textEli !== next.act.textEli ||
     previous.act.textKind !== next.act.textKind ||
-    previous.act.legalStateDate !== next.act.legalStateDate
+    (next.act.textKind === 'unified' && previous.act.legalStateDate !== next.act.legalStateDate)
   ) {
     return {
       sourceId: id,
@@ -214,6 +237,16 @@ export function diffIndex(previous: ActIndex | undefined, next: ActIndex): Index
       sourceId: id,
       kind: 'amendments',
       summary: `${id}: ${added.length} new amending act(s): ${added.map((a) => a.eli).join(', ')}`,
+    }
+  }
+  const merged = (next.act.appliedAmendments ?? []).filter(
+    (eli) => !(previous.act.appliedAmendments ?? []).includes(eli),
+  )
+  if (merged.length > 0) {
+    return {
+      sourceId: id,
+      kind: 'amendments',
+      summary: `${id}: merged amending act(s) ${merged.join(', ')} (stan prawny ${next.act.legalStateDate})`,
     }
   }
   if (JSON.stringify(previous.chunks) !== JSON.stringify(next.chunks)) {
