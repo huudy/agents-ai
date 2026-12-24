@@ -4,6 +4,13 @@ import {
   parseBases,
   resolveSourceId,
 } from '@agents/legal-kb'
+import type Anthropic from '@anthropic-ai/sdk'
+
+export const IMAGE_MEDIA_TYPES = ['image/png', 'image/jpeg', 'image/gif', 'image/webp'] as const
+export type ImageMediaType = (typeof IMAGE_MEDIA_TYPES)[number]
+
+/** The picture that is part of a question: inline base64 (no data: prefix) or a public URL. */
+export type QuestionImage = { mediaType: ImageMediaType; data: string } | { url: string }
 
 /** An exam question as stored by the client app (e.g. a Firestore document). */
 export interface ExamQuestion {
@@ -16,6 +23,8 @@ export interface ExamQuestion {
   correctAnswers: string[]
   /** Optional legal basis written by the question author ("Podstawa prawna: Art. 33. 1. …") */
   legalBasis?: string
+  /** Picture shown with the question (road situation, sign, vehicle part…) */
+  image?: QuestionImage
 }
 
 /** A provision shown to the model, referenced as [C1], [C2]… */
@@ -83,5 +92,25 @@ export function renderQuestion(question: ExamQuestion): string {
   const answers = Object.entries(question.answers)
     .map(([key, text]) => `${key}) ${text}`)
     .join('\n')
-  return `Pytanie: ${question.text}\n${answers}\nKlucz odpowiedzi: ${question.correctAnswers.join(', ')}`
+  const picture = question.image ? '\nDo pytania dołączono obrazek (powyżej).' : ''
+  return `Pytanie: ${question.text}\n${answers}\nKlucz odpowiedzi: ${question.correctAnswers.join(', ')}${picture}`
+}
+
+/** Image content block for the question picture. */
+export function imageBlock(image: QuestionImage): Anthropic.ImageBlockParam {
+  return 'url' in image
+    ? { type: 'image', source: { type: 'url', url: image.url } }
+    : { type: 'image', source: { type: 'base64', media_type: image.mediaType, data: image.data } }
+}
+
+/**
+ * User message content for a question: the picture (if any) goes first, then the text.
+ * Without a picture it stays a plain string, so text-only prompts are unchanged.
+ */
+export function questionContent(
+  question: ExamQuestion,
+  text: string,
+): string | Anthropic.ContentBlockParam[] {
+  if (!question.image) return text
+  return [imageBlock(question.image), { type: 'text', text }]
 }

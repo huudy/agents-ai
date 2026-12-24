@@ -5,6 +5,7 @@ import {
   type ContextChunk,
   type ExamQuestion,
   buildContext,
+  questionContent,
   renderContext,
   renderQuestion,
 } from './context.js'
@@ -19,6 +20,7 @@ const RawExplanation = z.object({
   summary: z.string(),
   options: z.array(z.object({ key: z.string(), isCorrect: z.boolean(), why: z.string() })),
   citations: z.array(z.object({ ref: z.string(), quote: z.string() })),
+  basis: z.enum(['law', 'general']),
   keyMatchesLaw: z.boolean(),
   confidence: z.enum(['high', 'low']),
   note: z.string(),
@@ -38,6 +40,12 @@ export interface Explanation {
   summary: string
   options: { key: string; isCorrect: boolean; why: string }[]
   citations: Citation[]
+  /**
+   * "law": the answer follows from legal provisions (a verified citation is required);
+   * "general": the topic is not regulated by law (didactics, psychology, physics, vehicle
+   * technique) and is explained from expert knowledge, without a legal basis.
+   */
+  basis: 'law' | 'general'
   /** "verified": every check passed; "flagged": needs human review before showing to users */
   status: 'verified' | 'flagged'
   flags: string[]
@@ -61,7 +69,10 @@ export function buildExplainRequest(
       messages: [
         {
           role: 'user',
-          content: `${renderQuestion(question)}\n\nFragmenty przepisów:\n${renderContext(context)}`,
+          content: questionContent(
+            question,
+            `${renderQuestion(question)}\n\nFragmenty przepisów:\n${renderContext(context)}`,
+          ),
         },
       ],
       output_config: { format: { type: 'json_schema', schema: EXPLANATION_SCHEMA } },
@@ -81,7 +92,8 @@ export function responseJson(message: Pick<Anthropic.Message, 'content' | 'stop_
 /**
  * Turn the model output into an Explanation and run the checks that decide whether it can be
  * shown without review: citations must point at provided provisions and be verbatim, the model
- * must agree with the answer key, and it must be confident.
+ * must agree with the answer key, and it must be confident. A legal basis ("law") also needs at
+ * least one verified citation; a "general" explanation does not.
  */
 export function validateExplanation(
   question: ExamQuestion,
@@ -124,13 +136,16 @@ export function validateExplanation(
   }
   if (!raw.keyMatchesLaw) flags.push(`Klucz może być niezgodny z przepisami: ${raw.note}`)
   if (raw.confidence === 'low') flags.push(`Niska pewność: ${raw.note}`)
-  if (citations.length === 0) flags.push('Brak zweryfikowanego cytatu z przepisów')
+  // Topics outside the law have no provisions to quote; the other checks still apply.
+  if (raw.basis === 'law' && citations.length === 0)
+    flags.push('Brak zweryfikowanego cytatu z przepisów')
 
   return {
     questionId: question.id,
     summary: raw.summary,
     options: raw.options,
     citations,
+    basis: raw.basis,
     status: flags.length === 0 ? 'verified' : 'flagged',
     flags,
     model,
