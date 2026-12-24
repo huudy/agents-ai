@@ -3,6 +3,7 @@ import { type LegalKnowledgeBase, loadKnowledgeBase } from '@agents/legal-kb'
 import Anthropic from '@anthropic-ai/sdk'
 import { z } from 'zod'
 import { ChatLimitError, answerFollowUp } from './chat.js'
+import { IMAGE_MEDIA_TYPES } from './context.js'
 import { type MessagesClient, explainQuestion } from './explain.js'
 
 /**
@@ -11,7 +12,33 @@ import { type MessagesClient, explainQuestion } from './explain.js'
  * limits, then calls this service with a shared SERVICE_TOKEN.
  */
 
-const MAX_BODY_BYTES = 32 * 1024
+/** Decoded size limit for a question picture (the Messages API allows 5 MB per image). */
+export const MAX_IMAGE_BYTES = 5 * 1024 * 1024
+/** Room for a base64 picture (4/3 of its size) plus the rest of the request. */
+const MAX_BODY_BYTES = Math.ceil((MAX_IMAGE_BYTES * 4) / 3) + 64 * 1024
+
+const BASE64 = /^[A-Za-z0-9+/]*={0,2}$/
+
+const Image = z.union([
+  z
+    .object({
+      mediaType: z.enum(IMAGE_MEDIA_TYPES),
+      data: z.string().min(1).regex(BASE64, 'Image data must be base64 without a data: prefix'),
+    })
+    .strict()
+    .refine((image) => decodedBytes(image.data) <= MAX_IMAGE_BYTES, {
+      message: `Image larger than ${MAX_IMAGE_BYTES} bytes`,
+    }),
+  z
+    .object({
+      url: z
+        .string()
+        .max(2048)
+        .url()
+        .refine((url) => url.startsWith('https://'), 'Image URL must use https'),
+    })
+    .strict(),
+])
 
 const Question = z.object({
   id: z.string().min(1).max(128),
@@ -19,6 +46,7 @@ const Question = z.object({
   answers: z.record(z.string().max(1000)),
   correctAnswers: z.array(z.string().max(8)).min(1),
   legalBasis: z.string().max(20000).optional(),
+  image: Image.optional(),
 })
 
 const ExplainBody = z.object({ question: Question })
@@ -131,9 +159,18 @@ function error(status: number, message: string, details?: unknown): Response {
   return Response.json({ error: message, ...(details !== undefined && { details }) }, { status })
 }
 
-function stripUndefined<T extends { legalBasis?: string | undefined }>(q: T) {
-  const { legalBasis, ...rest } = q
-  return { ...rest, ...(legalBasis !== undefined && { legalBasis }) }
+function stripUndefined<T extends { legalBasis?: string | undefined; image?: unknown }>(q: T) {
+  const { legalBasis, image, ...rest } = q
+  return {
+    ...rest,
+    ...(legalBasis !== undefined && { legalBasis }),
+    ...(image !== undefined && { image: image as NonNullable<T['image']> }),
+  }
+}
+
+function decodedBytes(base64: string): number {
+  const padding = base64.endsWith('==') ? 2 : base64.endsWith('=') ? 1 : 0
+  return Math.floor((base64.length * 3) / 4) - padding
 }
 
 if (import.meta.main) {

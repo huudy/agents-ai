@@ -1,7 +1,13 @@
 import { type LegalKnowledgeBase, quoteSimilarity } from '@agents/legal-kb'
 import type Anthropic from '@anthropic-ai/sdk'
 import { z } from 'zod'
-import { type ExamQuestion, buildContext, renderContext, renderQuestion } from './context.js'
+import {
+  type ExamQuestion,
+  buildContext,
+  questionContent,
+  renderContext,
+  renderQuestion,
+} from './context.js'
 import { type Citation, DEFAULT_MODEL, type MessagesClient, responseJson } from './explain.js'
 import { CHAT_SCHEMA, CHAT_SYSTEM } from './prompts.js'
 
@@ -27,7 +33,10 @@ export interface ChatAnswer {
   answer: string
   citations: Citation[]
   outOfScope: boolean
-  /** True when the model made legal claims whose citations could not be verified */
+  /**
+   * True when the model made legal claims whose citations could not be verified. Answers without
+   * citations (e.g. about didactics or the picture) are not unverified: nothing was claimed as law.
+   */
   unverified: boolean
 }
 
@@ -69,7 +78,7 @@ export async function answerFollowUp(
     .join('\n\n')
 
   const messages: Anthropic.MessageParam[] = [
-    { role: 'user', content: intro },
+    { role: 'user', content: questionContent(request.question, intro) },
     { role: 'assistant', content: 'Rozumiem. Odpowiem na pytania o to pytanie egzaminacyjne.' },
     ...request.history.map((t) => ({ role: t.role, content: t.content })),
     { role: 'user', content: request.message },

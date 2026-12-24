@@ -7,7 +7,9 @@ Explains exam questions and answers follow-up questions using **current Polish l
   - a quote is not verbatim,
   - the model disagrees with the answer key,
   - the key looks outdated,
-  - the model has no legal basis.
+  - the question is about law (`basis: "law"`) but no citation could be verified.
+
+  Topics the law does not regulate (didactics, psychology, physics, vehicle technique) get `basis: "general"`: explained from expert knowledge, without citations, and still checked against the answer key.
 
   The client app shows only `verified` explanations without review.
 - **Cheap at scale.** Explanations are pre-generated once with the Message Batches API. Only follow-up questions run live, up to 3 per exam question.
@@ -20,7 +22,7 @@ Explains exam questions and answers follow-up questions using **current Polish l
 | `POST /v1/explain` | `{ question }` | `Explanation` (summary, per-option reasoning, citations, status, flags) |
 | `POST /v1/chat` | `{ question, explanationSummary?, history, message }` | `{ answer, citations, outOfScope, unverified }`. Returns 429 after 3 follow-ups. |
 
-`question` is `{ id, text, answers: {a,b,c}, correctAnswers: ["b"], legalBasis? }`. User authentication, paid entitlements and usage limits belong to the caller.
+`question` is `{ id, text, answers: {a,b,c}, correctAnswers: ["b"], legalBasis?, image? }`. `image` is the question picture, sent to the model before the text: `{ mediaType: "image/png" | "image/jpeg" | "image/gif" | "image/webp", data: "<base64 without data: prefix>" }` (max 5 MB decoded) or `{ url: "https://…" }`. User authentication, paid entitlements and usage limits belong to the caller.
 
 ## Run
 
