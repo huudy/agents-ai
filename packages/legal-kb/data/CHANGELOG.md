@@ -1,5 +1,8 @@
 # Legal index changelog
 
+## 2026-12-26
+- prd: re-parsed DU/2024/1251 (1274 → 1275 chunks)
+
 ## 2026-12-22
 - znaki: indexed DU/2019/2310 (rozporządzenie w sprawie znaków i sygnałów drogowych)
 - warunki-techniczne: indexed DU/2024/502 (rozporządzenie w sprawie warunków technicznych pojazdów)
