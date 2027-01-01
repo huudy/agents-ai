@@ -39,6 +39,18 @@ interface IndexedChunk {
 export interface SearchOptions {
   limit?: number
   sourceIds?: string[]
+  /** Restrict to chunks of this article/paragraph number. */
+  number?: string
+}
+
+function matchesFilter(
+  chunk: LegalChunk,
+  sourceIds: string[] | undefined,
+  number: string | undefined,
+): boolean {
+  if (sourceIds && !sourceIds.includes(chunk.sourceId)) return false
+  if (number !== undefined && chunk.number !== number) return false
+  return true
 }
 
 /** In-memory Okapi BM25 over legal chunks. Rebuilt on load; ~1k chunks index in milliseconds. */
@@ -65,14 +77,14 @@ export class LegalSearchIndex {
   }
 
   search(query: string, options: SearchOptions = {}): SearchHit[] {
-    const { limit = 5, sourceIds } = options
+    const { limit = 5, sourceIds, number } = options
     const terms = [...new Set(tokenize(query))]
     if (terms.length === 0) return []
 
     const n = this.docs.length
     const hits: SearchHit[] = []
     for (const doc of this.docs) {
-      if (sourceIds && !sourceIds.includes(doc.chunk.sourceId)) continue
+      if (!matchesFilter(doc.chunk, sourceIds, number)) continue
       let score = 0
       for (const term of terms) {
         const tf = doc.termFreq.get(term)

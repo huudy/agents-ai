@@ -51,6 +51,18 @@ describe('buildContext', () => {
     expect(context.map((c) => c.ref)).toEqual(context.map((_, i) => `C${i + 1}`))
     expect(context.length).toBeLessThanOrEqual(6)
   })
+
+  test('includes the art. 2 definition chunk when the question uses a defined term', () => {
+    const defQuestion: ExamQuestion = {
+      id: 'q-def',
+      text: 'Pojazd samochodowy to pojazd silnikowy, którego konstrukcja umożliwia jazdę z prędkością przekraczającą:',
+      answers: { a: '20 km/h', b: '25 km/h', c: '30 km/h' },
+      correctAnswers: ['b'],
+    }
+    const context = buildContext(kb, defQuestion)
+    const hasArt2 = context.some((c) => c.chunk.sourceId === 'prd' && c.chunk.number === '2')
+    expect(hasArt2).toBe(true)
+  })
 })
 
 describe('explainQuestion', () => {

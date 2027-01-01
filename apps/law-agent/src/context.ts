@@ -37,10 +37,24 @@ export interface ContextChunk {
 
 const DEFAULT_LIMIT = 6
 
+/** Definitions in art. 2 (statutes) are packed into large chunks that BM25 under-ranks. */
+function addDefinitions(
+  kb: LegalKnowledgeBase,
+  query: string,
+  add: (chunk: LegalChunk) => void,
+): void {
+  for (const source of kb.sources) {
+    if (source.unit !== 'art') continue
+    const hit = kb.index.search(query, { limit: 1, sourceIds: [source.id], number: '2' })
+    if (hit[0]) add(hit[0].chunk)
+  }
+}
+
 /**
  * Pick the provisions the model may rely on:
  * 1. units cited in the question's own legal basis (if the act is indexed),
- * 2. then the best search hits for the question and its correct answers.
+ * 2. the best-matching definition chunk from each statute's art. 2,
+ * 3. then the best search hits for the question and its correct answers.
  */
 export function buildContext(
   kb: LegalKnowledgeBase,
@@ -65,6 +79,8 @@ export function buildContext(
 
   const correctText = question.correctAnswers.map((k) => question.answers[k] ?? '').join(' ')
   const query = `${question.text} ${correctText} ${extraQuery}`
+
+  addDefinitions(kb, query, add)
   for (const hit of kb.index.search(query, { limit: limit * 2 })) add(hit.chunk)
 
   return picked.map((chunk, i) => {
