@@ -60,8 +60,19 @@ describe('buildContext', () => {
       correctAnswers: ['b'],
     }
     const context = buildContext(kb, defQuestion)
-    const hasArt2 = context.some((c) => c.chunk.sourceId === 'prd' && c.chunk.number === '2')
-    expect(hasArt2).toBe(true)
+    const art2 = context.filter((c) => c.chunk.number === '2' && c.chunk.kind === 'art')
+    expect(art2.some((c) => c.chunk.text.includes('pojazd samochodowy –'))).toBe(true)
+  })
+
+  test('adds no definitions when the question uses no defined term', () => {
+    const didactics: ExamQuestion = {
+      id: 'q-did',
+      text: 'Metoda pokazu w nauczaniu czynności praktycznych obejmuje:',
+      answers: { a: 'pokaz w tempie normalnym', b: 'wykład', c: 'dyskusję' },
+      correctAnswers: ['a'],
+    }
+    const context = buildContext(kb, didactics)
+    expect(context.some((c) => c.chunk.number === '2' && c.chunk.kind === 'art')).toBe(false)
   })
 })
 

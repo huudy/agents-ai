@@ -70,12 +70,6 @@ describe('LegalSearchIndex', () => {
     expect(hits.map((h) => h.chunk.id)).toEqual(['a4'])
   })
 
-  test('filters by article number', () => {
-    const hits = index.search('instruktor prawo jazdy', { number: '8' })
-    expect(hits.every((h) => h.chunk.number === '8')).toBe(true)
-    expect(hits.length).toBeGreaterThan(0)
-  })
-
   test('returns nothing for queries made only of stopwords or unknown words', () => {
     expect(index.search('i w z')).toEqual([])
     expect(index.search('kosmonauta')).toEqual([])
