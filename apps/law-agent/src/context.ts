@@ -3,6 +3,7 @@ import {
   type LegalKnowledgeBase,
   parseBases,
   resolveSourceId,
+  tokenize,
 } from '@agents/legal-kb'
 import type Anthropic from '@anthropic-ai/sdk'
 
@@ -37,10 +38,62 @@ export interface ContextChunk {
 
 const DEFAULT_LIMIT = 6
 
+/** "18) pieszy – osobę…": the term defined by one point of a definitions article. */
+const DEFINED_TERM = /^\s*\d+[a-z]*\)\s*([^–\n]{2,80}?)\s+–/gm
+
+interface Definitions {
+  chunk: LegalChunk
+  terms: string[][]
+}
+
+/** Terms found in more provisions than this share ("pojazd", "kierowca") rarely decide a question. */
+const MAX_TERM_SHARE = 0.1
+
+const definitionCache = new WeakMap<LegalKnowledgeBase, Definitions[]>()
+
+/** Art. 2 of each statute, with the tokenized, specific terms each of its chunks defines. */
+function definitionChunks(kb: LegalKnowledgeBase): Definitions[] {
+  const cached = definitionCache.get(kb)
+  if (cached) return cached
+  const provisions = kb.acts.flatMap((a) => a.chunks).map((c) => new Set(tokenize(c.text)))
+  const specific = (term: string[]) =>
+    term.length > 0 &&
+    provisions.filter((words) => term.every((w) => words.has(w))).length <=
+      provisions.length * MAX_TERM_SHARE
+  const defs = kb.sources
+    .filter((s) => s.unit === 'art')
+    .flatMap((s) => kb.index.getUnit(s.id, '2', 'art'))
+    .map((chunk) => ({
+      chunk,
+      terms: [...chunk.text.matchAll(DEFINED_TERM)]
+        .map((m) => tokenize(m[1] ?? ''))
+        .filter(specific),
+    }))
+  definitionCache.set(kb, defs)
+  return defs
+}
+
+/**
+ * Art. 2 chunks are long lists of definitions, so search ranks them low even when the question
+ * turns on a defined term. Pick the chunk defining the most specific terms the question uses.
+ */
+function bestDefinition(kb: LegalKnowledgeBase, query: string): LegalChunk | undefined {
+  const words = new Set(tokenize(query))
+  let best: { chunk: LegalChunk; score: number } | undefined
+  for (const { chunk, terms } of definitionChunks(kb)) {
+    const score = terms
+      .filter((t) => t.every((w) => words.has(w)))
+      .reduce((sum, t) => sum + t.length, 0)
+    if (score > 0 && (!best || score > best.score)) best = { chunk, score }
+  }
+  return best?.chunk
+}
+
 /**
  * Pick the provisions the model may rely on:
  * 1. units cited in the question's own legal basis (if the act is indexed),
- * 2. then the best search hits for the question and its correct answers.
+ * 2. the art. 2 chunk defining terms the question uses, if any,
+ * 3. then the best search hits for the question and its correct answers.
  */
 export function buildContext(
   kb: LegalKnowledgeBase,
@@ -65,6 +118,9 @@ export function buildContext(
 
   const correctText = question.correctAnswers.map((k) => question.answers[k] ?? '').join(' ')
   const query = `${question.text} ${correctText} ${extraQuery}`
+
+  const definition = bestDefinition(kb, `${question.text} ${correctText}`)
+  if (definition) add(definition)
   for (const hit of kb.index.search(query, { limit: limit * 2 })) add(hit.chunk)
 
   return picked.map((chunk, i) => {

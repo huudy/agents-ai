@@ -51,6 +51,29 @@ describe('buildContext', () => {
     expect(context.map((c) => c.ref)).toEqual(context.map((_, i) => `C${i + 1}`))
     expect(context.length).toBeLessThanOrEqual(6)
   })
+
+  test('includes the art. 2 definition chunk when the question uses a defined term', () => {
+    const defQuestion: ExamQuestion = {
+      id: 'q-def',
+      text: 'Pojazd samochodowy to pojazd silnikowy, którego konstrukcja umożliwia jazdę z prędkością przekraczającą:',
+      answers: { a: '20 km/h', b: '25 km/h', c: '30 km/h' },
+      correctAnswers: ['b'],
+    }
+    const context = buildContext(kb, defQuestion)
+    const art2 = context.filter((c) => c.chunk.number === '2' && c.chunk.kind === 'art')
+    expect(art2.some((c) => c.chunk.text.includes('pojazd samochodowy –'))).toBe(true)
+  })
+
+  test('adds no definitions when the question uses no defined term', () => {
+    const didactics: ExamQuestion = {
+      id: 'q-did',
+      text: 'Metoda pokazu w nauczaniu czynności praktycznych obejmuje:',
+      answers: { a: 'pokaz w tempie normalnym', b: 'wykład', c: 'dyskusję' },
+      correctAnswers: ['a'],
+    }
+    const context = buildContext(kb, didactics)
+    expect(context.some((c) => c.chunk.number === '2' && c.chunk.kind === 'art')).toBe(false)
+  })
 })
 
 describe('explainQuestion', () => {
